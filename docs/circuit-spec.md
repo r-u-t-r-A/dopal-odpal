@@ -148,3 +148,5 @@ RF refs: C70 shunt DNP, R70 0R, C71 shunt DNP, C72 10p DC block, R71 150R, R72 3
 - BOM still needs exact MPNs for resistors, capacitors, L5, D40, J3. C20, C21 X5R/X7R >= 10 V; C22 >= 10 V; C31, C35 C0G; C75 GJM1555C1HR30BB01D; L5 LQG15HN4N7S02D.
 - 2026-12-29 user approved the board: 50.0 x 17.78 mm, heatsink on the underside of the tail, mounted in tall (~8.5 mm) sockets or on a carrier that ends at the XIAO outline. Placement per layout-plan.md. Order resin-filled, capped vias under U8 (JLCPCB, see layout-plan.md section 8).
 - 2026-12-29 board length 52.0 mm (user approved; was 50.0) to make room around the ESP32. Overrides the 50 mm entries.
+- 2026-12-29 no filled vias, 4 layers, hand-soldered by the user. Overrides 'order resin-filled, capped vias'.
+- 2026-12-29 user decision: all 0201 parts become 0402 for hand soldering; the board may grow to at most 72 mm. Overrides the 0201 sizes in circuit-spec-block-c.md and the 52 mm entry.

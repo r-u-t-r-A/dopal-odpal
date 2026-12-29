@@ -261,3 +261,4 @@ In2 is half as thick: 2 A needs 4.0 mm there at 10 C. Use In2 only in parallel w
   If room allows: PA DET IO2, TEMP IO5, LED IO27, "ANT FIRST" at J6.
   Verify every label against the netlist by script or pad-by-pad, including the mirrored back side.
 - Length is now 52.0 mm: plan x -41.46 to +10.541. Tail parts, zones and copper move by -2.0 mm in x.
+- 2026-12-29: vias under U8 are not filled (user decision, hand soldering). Overrides every instruction to order filled vias.

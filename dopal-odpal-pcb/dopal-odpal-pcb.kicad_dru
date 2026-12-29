@@ -14,8 +14,12 @@
   (constraint clearance (min 0.2mm)))
 
 (rule "U4 fan-out clearance"
-  (condition "A.insideCourtyard('U4')")
+  (condition "A.intersectsArea('U4_FANOUT') || A.intersectsArea('FLASH_FANOUT')")
   (constraint clearance (min 0.1mm)))
+
+(rule "U4 fan-out vias"
+  (condition "A.intersectsArea('U4_FANOUT')")
+  (constraint via_diameter (min 0.4mm)))
 
 (rule "Pads of one footprint"
   (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent == B.Parent")

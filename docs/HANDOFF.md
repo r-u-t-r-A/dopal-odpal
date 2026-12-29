@@ -7,7 +7,7 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 |---|---|
 | Schematic (4 sheets, 146 parts) | Done. ERC 0/0. Independently reviewed, fixes applied |
 | Symbol and footprint library (`dopal-odpal-pcb/lib`) | Done |
-| Board | Stage 1 copper is ON the board and saved: RF path, PA, buck-boost, DC input, crystal, ESP32 RF supply, ground areas. Stage 2 (ordinary signals) not routed. See `handoff/layout/STATUS.md`, last two sections |
+| Board | **64.0 x 17.78 mm, fully routed, silkscreen done, in the real project.** 0 unconnected, matches the schematic, only the 4 known J2 errors. Not yet ordered; not committed |
 | Rest of routing, silkscreen labels, DRC, layout review | Not started |
 | Exact part numbers for R, C, L5, D40, J3 | Not started |
 | Manufacturing files | Not started |
@@ -22,21 +22,23 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 ## User decisions
 - Transmit only; RX nodes are a separate project. U.FL output. No 2.4 GHz. UART link with a host node.
 - The ESP32 must run at LOW output power: it cannot transmit long at high power (hence the 6 dB pad).
-- 52 mm board (approved 2026-12-29, was 50), heatsink on the underside of the tail, tall sockets or a short carrier.
+- 64 mm board (user allows up to 72 for 0402 parts and easy hand soldering), heatsink on the underside of the tail, tall sockets or a short carrier.
 - USB-C may stick out about 2 mm (plan: 1.6). Buttons C&K KXT321LHS.
 - No reference designators on silkscreen. Full pinout labels instead: list at the end of layout-plan.md.
-- Fab is JLCPCB. Resin-filled, capped vias under U8, not copper paste.
+- Fab is JLCPCB, bare boards only. **4 layers, unfilled vias, user solders by hand** (2026-12-29; JLCPCB has suspended resin fill on 4 layers). U8's vias stay open so solder can be fed in from the back. Stackup JLC04121H-3313 confirmed to exist at 1.2 mm.
+- Parts: `bom.md`. Hand soldering means any distributor will do, so JLCPCB stock no longer blocks a part.
 
 ## Open
-- User checks in JLCPCB's order form: is there a 1.2 mm, 4-layer stackup with 3313 prepreg (0.0994 mm)? If not, recalculate the 0.155 mm RF width. Also the price of filled vias.
 - Freerouting is installed on the OLD computer through KiCad's Plugin and Content Manager. Install it the same way on the new one (needs Java). Under Flatpak pass its .jar path to Copperpour as jar_path: look under ~/.var/app/org.kicad.KiCad/data/kicad/10.0/3rdparty/plugins. Tested: works.
 - 1 W continuous probably needs a larger heatsink than 14 mm (estimate).
 
 ## Next steps
-1. Closed-board settings are DONE. The autorouter was tried on copies and fails around the ESP32: read 'Autorouter findings' in handoff/layout/STATUS.md. Re-place around U4 first. The user APPROVED growing the board from 50 to 52 mm (2026-12-29). The USB end and header stay; the far edge and the PA end move 2 mm away from USB. Not done on the board yet.
-2. Check stage 1 (XTAL_N is ~7 mm against 3.6 planned; +5V_PA vias in the heatsink land must stay covered by mask). VBAT_F on In2 was checked: loss under 0.02 W, fine.
-3. Stage 2: remaining signals, then silkscreen labels, DRC, independent layout review.
-4. Part numbers, then JLCPCB files.
+1. **Release candidate: handoff/layout2/v3/final.kicad_pcb** (v2 layout + silkscreen + new L40/L41 data). 64 x 17.78 mm. Checks 2026-12-29: 0 unconnected, only the 4 J2 errors, 12 lib_footprint_mismatch notes from edited silkscreen (do NOT run "update footprints from library"). v2/RESULT.md explains the layout.
+2. DONE 2026-12-29 with the user's OK: v3 is now the real board (kicad_pcb and kicad_dru). The old 50 mm version is in git (b3f3367).
+3. Heatsink: main land 14.35 x 12.25 mm (board x 116.2-130.55, y 95.5-107.75) plus 4.35 x 7.25 mm. Not over 14 x 12 mm. Kapton dot or relief over the DET via at (122.4, 99.42). TP5 (VREF_PA) is 0.62 mm from the land.
+4. Re-choose the 17 converted capacitors in 0402 (bom.md), then JLCPCB Gerbers and a stencil.
+5. Open question: GPIO7 has no pull resistor (selects the JTAG source at boot); check against Espressif's documents.
+6. Firmware changes (see notes), if the user wants them.
 
 ## Working rules
 - Change KiCad files only through the Copperpour MCP tools. Board edits need the board open in the PCB Editor, and only the user can open it. One agent edits the board at a time.

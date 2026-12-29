@@ -1,0 +1,2 @@
+. /tmp/claude-1000/s/355935164456/scratchpad/r3/env.sh; cd $LD
+fp $LD/$1.py 2>&1 | grep -v -i warn; n=$2; cp w/trial.kicad_pro w/$n.kicad_pro; cp w/trial.kicad_dru w/$n.kicad_dru; "$CLI" pcb drc --format json --severity-all --units mm -o w/$n.drc.json w/$n.kicad_pcb >/dev/null 2>&1; python3 drc.py w/$n.drc.json | grep -v "of J2 on F.Cu.*NPTH"; fp $LD/dump.py $LD/w/$n.kicad_pcb $LD/w/$n.json 2>&1|tail -1

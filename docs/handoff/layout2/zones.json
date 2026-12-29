@@ -1,0 +1,1404 @@
+[
+ {
+  "name": "VBAT_F_F1",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    107.9,
+    104.2
+   ],
+   [
+    110.6,
+    104.2
+   ],
+   [
+    110.6,
+    105.9
+   ],
+   [
+    107.9,
+    105.9
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_F",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_IN_F",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    111.3,
+    104.2
+   ],
+   [
+    116.0,
+    104.2
+   ],
+   [
+    116.0,
+    108.5
+   ],
+   [
+    111.3,
+    108.5
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_IN",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "5V_F_TOP",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    120.02,
+    97.55
+   ],
+   [
+    120.02,
+    96.62
+   ],
+   [
+    120.15,
+    96.5
+   ],
+   [
+    120.45,
+    96.05
+   ],
+   [
+    121.1,
+    95.4
+   ],
+   [
+    121.1,
+    91.5
+   ],
+   [
+    124.55,
+    91.5
+   ],
+   [
+    124.55,
+    97.3
+   ],
+   [
+    124.4,
+    98.05
+   ],
+   [
+    125.4,
+    98.1
+   ],
+   [
+    125.4,
+    99.0
+   ],
+   [
+    124.1,
+    99.0
+   ],
+   [
+    124.05,
+    99.7
+   ],
+   [
+    123.1,
+    99.7
+   ],
+   [
+    123.1,
+    98.1
+   ],
+   [
+    123.4,
+    98.0
+   ],
+   [
+    123.4,
+    97.05
+   ],
+   [
+    122.5,
+    96.9
+   ],
+   [
+    121.05,
+    96.9
+   ],
+   [
+    120.75,
+    97.1
+   ],
+   [
+    120.75,
+    97.55
+   ]
+  ],
+  "rule_area": false,
+  "net": "+5V_PA",
+  "priority": 10,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "L2_SW",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    119.33,
+    97.5
+   ],
+   [
+    119.85,
+    97.5
+   ],
+   [
+    119.85,
+    96.45
+   ],
+   [
+    120.25,
+    95.9
+   ],
+   [
+    120.9,
+    95.3
+   ],
+   [
+    120.9,
+    91.8
+   ],
+   [
+    119.4,
+    91.8
+   ],
+   [
+    119.4,
+    95.9
+   ],
+   [
+    119.33,
+    96.1
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/L2_SW",
+  "priority": 12,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "L1_SW",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    118.15,
+    97.5
+   ],
+   [
+    118.67,
+    97.5
+   ],
+   [
+    118.67,
+    96.1
+   ],
+   [
+    118.6,
+    95.9
+   ],
+   [
+    118.6,
+    91.8
+   ],
+   [
+    117.05,
+    91.8
+   ],
+   [
+    117.05,
+    95.3
+   ],
+   [
+    117.7,
+    95.9
+   ],
+   [
+    118.15,
+    96.45
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/L1_SW",
+  "priority": 12,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBUS_F1",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    159.15,
+    96.05
+   ],
+   [
+    161.3,
+    96.05
+   ],
+   [
+    161.3,
+    97.0
+   ],
+   [
+    165.2,
+    97.0
+   ],
+   [
+    165.2,
+    97.85
+   ],
+   [
+    159.9,
+    97.85
+   ],
+   [
+    159.15,
+    97.0
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBUS",
+  "priority": 10,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "5VSYS_F",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    151.8,
+    102.35
+   ],
+   [
+    153.0,
+    102.35
+   ],
+   [
+    153.0,
+    103.0
+   ],
+   [
+    154.35,
+    103.1
+   ],
+   [
+    154.35,
+    105.3
+   ],
+   [
+    154.05,
+    105.3
+   ],
+   [
+    153.55,
+    104.4
+   ],
+   [
+    153.4,
+    103.9
+   ],
+   [
+    152.1,
+    103.9
+   ],
+   [
+    151.8,
+    103.0
+   ]
+  ],
+  "rule_area": false,
+  "net": "+5V_SYS",
+  "priority": 11,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "3V3_L2_F",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    153.25,
+    98.92
+   ],
+   [
+    156.8,
+    98.92
+   ],
+   [
+    156.8,
+    99.5
+   ],
+   [
+    158.4,
+    99.5
+   ],
+   [
+    158.4,
+    100.5
+   ],
+   [
+    153.25,
+    100.5
+   ]
+  ],
+  "rule_area": false,
+  "net": "+3V3",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "5V_F_BOT",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    121.25,
+    103.2
+   ],
+   [
+    125.2,
+    103.2
+   ],
+   [
+    125.2,
+    104.95
+   ],
+   [
+    121.85,
+    104.95
+   ],
+   [
+    121.85,
+    107.9
+   ],
+   [
+    124.5,
+    107.9
+   ],
+   [
+    124.5,
+    106.65
+   ],
+   [
+    126.15,
+    106.65
+   ],
+   [
+    126.15,
+    108.55
+   ],
+   [
+    121.25,
+    108.55
+   ]
+  ],
+  "rule_area": false,
+  "net": "+5V_PA",
+  "priority": 10,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "SW3V3_F",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    154.57,
+    103.7
+   ],
+   [
+    154.57,
+    103.0
+   ],
+   [
+    153.28,
+    102.45
+   ],
+   [
+    153.28,
+    101.47
+   ],
+   [
+    156.15,
+    101.47
+   ],
+   [
+    156.15,
+    102.45
+   ],
+   [
+    154.83,
+    103.0
+   ],
+   [
+    154.83,
+    103.7
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/SW_3V3",
+  "priority": 12,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_P_F2",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    110.07,
+    96.4
+   ],
+   [
+    110.47,
+    96.4
+   ],
+   [
+    110.47,
+    99.0
+   ],
+   [
+    109.4,
+    99.0
+   ],
+   [
+    109.4,
+    98.15
+   ],
+   [
+    110.0,
+    97.9
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_P",
+  "priority": 11,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VIN_F",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    110.68,
+    96.55
+   ],
+   [
+    113.5,
+    96.55
+   ],
+   [
+    113.5,
+    91.5
+   ],
+   [
+    116.85,
+    91.5
+   ],
+   [
+    116.85,
+    95.4
+   ],
+   [
+    117.4,
+    96.25
+   ],
+   [
+    118.0,
+    96.45
+   ],
+   [
+    118.0,
+    97.6
+   ],
+   [
+    115.45,
+    97.6
+   ],
+   [
+    115.0,
+    98.25
+   ],
+   [
+    114.3,
+    98.4
+   ],
+   [
+    114.15,
+    99.15
+   ],
+   [
+    112.3,
+    99.15
+   ],
+   [
+    111.9,
+    97.9
+   ],
+   [
+    110.68,
+    97.9
+   ]
+  ],
+  "rule_area": false,
+  "net": "VIN_PROT",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_F_Q1",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    106.85,
+    91.45
+   ],
+   [
+    111.05,
+    91.45
+   ],
+   [
+    111.05,
+    92.95
+   ],
+   [
+    106.85,
+    92.95
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_F",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "GND_F",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    106.84,
+    91.41
+   ],
+   [
+    170.24,
+    91.41
+   ],
+   [
+    170.24,
+    108.59
+   ],
+   [
+    106.84,
+    108.59
+   ]
+  ],
+  "rule_area": false,
+  "net": "GND",
+  "priority": 0,
+  "clearance": 0.2,
+  "min_width": 0.15,
+  "pad_connection": "thermal for through-hole pads, solid for SMD",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBUS_F2",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    161.35,
+    105.4
+   ],
+   [
+    161.35,
+    103.6
+   ],
+   [
+    162.2,
+    102.65
+   ],
+   [
+    163.5,
+    102.1
+   ],
+   [
+    165.2,
+    102.1
+   ],
+   [
+    165.2,
+    102.7
+   ],
+   [
+    163.5,
+    102.7
+   ],
+   [
+    163.45,
+    103.8
+   ],
+   [
+    162.7,
+    104.2
+   ],
+   [
+    162.7,
+    105.4
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBUS",
+  "priority": 10,
+  "clearance": 0.15,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_P_F1",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    108.0,
+    93.2
+   ],
+   [
+    110.5,
+    93.25
+   ],
+   [
+    110.5,
+    94.25
+   ],
+   [
+    110.37,
+    94.5
+   ],
+   [
+    110.1,
+    94.5
+   ],
+   [
+    110.0,
+    94.1
+   ],
+   [
+    109.2,
+    94.1
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_P",
+  "priority": 11,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "5V_F_C37",
+  "layers": [
+   "F.Cu"
+  ],
+  "points": [
+   [
+    127.9,
+    106.65
+   ],
+   [
+    129.6,
+    106.65
+   ],
+   [
+    129.6,
+    108.55
+   ],
+   [
+    127.9,
+    108.55
+   ]
+  ],
+  "rule_area": false,
+  "net": "+5V_PA",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "U4_FANOUT",
+  "layers": [
+   "F.Cu",
+   "B.Cu",
+   "In1.Cu",
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    140.7,
+    95.6
+   ],
+   [
+    149.4,
+    95.6
+   ],
+   [
+    149.4,
+    104.6
+   ],
+   [
+    140.7,
+    104.6
+   ]
+  ],
+  "rule_area": true,
+  "no_tracks": false,
+  "no_vias": false,
+  "no_copper": false,
+  "no_pads": false,
+  "no_footprints": false
+ },
+ {
+  "name": "FLASH_FANOUT",
+  "layers": [
+   "F.Cu",
+   "B.Cu",
+   "In1.Cu",
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    143.8,
+    91.7
+   ],
+   [
+    148.0,
+    91.7
+   ],
+   [
+    148.0,
+    95.7
+   ],
+   [
+    143.8,
+    95.7
+   ]
+  ],
+  "rule_area": true,
+  "no_tracks": false,
+  "no_vias": false,
+  "no_copper": false,
+  "no_pads": false,
+  "no_footprints": false
+ },
+ {
+  "name": "J6_KEEPOUT",
+  "layers": [
+   "F.Cu",
+   "B.Cu",
+   "In1.Cu",
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    108.05,
+    100.7
+   ],
+   [
+    110.1,
+    100.7
+   ],
+   [
+    110.1,
+    102.5
+   ],
+   [
+    108.05,
+    102.5
+   ]
+  ],
+  "rule_area": true,
+  "no_tracks": true,
+  "no_vias": true,
+  "no_copper": true,
+  "no_pads": false,
+  "no_footprints": false
+ },
+ {
+  "name": "VIN_B",
+  "layers": [
+   "B.Cu"
+  ],
+  "points": [
+   [
+    110.7,
+    96.5
+   ],
+   [
+    114.6,
+    96.5
+   ],
+   [
+    114.6,
+    97.35
+   ],
+   [
+    114.02,
+    97.35
+   ],
+   [
+    114.02,
+    98.35
+   ],
+   [
+    114.9,
+    98.35
+   ],
+   [
+    114.9,
+    99.3
+   ],
+   [
+    114.0,
+    98.95
+   ],
+   [
+    110.7,
+    98.95
+   ]
+  ],
+  "rule_area": false,
+  "net": "VIN_PROT",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_P_B",
+  "layers": [
+   "B.Cu"
+  ],
+  "points": [
+   [
+    107.05,
+    96.05
+   ],
+   [
+    107.05,
+    96.7
+   ],
+   [
+    109.05,
+    96.4
+   ],
+   [
+    109.9,
+    96.4
+   ],
+   [
+    109.9,
+    97.9
+   ],
+   [
+    110.5,
+    97.9
+   ],
+   [
+    110.5,
+    96.3
+   ],
+   [
+    111.0,
+    96.3
+   ],
+   [
+    111.0,
+    93.5
+   ],
+   [
+    109.25,
+    93.5
+   ],
+   [
+    109.05,
+    94.6
+   ],
+   [
+    108.9,
+    95.8
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_P",
+  "priority": 11,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_F_B",
+  "layers": [
+   "B.Cu"
+  ],
+  "points": [
+   [
+    109.1,
+    103.8
+   ],
+   [
+    111.0,
+    103.6
+   ],
+   [
+    111.0,
+    99.3
+   ],
+   [
+    113.4,
+    99.3
+   ],
+   [
+    113.4,
+    105.8
+   ],
+   [
+    109.1,
+    105.8
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_F",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBUS_B",
+  "layers": [
+   "B.Cu"
+  ],
+  "points": [
+   [
+    161.95,
+    97.0
+   ],
+   [
+    163.4,
+    97.0
+   ],
+   [
+    163.5,
+    103.35
+   ],
+   [
+    162.3,
+    103.35
+   ],
+   [
+    162.1,
+    98.0
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBUS",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "GND_B",
+  "layers": [
+   "B.Cu"
+  ],
+  "points": [
+   [
+    106.84,
+    91.41
+   ],
+   [
+    170.24,
+    91.41
+   ],
+   [
+    170.24,
+    108.59
+   ],
+   [
+    106.84,
+    108.59
+   ]
+  ],
+  "rule_area": false,
+  "net": "GND",
+  "priority": 0,
+  "clearance": 0.2,
+  "min_width": 0.15,
+  "pad_connection": "thermal for through-hole pads, solid for SMD",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "GND_IN1",
+  "layers": [
+   "In1.Cu"
+  ],
+  "points": [
+   [
+    106.84,
+    91.41
+   ],
+   [
+    170.24,
+    91.41
+   ],
+   [
+    170.24,
+    108.59
+   ],
+   [
+    106.84,
+    108.59
+   ]
+  ],
+  "rule_area": false,
+  "net": "GND",
+  "priority": 0,
+  "clearance": 0.2,
+  "min_width": 0.15,
+  "pad_connection": "thermal for through-hole pads, solid for SMD",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "VBAT_F_IN2",
+  "layers": [
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    111.0,
+    100.0
+   ],
+   [
+    113.8,
+    100.0
+   ],
+   [
+    115.8,
+    98.0
+   ],
+   [
+    115.8,
+    91.5
+   ],
+   [
+    106.9,
+    91.5
+   ],
+   [
+    106.9,
+    99.0
+   ],
+   [
+    110.4,
+    99.0
+   ]
+  ],
+  "rule_area": false,
+  "net": "/power/VBAT_F",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "GND_IN2",
+  "layers": [
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    106.84,
+    91.41
+   ],
+   [
+    170.24,
+    91.41
+   ],
+   [
+    170.24,
+    108.59
+   ],
+   [
+    106.84,
+    108.59
+   ]
+  ],
+  "rule_area": false,
+  "net": "GND",
+  "priority": 0,
+  "clearance": 0.2,
+  "min_width": 0.15,
+  "pad_connection": "thermal for through-hole pads, solid for SMD",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "5V_IN2",
+  "layers": [
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    120.9,
+    91.5
+   ],
+   [
+    130.0,
+    91.5
+   ],
+   [
+    130.0,
+    106.65
+   ],
+   [
+    138.4,
+    106.65
+   ],
+   [
+    138.4,
+    108.5
+   ],
+   [
+    122.0,
+    108.5
+   ],
+   [
+    122.0,
+    106.3
+   ],
+   [
+    127.7,
+    106.3
+   ],
+   [
+    127.7,
+    93.7
+   ],
+   [
+    120.9,
+    93.7
+   ]
+  ],
+  "rule_area": false,
+  "net": "+5V_PA",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ },
+ {
+  "name": "3V3_IN2",
+  "layers": [
+   "In2.Cu"
+  ],
+  "points": [
+   [
+    137.5,
+    96.3
+   ],
+   [
+    158.5,
+    96.3
+   ],
+   [
+    158.5,
+    101.2
+   ],
+   [
+    163.2,
+    101.2
+   ],
+   [
+    163.2,
+    108.3
+   ],
+   [
+    161.85,
+    108.3
+   ],
+   [
+    161.85,
+    103.4
+   ],
+   [
+    146.4,
+    103.4
+   ],
+   [
+    146.4,
+    104.8
+   ],
+   [
+    142.3,
+    104.8
+   ],
+   [
+    142.3,
+    103.4
+   ],
+   [
+    137.5,
+    103.4
+   ]
+  ],
+  "rule_area": false,
+  "net": "+3V3",
+  "priority": 10,
+  "clearance": 0.2,
+  "min_width": 0.2,
+  "pad_connection": "solid",
+  "thermal_gap": 0.25,
+  "thermal_spoke": 0.4,
+  "islands": "always remove"
+ }
+]

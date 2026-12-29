@@ -1,0 +1,2178 @@
+{
+ "note": "Board coordinates in mm (plan = board - (160,100)). Text x,y is the KiCad anchor. Made for final.kicad_pcb in this folder. Printed letter height = height + thickness.",
+ "texts": [
+  {
+   "text": "1",
+   "layer": "F.Silkscreen",
+   "x": 167.62,
+   "y": 94.5,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    167.26,
+    93.88,
+    167.98,
+    95.03
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "0",
+   "layer": "F.Silkscreen",
+   "x": 164.03,
+   "y": 93.5,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    163.71,
+    92.96,
+    164.35,
+    93.96
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "25",
+   "layer": "F.Silkscreen",
+   "x": 163.48,
+   "y": 94.8,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    162.71,
+    94.26,
+    164.21,
+    95.26
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "7",
+   "layer": "F.Silkscreen",
+   "x": 160.0,
+   "y": 94.05,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    159.59,
+    93.43,
+    160.41,
+    94.58
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "23",
+   "layer": "F.Silkscreen",
+   "x": 157.46,
+   "y": 94.05,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    156.57,
+    93.43,
+    158.3,
+    94.58
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "24",
+   "layer": "F.Silkscreen",
+   "x": 154.92,
+   "y": 94.05,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    154.03,
+    93.38,
+    155.81,
+    94.58
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "11",
+   "layer": "F.Silkscreen",
+   "x": 152.38,
+   "y": 94.05,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    151.54,
+    93.43,
+    153.22,
+    94.58
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "12",
+   "layer": "F.Silkscreen",
+   "x": 152.38,
+   "y": 106.232,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    151.65,
+    105.69,
+    153.11,
+    106.69
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "8",
+   "layer": "F.Silkscreen",
+   "x": 154.92,
+   "y": 106.232,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    154.6,
+    105.69,
+    155.24,
+    106.7
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "9",
+   "layer": "F.Silkscreen",
+   "x": 157.46,
+   "y": 106.232,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    157.14,
+    105.69,
+    157.78,
+    106.7
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "10",
+   "layer": "F.Silkscreen",
+   "x": 159.85,
+   "y": 106.232,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    159.12,
+    105.69,
+    160.58,
+    106.7
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "3V3",
+   "layer": "F.Silkscreen",
+   "x": 162.22,
+   "y": 106.232,
+   "rotation": 0,
+   "size": {
+    "width": 0.72,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    161.25,
+    105.69,
+    163.16,
+    106.7
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "GND",
+   "layer": "F.Silkscreen",
+   "x": 163.95,
+   "y": 105.1,
+   "rotation": 90,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    163.41,
+    103.89,
+    164.41,
+    106.31
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "5V",
+   "layer": "F.Silkscreen",
+   "x": 167.62,
+   "y": 106.232,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    166.93,
+    105.69,
+    168.39,
+    106.7
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "IO",
+   "layer": "F.Silkscreen",
+   "x": 150.0,
+   "y": 92.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    149.4,
+    91.78,
+    150.65,
+    92.93
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "IO",
+   "layer": "F.Silkscreen",
+   "x": 150.1,
+   "y": 107.6,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    149.5,
+    106.98,
+    150.75,
+    108.13
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "BOOT",
+   "layer": "F.Silkscreen",
+   "x": 133.6,
+   "y": 101.22,
+   "rotation": 0,
+   "size": {
+    "width": 0.75,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    132.26,
+    100.68,
+    135.05,
+    101.68
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "RST",
+   "layer": "F.Silkscreen",
+   "x": 138.2,
+   "y": 103.34,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    137.17,
+    102.8,
+    139.35,
+    103.8
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "IO3",
+   "layer": "F.Silkscreen",
+   "x": 136.85,
+   "y": 97.4,
+   "rotation": 90,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    136.31,
+    96.43,
+    137.31,
+    98.33
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "GND",
+   "layer": "F.Silkscreen",
+   "x": 131.71,
+   "y": 97.2,
+   "rotation": 0,
+   "size": {
+    "width": 0.75,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    130.63,
+    96.66,
+    132.79,
+    97.66
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "LINK:GND",
+   "layer": "F.Silkscreen",
+   "x": 150.7,
+   "y": 95.75,
+   "rotation": 0,
+   "size": {
+    "width": 0.75,
+    "height": 0.9
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    150.9,
+    95.18,
+    155.88,
+    96.24
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "IO4 IO3",
+   "layer": "F.Silkscreen",
+   "x": 150.7,
+   "y": 97.05,
+   "rotation": 0,
+   "size": {
+    "width": 0.75,
+    "height": 0.9
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    150.9,
+    96.44,
+    155.02,
+    97.54
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "DOPAL-ODPAL",
+   "layer": "F.Silkscreen",
+   "x": 150.45,
+   "y": 98.4,
+   "rotation": 0,
+   "size": {
+    "width": 0.78,
+    "height": 0.9
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    150.66,
+    97.83,
+    158.87,
+    98.89
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "r0.1",
+   "layer": "F.Silkscreen",
+   "x": 160.05,
+   "y": 101.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.9
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    158.9,
+    101.03,
+    161.24,
+    102.09
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "ANT FIRST",
+   "layer": "F.Silkscreen",
+   "x": 107.28,
+   "y": 101.8,
+   "rotation": 90,
+   "size": {
+    "width": 0.85,
+    "height": 0.85
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    106.74,
+    98.63,
+    107.74,
+    104.97
+   ],
+   "vias_under": 3
+  },
+  {
+   "text": "7-12.6V",
+   "layer": "F.Silkscreen",
+   "x": 107.4,
+   "y": 108.14,
+   "rotation": 0,
+   "size": {
+    "width": 0.83,
+    "height": 0.95
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    107.54,
+    107.54,
+    112.79,
+    108.65
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "2S-3S",
+   "layer": "F.Silkscreen",
+   "x": 107.0,
+   "y": 106.8,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 0.95
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": false,
+   "bbox_mm": [
+    107.14,
+    106.2,
+    111.3,
+    107.31
+   ],
+   "vias_under": 3
+  },
+  {
+   "text": "D0",
+   "layer": "B.Silkscreen",
+   "x": 167.62,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    166.76,
+    93.78,
+    168.44,
+    94.93
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D1",
+   "layer": "B.Silkscreen",
+   "x": 165.08,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    164.22,
+    93.78,
+    165.9,
+    94.93
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D2",
+   "layer": "B.Silkscreen",
+   "x": 162.54,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    161.68,
+    93.78,
+    163.36,
+    94.93
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "D3",
+   "layer": "B.Silkscreen",
+   "x": 160.0,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    159.14,
+    93.78,
+    160.82,
+    94.93
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "D4",
+   "layer": "B.Silkscreen",
+   "x": 157.46,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    156.55,
+    93.73,
+    158.28,
+    94.93
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D5",
+   "layer": "B.Silkscreen",
+   "x": 154.92,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    154.06,
+    93.78,
+    155.74,
+    94.93
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D6",
+   "layer": "B.Silkscreen",
+   "x": 152.38,
+   "y": 94.4,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    151.52,
+    93.78,
+    153.2,
+    94.93
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "D7",
+   "layer": "B.Silkscreen",
+   "x": 152.38,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    151.47,
+    104.98,
+    153.2,
+    106.13
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "D8",
+   "layer": "B.Silkscreen",
+   "x": 154.92,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    154.06,
+    104.98,
+    155.74,
+    106.13
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "D9",
+   "layer": "B.Silkscreen",
+   "x": 157.46,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    156.6,
+    104.98,
+    158.28,
+    106.13
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "D10",
+   "layer": "B.Silkscreen",
+   "x": 160.0,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.8,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    158.91,
+    104.98,
+    161.05,
+    106.13
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "3V3",
+   "layer": "B.Silkscreen",
+   "x": 162.54,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.8,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    161.51,
+    104.98,
+    163.61,
+    106.13
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "GND",
+   "layer": "B.Silkscreen",
+   "x": 165.08,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.8,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    163.93,
+    104.98,
+    166.23,
+    106.13
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "5V",
+   "layer": "B.Silkscreen",
+   "x": 167.62,
+   "y": 105.6,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    166.73,
+    104.98,
+    168.41,
+    106.13
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "XIAO",
+   "layer": "B.Silkscreen",
+   "x": 150.0,
+   "y": 92.4,
+   "rotation": 0,
+   "size": {
+    "width": 0.8,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    148.74,
+    91.78,
+    151.3,
+    92.93
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "XIAO",
+   "layer": "B.Silkscreen",
+   "x": 150.0,
+   "y": 107.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.8,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    148.74,
+    106.98,
+    151.3,
+    108.13
+   ],
+   "vias_under": 3
+  },
+  {
+   "text": "D0=IO1",
+   "layer": "B.Silkscreen",
+   "x": 165.2,
+   "y": 96.4,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    160.1,
+    95.78,
+    164.96,
+    96.93
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "D1=IO0",
+   "layer": "B.Silkscreen",
+   "x": 165.2,
+   "y": 97.85,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    160.09,
+    97.23,
+    164.96,
+    98.38
+   ],
+   "vias_under": 3
+  },
+  {
+   "text": "D2=IO25",
+   "layer": "B.Silkscreen",
+   "x": 165.2,
+   "y": 99.3,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    159.24,
+    98.68,
+    164.96,
+    99.83
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D3=IO7",
+   "layer": "B.Silkscreen",
+   "x": 165.2,
+   "y": 100.75,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    160.05,
+    100.13,
+    164.96,
+    101.28
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "D4=IO23",
+   "layer": "B.Silkscreen",
+   "x": 158.7,
+   "y": 96.4,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    152.74,
+    95.73,
+    158.46,
+    96.93
+   ],
+   "vias_under": 4
+  },
+  {
+   "text": "D5=IO24",
+   "layer": "B.Silkscreen",
+   "x": 158.7,
+   "y": 97.85,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    152.7,
+    97.18,
+    158.46,
+    98.38
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D6=IO11",
+   "layer": "B.Silkscreen",
+   "x": 158.7,
+   "y": 99.3,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    152.74,
+    98.68,
+    158.46,
+    99.83
+   ],
+   "vias_under": 5
+  },
+  {
+   "text": "D7=IO12",
+   "layer": "B.Silkscreen",
+   "x": 158.7,
+   "y": 100.75,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    152.74,
+    100.13,
+    158.46,
+    101.28
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "D8=IO8",
+   "layer": "B.Silkscreen",
+   "x": 152.2,
+   "y": 97.85,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    147.1,
+    97.23,
+    151.96,
+    98.38
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "D9=IO9",
+   "layer": "B.Silkscreen",
+   "x": 152.2,
+   "y": 99.3,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    147.09,
+    98.68,
+    151.96,
+    99.83
+   ],
+   "vias_under": 4
+  },
+  {
+   "text": "D10=IO10",
+   "layer": "B.Silkscreen",
+   "x": 152.2,
+   "y": 100.75,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    145.38,
+    100.13,
+    151.96,
+    101.28
+   ],
+   "vias_under": 5
+  },
+  {
+   "text": "DOPAL-ODPAL r0.1",
+   "layer": "B.Silkscreen",
+   "x": 165.2,
+   "y": 103.0,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.2
+   },
+   "thickness": 0.2,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    150.73,
+    102.24,
+    164.93,
+    103.65
+   ],
+   "vias_under": 12
+  },
+  {
+   "text": "VBAT=IO6 x4.917",
+   "layer": "B.Silkscreen",
+   "x": 148.45,
+   "y": 102.7,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    137.3,
+    102.03,
+    148.35,
+    103.23
+   ],
+   "vias_under": 5
+  },
+  {
+   "text": "PA EN=IO26 TOGGLE",
+   "layer": "B.Silkscreen",
+   "x": 148.45,
+   "y": 104.05,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    135.24,
+    103.43,
+    148.23,
+    104.58
+   ],
+   "vias_under": 12
+  },
+  {
+   "text": "PA DET=IO2",
+   "layer": "B.Silkscreen",
+   "x": 148.45,
+   "y": 105.4,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    140.79,
+    104.78,
+    148.23,
+    105.93
+   ],
+   "vias_under": 3
+  },
+  {
+   "text": "TEMP=IO5",
+   "layer": "B.Silkscreen",
+   "x": 148.45,
+   "y": 106.75,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    142.04,
+    106.13,
+    148.35,
+    107.28
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "LED=IO27",
+   "layer": "B.Silkscreen",
+   "x": 148.45,
+   "y": 108.1,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    142.12,
+    107.48,
+    148.23,
+    108.63
+   ],
+   "vias_under": 1
+  },
+  {
+   "text": "LINK PINS",
+   "layer": "B.Silkscreen",
+   "x": 146.5,
+   "y": 95.0,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    139.68,
+    94.38,
+    146.26,
+    95.53
+   ],
+   "vias_under": 6
+  },
+  {
+   "text": "GND IO4 IO3",
+   "layer": "B.Silkscreen",
+   "x": 146.5,
+   "y": 96.4,
+   "rotation": 0,
+   "size": {
+    "width": 0.9,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    137.92,
+    95.73,
+    146.31,
+    96.93
+   ],
+   "vias_under": 8
+  },
+  {
+   "text": "DC IN",
+   "layer": "B.Silkscreen",
+   "x": 115.5,
+   "y": 101.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    111.88,
+    100.98,
+    115.28,
+    102.13
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "7-12.6V",
+   "layer": "B.Silkscreen",
+   "x": 115.5,
+   "y": 103.1,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    109.98,
+    102.48,
+    115.36,
+    103.63
+   ],
+   "vias_under": 6
+  },
+  {
+   "text": "2S-3S ONLY",
+   "layer": "B.Silkscreen",
+   "x": 115.5,
+   "y": 104.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    107.27,
+    103.98,
+    115.36,
+    105.13
+   ],
+   "vias_under": 4
+  },
+  {
+   "text": "ANT FIRST",
+   "layer": "B.Silkscreen",
+   "x": 115.5,
+   "y": 106.1,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    109.05,
+    105.48,
+    115.4,
+    106.63
+   ],
+   "vias_under": 4
+  },
+  {
+   "text": "HEATSINK=GND",
+   "layer": "B.Silkscreen",
+   "x": 115.5,
+   "y": 107.6,
+   "rotation": 0,
+   "size": {
+    "width": 0.75,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "left",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    106.97,
+    106.98,
+    115.3,
+    108.13
+   ],
+   "vias_under": 4
+  },
+  {
+   "text": "GND",
+   "layer": "B.Silkscreen",
+   "x": 117.8,
+   "y": 92.0,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    116.59,
+    91.38,
+    119.01,
+    92.53
+   ],
+   "vias_under": 0
+  },
+  {
+   "text": "PA EN",
+   "layer": "B.Silkscreen",
+   "x": 127.8,
+   "y": 91.95,
+   "rotation": 0,
+   "size": {
+    "width": 0.85,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    125.98,
+    91.33,
+    129.62,
+    92.48
+   ],
+   "vias_under": 2
+  },
+  {
+   "text": "3V3",
+   "layer": "B.Silkscreen",
+   "x": 148.2,
+   "y": 96.0,
+   "rotation": 0,
+   "size": {
+    "width": 1.0,
+    "height": 1.0
+   },
+   "thickness": 0.15,
+   "justification": {
+    "horizontal": "center",
+    "vertical": "center"
+   },
+   "mirrored": true,
+   "bbox_mm": [
+    146.93,
+    95.38,
+    149.52,
+    96.53
+   ],
+   "vias_under": 1
+  }
+ ],
+ "lines": [
+  {
+   "layer": "F.Silkscreen",
+   "start": [
+    162.8,
+    93.44
+   ],
+   "end": [
+    162.95,
+    94.0
+   ],
+   "width": 0.15,
+   "purpose": "leader from label 25 to J3 pin 3"
+  },
+  {
+   "layer": "F.Silkscreen",
+   "start": [
+    164.5,
+    106.72
+   ],
+   "end": [
+    164.4,
+    106.6
+   ],
+   "width": 0.15,
+   "purpose": "leader from label GND to J3 pin 13"
+  }
+ ],
+ "boxes": [],
+ "changed_footprint_graphics": [
+  {
+   "ref": "U5",
+   "action": "modify",
+   "reason": "silk_edge_clearance: dot was on the board edge; moved beside pin 1",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "1a5c0939-b7ba-4500-90e1-78c4168fde88",
+    "kind": "circle",
+    "center": [
+     145.75,
+     91.07
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "1a5c0939-b7ba-4500-90e1-78c4168fde88",
+    "kind": "circle",
+    "center": [
+     146.35,
+     91.7
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   }
+  },
+  {
+   "ref": "D8",
+   "action": "modify",
+   "reason": "silk_edge_clearance: cathode bar shortened, kept",
+   "old": {
+    "layer": "B.Silkscreen",
+    "uuid": "29e03c30-a402-4596-b94c-58382910289e",
+    "kind": "segment",
+    "start": [
+     108.2,
+     96.96
+    ],
+    "end": [
+     106.5,
+     96.96
+    ],
+    "width": 0.12
+   },
+   "new": {
+    "layer": "B.Silkscreen",
+    "uuid": "29e03c30-a402-4596-b94c-58382910289e",
+    "kind": "segment",
+    "start": [
+     108.2,
+     96.96
+    ],
+    "end": [
+     106.77,
+     96.96
+    ],
+    "width": 0.12
+   }
+  },
+  {
+   "ref": "U6",
+   "action": "modify",
+   "reason": "silk_over_copper on NTC1.2: moved to the corner beside pin 1",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "9ea4c4e1-d808-4ace-ac85-2cfaeaa97e3a",
+    "kind": "circle",
+    "center": [
+     126.125,
+     104.78
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "9ea4c4e1-d808-4ace-ac85-2cfaeaa97e3a",
+    "kind": "circle",
+    "center": [
+     126.46,
+     104.33
+    ],
+    "radius": 0.099999,
+    "width": 0.1
+   }
+  },
+  {
+   "ref": "FL1",
+   "action": "modify",
+   "reason": "silk_over_copper on C75.1: moved above pin 1",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "05c1cc28-b668-4226-8ad4-76f7cbaf532d",
+    "kind": "circle",
+    "center": [
+     116.445,
+     101.6
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "05c1cc28-b668-4226-8ad4-76f7cbaf532d",
+    "kind": "circle",
+    "center": [
+     115.8,
+     100.34
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   }
+  },
+  {
+   "ref": "U8",
+   "action": "modify",
+   "reason": "silk_over_copper on R35.1: moved beside pin 1",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "388a7879-6826-41a7-bb41-89d84a500ff3",
+    "kind": "circle",
+    "center": [
+     126.4,
+     102.6
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "388a7879-6826-41a7-bb41-89d84a500ff3",
+    "kind": "circle",
+    "center": [
+     126.28,
+     103.1
+    ],
+    "radius": 0.1,
+    "width": 0.1
+   }
+  },
+  {
+   "ref": "J1",
+   "action": "modify",
+   "reason": "silk_over_copper on F1.1",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "fdc6ab13-42f8-411e-99ba-e6375f4c470f",
+    "kind": "text",
+    "text": "+",
+    "x": 112.5,
+    "y": 106.2,
+    "size": 1.5,
+    "thickness": 0.25
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "fdc6ab13-42f8-411e-99ba-e6375f4c470f",
+    "kind": "text",
+    "text": "+",
+    "x": 112.5,
+    "y": 106.7,
+    "size": 1.2,
+    "thickness": 0.2
+   }
+  },
+  {
+   "ref": "J1",
+   "action": "modify",
+   "reason": "silk_over_copper on C30.2",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "07745fec-b20e-4359-a133-13e669171369",
+    "kind": "text",
+    "text": "-",
+    "x": 121.3,
+    "y": 106.2,
+    "size": 1.5,
+    "thickness": 0.25
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "07745fec-b20e-4359-a133-13e669171369",
+    "kind": "text",
+    "text": "-",
+    "x": 121.2,
+    "y": 106.7,
+    "size": 1.1,
+    "thickness": 0.2
+   }
+  },
+  {
+   "ref": "D2",
+   "action": "modify",
+   "reason": "not a DRC item: cathode bar shortened by 0.26 mm for header label 3V3",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "191f1e80-af8a-4fbc-bca6-4a3736c944da",
+    "kind": "segment",
+    "start": [
+     162.91,
+     105.71
+    ],
+    "end": [
+     162.91,
+     103.69
+    ],
+    "width": 0.12
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "191f1e80-af8a-4fbc-bca6-4a3736c944da",
+    "kind": "segment",
+    "start": [
+     162.91,
+     105.45
+    ],
+    "end": [
+     162.91,
+     103.69
+    ],
+    "width": 0.12
+   }
+  },
+  {
+   "ref": "J6",
+   "action": "modify",
+   "reason": "dot overlapped pad FL1.3 (found by script, not a DRC item)",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "c815ccbe-1812-4f25-a4bb-819263ea11f3",
+    "kind": "circle",
+    "center": [
+     111.6,
+     101.6
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "c815ccbe-1812-4f25-a4bb-819263ea11f3",
+    "kind": "circle",
+    "center": [
+     111.47,
+     101.05
+    ],
+    "radius": 0.075,
+    "width": 0.1
+   }
+  },
+  {
+   "ref": "L2",
+   "action": "modify",
+   "reason": "dot was 0.015 mm from U3 pad 2 and looked like a U3 mark; moved to L2 corner beside its pin 1",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "45add699-323e-4b3c-b6ac-bb4e4702fa5a",
+    "kind": "circle",
+    "center": [
+     154.7,
+     102.96
+    ],
+    "radius": 0.15,
+    "width": 0.1
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "uuid": "45add699-323e-4b3c-b6ac-bb4e4702fa5a",
+    "kind": "circle",
+    "center": [
+     153.2,
+     102.76
+    ],
+    "radius": 0.099999,
+    "width": 0.1
+   }
+  },
+  {
+   "ref": "D3",
+   "action": "modify",
+   "reason": "0.05 mm from pad J2.B6: made smaller",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "870d799a-8543-4e53-ac0d-cc65c72fc3c8",
+    "kind": "polygon",
+    "start": [
+     0.0,
+     0.0
+    ],
+    "end": [
+     0.0,
+     0.0
+    ],
+    "width": 0.12,
+    "points": [
+     [
+      163.24,
+      99.28
+     ],
+     [
+      163.43,
+      99.14
+     ],
+     [
+      163.43,
+      99.42
+     ]
+    ]
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "kind": "polygon",
+    "points": [
+     [
+      163.2607,
+      99.28
+     ],
+     [
+      163.3747,
+      99.196
+     ],
+     [
+      163.3747,
+      99.364
+     ]
+    ],
+    "width": 0.12
+   }
+  },
+  {
+   "ref": "U7",
+   "action": "modify",
+   "reason": "0.01 mm from pad C22.2: made smaller",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "ada7c0d2-38e9-47f8-801a-5f79a509170d",
+    "kind": "polygon",
+    "start": [
+     0.0,
+     0.0
+    ],
+    "end": [
+     0.0,
+     0.0
+    ],
+    "width": 0.12,
+    "points": [
+     [
+      129.59,
+      95.87
+     ],
+     [
+      129.83,
+      96.2
+     ],
+     [
+      129.35,
+      96.2
+     ]
+    ]
+   },
+   "new": {
+    "layer": "F.Silkscreen",
+    "kind": "polygon",
+    "points": [
+     [
+      129.59,
+      95.886
+     ],
+     [
+      129.758,
+      96.117
+     ],
+     [
+      129.422,
+      96.117
+     ]
+    ],
+    "width": 0.12
+   }
+  },
+  {
+   "ref": "D8",
+   "action": "delete",
+   "reason": "silk_edge_clearance: body side line on the board edge",
+   "old": {
+    "layer": "B.Silkscreen",
+    "uuid": "a5281db0-1c42-4da6-a54b-a55c32ad83a7",
+    "kind": "segment",
+    "start": [
+     106.5,
+     96.96
+    ],
+    "end": [
+     106.5,
+     94.3
+    ],
+    "width": 0.12
+   },
+   "new": null
+  },
+  {
+   "ref": "C22",
+   "action": "delete",
+   "reason": "silk_overlap with U7 pin 1 triangle; body tick only",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "8863e132-f2d3-41f8-ba0d-7f12c3d9e9de",
+    "kind": "segment",
+    "start": [
+     129.442164,
+     96.21
+    ],
+    "end": [
+     129.657836,
+     96.21
+    ],
+    "width": 0.12
+   },
+   "new": null
+  },
+  {
+   "ref": "NTC1",
+   "action": "delete",
+   "reason": "silk_overlap with U6 pin 1 dot; body tick only",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "046d556a-7fce-43bc-afd0-75da888ef3ad",
+    "kind": "segment",
+    "start": [
+     126.13,
+     105.203641
+    ],
+    "end": [
+     126.13,
+     104.896359
+    ],
+    "width": 0.12
+   },
+   "new": null
+  },
+  {
+   "ref": "D2",
+   "action": "delete",
+   "reason": "not a DRC item: body side line removed to make room for header labels 10 and 3V3; cathode bar kept",
+   "old": {
+    "layer": "F.Silkscreen",
+    "uuid": "592cf54e-7586-4d88-981b-0553393f645f",
+    "kind": "segment",
+    "start": [
+     162.91,
+     105.71
+    ],
+    "end": [
+     159.15,
+     105.71
+    ],
+    "width": 0.12
+   },
+   "new": null
+  }
+ ]
+}

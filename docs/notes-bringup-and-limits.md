@@ -47,3 +47,8 @@ Last updated 2026-12-29, before the schematic was drawn. Nothing here has been m
 - UART link: GPIO3 carries commands, GPIO4 carries replies. All transmitters on the link must be open-drain, including the host.
 - Node numbers, addressed replies, commands under 128 bytes, about 70 ms apart.
 - Host program: passes USB terminal commands to the addressed node.
+
+## Soldering by hand
+- The PA (U8) must be soldered to its centre pad: that joint carries nearly all its heat. The vias under it are open. After reflow, feed solder into them from the back until they are full, then wick the back flat so the heatsink sits flush.
+- ESP32, PA, converter and eFuse have pads underneath: use paste and hot air or a hotplate, not only an iron. A stencil helps a lot.
+- Check for shorts on VIN_PROT, +5V_PA, +5V_SYS and +3V3 to GND before the first power-up.

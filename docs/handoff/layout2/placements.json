@@ -1,0 +1,1170 @@
+[
+ {
+  "ref": "C1",
+  "x": 110.52,
+  "y": 98.59,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "C10",
+  "x": 124.3,
+  "y": 92.28,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C11",
+  "x": 124.3,
+  "y": 94.245,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C12",
+  "x": 124.3,
+  "y": 96.21,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C13",
+  "x": 161.65,
+  "y": 96.3,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "C14",
+  "x": 152.65,
+  "y": 104.3,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "C15",
+  "x": 157.65,
+  "y": 100.95,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C2",
+  "x": 114.15,
+  "y": 93.17,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C20",
+  "x": 138.7,
+  "y": 94.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C21",
+  "x": 147.25,
+  "y": 108.0,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "C22",
+  "x": 129.55,
+  "y": 96.57,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C23",
+  "x": 127.5,
+  "y": 96.57,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C24",
+  "x": 150.4,
+  "y": 103.15,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C25",
+  "x": 128.8,
+  "y": 93.42,
+  "rotation": 180.0,
+  "side": "B",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C26",
+  "x": 129.45,
+  "y": 104.82,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C27",
+  "x": 150.4,
+  "y": 100.95,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C3",
+  "x": 109.15,
+  "y": 92.58,
+  "rotation": 90.0,
+  "side": "B",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C30",
+  "x": 122.47,
+  "y": 105.59,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "C31",
+  "x": 123.75,
+  "y": 105.02,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C32",
+  "x": 124.77,
+  "y": 105.05,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C33",
+  "x": 125.45,
+  "y": 98.64,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C34",
+  "x": 129.38,
+  "y": 99.9,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C35",
+  "x": 127.4,
+  "y": 98.86,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C36",
+  "x": 125.99,
+  "y": 107.64,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C37",
+  "x": 129.44,
+  "y": 107.64,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C38",
+  "x": 150.4,
+  "y": 105.35,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C4",
+  "x": 119.63,
+  "y": 99.82,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C40",
+  "x": 139.25,
+  "y": 104.45,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C41",
+  "x": 141.6,
+  "y": 103.98,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C42",
+  "x": 141.6,
+  "y": 104.95,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C43",
+  "x": 145.3,
+  "y": 104.71,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C44",
+  "x": 146.45,
+  "y": 105.2,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C45",
+  "x": 149.5,
+  "y": 97.22,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C46",
+  "x": 140.25,
+  "y": 97.15,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C47",
+  "x": 140.25,
+  "y": 98.13,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C48",
+  "x": 138.25,
+  "y": 99.07,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C49",
+  "x": 138.25,
+  "y": 98.1,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C5",
+  "x": 116.2,
+  "y": 97.4,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "C50",
+  "x": 138.25,
+  "y": 97.13,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C51",
+  "x": 140.25,
+  "y": 100.18,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C52",
+  "x": 138.25,
+  "y": 101.02,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C53",
+  "x": 140.25,
+  "y": 101.15,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C54",
+  "x": 146.2,
+  "y": 95.48,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C55",
+  "x": 146.75,
+  "y": 93.9,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C56",
+  "x": 140.85,
+  "y": 106.85,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C57",
+  "x": 144.53,
+  "y": 107.43,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C58",
+  "x": 148.4,
+  "y": 105.5,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C59",
+  "x": 138.7,
+  "y": 95.7,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C6",
+  "x": 113.82,
+  "y": 92.3,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C60",
+  "x": 138.25,
+  "y": 100.05,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C61",
+  "x": 149.5,
+  "y": 96.0,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C7",
+  "x": 113.76,
+  "y": 94.35,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C70",
+  "x": 140.15,
+  "y": 102.68,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C71",
+  "x": 136.75,
+  "y": 101.72,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C72",
+  "x": 135.33,
+  "y": 102.2,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C73",
+  "x": 127.25,
+  "y": 101.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C74",
+  "x": 120.0,
+  "y": 101.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C75",
+  "x": 116.8,
+  "y": 101.12,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0402_1005Metric"
+ },
+ {
+  "ref": "C8",
+  "x": 113.76,
+  "y": 96.4,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric"
+ },
+ {
+  "ref": "C9",
+  "x": 121.85,
+  "y": 96.7,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric"
+ },
+ {
+  "ref": "D1",
+  "x": 112.24,
+  "y": 95.46,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Diode_SMD:D_SMA"
+ },
+ {
+  "ref": "D2",
+  "x": 160.55,
+  "y": 104.7,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Diode_SMD:D_SMF"
+ },
+ {
+  "ref": "D3",
+  "x": 162.3,
+  "y": 100.0,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Package_TO_SOT_SMD:SOT-553"
+ },
+ {
+  "ref": "D4",
+  "x": 158.35,
+  "y": 96.4,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Diode_SMD:D_SOD-323F"
+ },
+ {
+  "ref": "D40",
+  "x": 138.7,
+  "y": 92.3,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "LED_SMD:LED_0402_1005Metric"
+ },
+ {
+  "ref": "D5",
+  "x": 138.2,
+  "y": 107.2,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Diode_SMD:D_SOD-323F"
+ },
+ {
+  "ref": "D6",
+  "x": 134.5,
+  "y": 107.14,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Package_TO_SOT_SMD:SOT-23"
+ },
+ {
+  "ref": "D7",
+  "x": 133.79,
+  "y": 98.71,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Package_TO_SOT_SMD:SOT-553"
+ },
+ {
+  "ref": "D8",
+  "x": 107.35,
+  "y": 95.35,
+  "rotation": 90.0,
+  "side": "B",
+  "footprint": "Diode_SMD:D_SOD-323"
+ },
+ {
+  "ref": "F1",
+  "x": 110.25,
+  "y": 105.05,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:SF-1206F"
+ },
+ {
+  "ref": "FL1",
+  "x": 113.9,
+  "y": 101.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:LFCN-6000_1206-4"
+ },
+ {
+  "ref": "J1",
+  "x": 116.9,
+  "y": 106.2,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "dopal:DC_Input_Pads"
+ },
+ {
+  "ref": "J2",
+  "x": 164.491,
+  "y": 100.0,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:USB_C_ST-USB-3316T"
+ },
+ {
+  "ref": "J3",
+  "x": 160.0,
+  "y": 100.0,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "dopal:XIAO_Header_14P"
+ },
+ {
+  "ref": "J4",
+  "x": 134.25,
+  "y": 94.4,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal"
+ },
+ {
+  "ref": "J5",
+  "x": 134.25,
+  "y": 94.4,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal"
+ },
+ {
+  "ref": "J6",
+  "x": 109.15,
+  "y": 101.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:U.FL-R-SMT-1"
+ },
+ {
+  "ref": "L1",
+  "x": 118.85,
+  "y": 93.55,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "dopal:L_XFL4020"
+ },
+ {
+  "ref": "L2",
+  "x": 154.7,
+  "y": 100.95,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "dopal:L_XFL3012"
+ },
+ {
+  "ref": "L40",
+  "x": 140.25,
+  "y": 99.1,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Inductor_SMD:L_0402_1005Metric"
+ },
+ {
+  "ref": "L41",
+  "x": 144.25,
+  "y": 104.58,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Inductor_SMD:L_0402_1005Metric"
+ },
+ {
+  "ref": "L5",
+  "x": 129.38,
+  "y": 98.86,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Inductor_SMD:L_0402_1005Metric"
+ },
+ {
+  "ref": "NTC1",
+  "x": 125.75,
+  "y": 105.05,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "Q1",
+  "x": 108.7,
+  "y": 92.71,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "dopal:DMP3028LFDE_U-DFN2020-6E"
+ },
+ {
+  "ref": "R1",
+  "x": 108.05,
+  "y": 92.58,
+  "rotation": 90.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R10",
+  "x": 162.3,
+  "y": 101.85,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R11",
+  "x": 162.3,
+  "y": 98.15,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R12",
+  "x": 160.3,
+  "y": 98.5,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R13",
+  "x": 160.3,
+  "y": 99.55,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R14",
+  "x": 157.0,
+  "y": 104.1,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R15",
+  "x": 157.0,
+  "y": 105.1,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R16",
+  "x": 161.7,
+  "y": 94.7,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R17",
+  "x": 124.9,
+  "y": 92.28,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R18",
+  "x": 114.66,
+  "y": 98.39,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R19",
+  "x": 150.4,
+  "y": 102.05,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R2",
+  "x": 108.21,
+  "y": 95.19,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R20",
+  "x": 140.8,
+  "y": 94.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R21",
+  "x": 138.7,
+  "y": 93.5,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R24",
+  "x": 150.4,
+  "y": 104.25,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R25",
+  "x": 137.8,
+  "y": 98.8,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R26",
+  "x": 137.8,
+  "y": 97.6,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R27",
+  "x": 132.06,
+  "y": 98.69,
+  "rotation": 90.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R28",
+  "x": 135.51,
+  "y": 98.69,
+  "rotation": 90.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R29",
+  "x": 130.28,
+  "y": 93.4,
+  "rotation": 90.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R3",
+  "x": 108.91,
+  "y": 98.05,
+  "rotation": 180.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R31",
+  "x": 123.76,
+  "y": 106.94,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R32",
+  "x": 127.4,
+  "y": 99.9,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R33",
+  "x": 121.9,
+  "y": 94.07,
+  "rotation": 180.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R34",
+  "x": 124.2,
+  "y": 93.7,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R35",
+  "x": 127.28,
+  "y": 102.63,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R36",
+  "x": 127.28,
+  "y": 103.66,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R37",
+  "x": 130.92,
+  "y": 103.68,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R38",
+  "x": 130.92,
+  "y": 104.68,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R4",
+  "x": 108.48,
+  "y": 98.01,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R40",
+  "x": 148.4,
+  "y": 106.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R41",
+  "x": 140.8,
+  "y": 95.7,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R42",
+  "x": 140.8,
+  "y": 92.3,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R43",
+  "x": 150.4,
+  "y": 99.85,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R44",
+  "x": 149.4,
+  "y": 94.7,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R45",
+  "x": 136.75,
+  "y": 99.58,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R5",
+  "x": 111.53,
+  "y": 92.79,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R6",
+  "x": 114.97,
+  "y": 98.83,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R7",
+  "x": 114.97,
+  "y": 97.83,
+  "rotation": 180.0,
+  "side": "B",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R70",
+  "x": 138.6,
+  "y": 102.2,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R71",
+  "x": 131.6,
+  "y": 102.11,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R72",
+  "x": 130.15,
+  "y": 101.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R73",
+  "x": 128.7,
+  "y": 102.11,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R8",
+  "x": 123.78,
+  "y": 97.71,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "R9",
+  "x": 122.01,
+  "y": 98.67,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "Resistor_SMD:R_0402_1005Metric"
+ },
+ {
+  "ref": "SW1",
+  "x": 134.4,
+  "y": 104.05,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:SW_CK_KXT321LHS"
+ },
+ {
+  "ref": "SW2",
+  "x": 133.4,
+  "y": 99.35,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:SW_CK_KXT321LHS"
+ },
+ {
+  "ref": "TP1",
+  "x": 122.8,
+  "y": 92.13,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+ },
+ {
+  "ref": "TP2",
+  "x": 151.0,
+  "y": 96.0,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+ },
+ {
+  "ref": "TP3",
+  "x": 113.14,
+  "y": 98.46,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+ },
+ {
+  "ref": "TP4",
+  "x": 126.84,
+  "y": 93.41,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+ },
+ {
+  "ref": "TP5",
+  "x": 119.84,
+  "y": 93.61,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+ },
+ {
+  "ref": "TP6",
+  "x": 117.79,
+  "y": 93.61,
+  "rotation": 0.0,
+  "side": "B",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+ },
+ {
+  "ref": "U1",
+  "x": 110.49,
+  "y": 95.46,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "dopal:TPS259474_RPW0010A"
+ },
+ {
+  "ref": "U2",
+  "x": 119.0,
+  "y": 97.6,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "dopal:TPS63070_RNM0015A"
+ },
+ {
+  "ref": "U3",
+  "x": 154.7,
+  "y": 104.25,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "Package_TO_SOT_SMD:Texas_R-PDSO-N6_DRL-6"
+ },
+ {
+  "ref": "U4",
+  "x": 145.0,
+  "y": 100.0,
+  "rotation": 90.0,
+  "side": "F",
+  "footprint": "dopal:ESP32-C5_QFN-48_6x6mm_EP4.7mm"
+ },
+ {
+  "ref": "U5",
+  "x": 145.0,
+  "y": 93.12,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "dopal:USON-8_3x2mm"
+ },
+ {
+  "ref": "U6",
+  "x": 127.6,
+  "y": 105.28,
+  "rotation": 0.0,
+  "side": "F",
+  "footprint": "dopal:TMP302_SOT-563"
+ },
+ {
+  "ref": "U7",
+  "x": 128.14,
+  "y": 94.36,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5"
+ },
+ {
+  "ref": "U8",
+  "x": 123.8,
+  "y": 101.6,
+  "rotation": 180.0,
+  "side": "F",
+  "footprint": "dopal:SE5004L_QFN-20_4x4mm"
+ },
+ {
+  "ref": "Y1",
+  "x": 142.5,
+  "y": 106.88,
+  "rotation": -90.0,
+  "side": "F",
+  "footprint": "dopal:Crystal_1612-4Pin"
+ }
+]

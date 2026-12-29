@@ -1,0 +1,30 @@
+(version 1)
+
+(rule "Plan minimums"
+  (constraint clearance (min 0.15mm))
+  (constraint track_width (min 0.1mm))
+  (constraint edge_clearance (min 0.3mm))
+  (constraint hole_clearance (min 0.2mm))
+  (constraint hole_size (min 0.2mm))
+  (constraint hole_to_hole (min 0.2mm))
+  (constraint via_diameter (min 0.45mm)))
+
+(rule "VBAT and VIN clearance"
+  (condition "A.NetName == '/power/VBAT_IN' || A.NetName == '/power/VBAT_F' || A.NetName == '/power/VBAT_P' || A.NetName == 'VIN_PROT'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "U4 fan-out clearance"
+  (condition "A.intersectsArea('U4_FANOUT') || A.intersectsArea('FLASH_FANOUT')")
+  (constraint clearance (min 0.1mm)))
+
+(rule "U4 fan-out vias"
+  (condition "A.intersectsArea('U4_FANOUT')")
+  (constraint via_diameter (min 0.4mm)))
+
+(rule "Pads of one footprint"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent == B.Parent")
+  (constraint clearance (min 0.1mm)))
+
+(rule "RF50 to pours"
+  (condition "B.Type == 'Zone' && (A.NetName == 'RF_C5' || A.NetName == '/pa_rf/RF_M1' || A.NetName == '/pa_rf/RF_M2' || A.NetName == '/pa_rf/RF_PAD' || A.NetName == '/pa_rf/PA_IN' || A.NetName == '/pa_rf/PA_OUT' || A.NetName == '/pa_rf/RF_A' || A.NetName == '/pa_rf/RF_ANT')")
+  (constraint clearance (min 0.2mm)))
