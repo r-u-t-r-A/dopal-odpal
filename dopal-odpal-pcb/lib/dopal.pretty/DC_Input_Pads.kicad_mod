@@ -1,0 +1,104 @@
+(footprint "DC_Input_Pads"
+	(version 20260206)
+	(generator "copperpour")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DC input, two surface solder pads for about 20 AWG wire (0.81mm conductor). Pad 1 = plus, pad 2 = minus (GND). Pads 2.5x4mm, 4.5mm pitch, no paste. Own design, no datasheet.")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "9cf55cb7-c357-40ce-8e11-4c1271921042")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DC_Input_Pads"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "abf5cb05-bdac-4882-bb7d-5be176cfe068")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8017c7d0-dc90-4ac8-95a3-2cbc671d862d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd1afbd5-4d0d-4eb2-868d-0b91d56fe235")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4 -2.5)
+		(end 4 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "02db610c-7c0b-4526-b6f4-9a0b0b161589")
+	)
+	(fp_poly
+		(pts
+			(xy -3.5 -1) (xy -2.5 -2) (xy 3.5 -2) (xy 3.5 2) (xy -3.5 2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "184ba4b7-ac2d-45a7-b1db-07e95d41c3c4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f427d725-df3c-4fd5-9715-1f14811d6a3a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "+" (at -4.4 0 0) (layer "F.SilkS") (uuid "484d3105-9cb2-41b3-afcb-7ad2a4f04ae4") (effects (font (size 1.5 1.5) (thickness 0.25))))
+	(fp_text user "-" (at 4.4 0 0) (layer "F.SilkS") (uuid "50d1e296-6a96-4b9f-904a-dd6acfa1cd83") (effects (font (size 1.5 1.5) (thickness 0.25))))
+	(pad "1" smd roundrect
+		(at -2.25 0)
+		(size 2.5 4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.1)
+		(uuid "2c7c56c7-d648-4822-97cf-c47f75e80827")
+	)
+	(pad "2" smd roundrect
+		(at 2.25 0)
+		(size 2.5 4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.1)
+		(uuid "1aa28180-b038-4417-a5db-57990a2bd699")
+	)
+	(embedded_fonts no)
+)

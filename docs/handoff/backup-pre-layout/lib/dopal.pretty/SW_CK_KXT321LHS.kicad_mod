@@ -1,0 +1,119 @@
+(footprint "SW_CK_KXT321LHS"
+	(version 20260206)
+	(generator "copperpour")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C&K KXT321LHS tactile switch, 3.0 x 2.0 mm, 2 pads, LCSC C221821. Pads from the user's easyeda2kicad import SW-SMD_L3.0-W2.0-LS3.5; not checked against the manufacturer drawing.")
+	(property "Reference" "REF**"
+		(at 0 -2.25 0)
+		(layer "F.SilkS")
+		(uuid "0e31aee8-267e-4a6a-b91b-43523d1d0cf4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_CK_KXT321LHS"
+		(at 0 2.25 0)
+		(layer "F.Fab")
+		(uuid "fc6f9056-b285-48a0-be45-c3b9c12bf42c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e65a07a4-a56a-4fb7-a8e7-16a0862d281b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a563c941-50bc-4c3b-9800-d35acd9ef9da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.61 -1.11)
+		(end 1.61 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91e237fb-0506-4ef5-851b-bbb03cd9683f")
+	)
+	(fp_line
+		(start -1.61 1.11)
+		(end 1.61 1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a7a15f8-079f-46a5-8185-a86fd837852c")
+	)
+	(fp_rect
+		(start -2.3 -1.25)
+		(end 2.3 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a4ade2b4-702c-4b12-bd96-893346a27703")
+	)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b0ee0f71-486d-4db9-a65a-a51176333360")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8cf2c217-a691-41c7-b0da-485069b269da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.65 0)
+		(size 0.8 1.524)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2ee13e77-3fe3-4837-ac14-4b037e477303")
+	)
+	(pad "2" smd rect
+		(at 1.65 0)
+		(size 0.8 1.524)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "66fb464a-d07a-48d3-b1d7-e2a8b3e9e8e5")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,300 @@
+NETS
++3V3 : C27.1(1) C18.1(1) C23.1(1) C31.1(1) C26.1(1) C34.1(1) U1.A2(VOS) C24.1(1) C13.1(1) C29.1(1) C30.1(1) L1.2() U6.1(VDDA6) U6.3(VDDA7) U6.6(VDDA8) U6.8(VDDPST1) U6.24(VDDPST2) U6.39(VDDPST3) U6.44(VDDA3) U6.45(VDDA4) U6.46(VDDA5) R11.2() C25.1(1) C28.1(1) C11.1(1) C12.1(1) R12.2() R13.2() C5.1(1) U10.A2(VIN) U10.B2(EN) C42.1(1) L2.2()
++3V3_OUT : U9.12(3V3) U9.12(3V3) U9.12(3V3) U9.12(3V3) C38.1(1) U10.A1(VOUT) TP1.1(T)
+- : K2.() K1.() USB1.() USB1.()
+/03 Power/BAT_VOL_READ : U3.A1(VOUT) R9.2()
+/03 Power/I_SET : R2.2() U2.C1(IREF)
+/03 Power/USB_DN : R5.1() D6.2(2) USB1.A7(A7/DN1) USB1.B7(B7/DN2)
+/03 Power/USB_DP : D7.2(2) R6.1() USB1.A6(A6/DP1) USB1.B6(B6/DP2)
+/04 Main/2.4G : C20.1(1) U6.42(ANT_2G) L3.1()
+/04 Main/5G : C19.2(2) R17.1() U6.48(ANT_5G)
+/04 Main/XTAL_N : X1.1(X1) U6.4(XTAL_N) C15.1(1)
+/04 Main/XTAL_P : L4.2() X1.3(X2) C14.2(2)
+Boot{slash}GPIO28 : C10.1(1) K2.2(2) U6.38(GPIO28) R12.1() TP2.1(T)
+Charge_LED : D4.2(-) U2.B2(NCHG)
+D0{slash}A0{slash}GPIO1 : U9.1(D0/A0/GPIO1) U9.1(D0/A0/GPIO1) U9.1(D0/A0/GPIO1) U9.1(D0/A0/GPIO1) U6.10(XTAL_32K_N)
+D10{slash}MOSI{slash}GPIO10{slash}SDIO_CMD : U9.11(D10/MOSI/GPIO10/SDIO_CMD) U9.11(D10/MOSI/GPIO10/SDIO_CMD) U9.11(D10/MOSI/GPIO10/SDIO_CMD) U9.11(D10/MOSI/GPIO10/SDIO_CMD) U6.19(GPIO10)
+D11{slash}A5{slash}GPIO6_ADC1_CH5 : C8.1(1) R10.2() R9.1() U6.15(GPIO6)
+D1{slash}GPIO0 : U9.2(D1/GPIO0) U9.2(D1/GPIO0) U9.2(D1/GPIO0) U9.2(D1/GPIO0) U6.9(XTAL_32K_P)
+D2{slash}GPIO25 : U9.3(D2/GPIO25) U9.3(D2/GPIO25) U9.3(D2/GPIO25) U9.3(D2/GPIO25) U6.35(GPIO25)
+D3{slash}GPIO7{slash}SDIO_DATA1 : U9.4(D3/GPIO7/SDIO_DATA1) U9.4(D3/GPIO7/SDIO_DATA1) U9.4(D3/GPIO7/SDIO_DATA1) U9.4(D3/GPIO7/SDIO_DATA1) U6.16(GPIO7)
+D4{slash}SDA{slash}GPIO23 : U9.5(D4/SDA/GPIO23) U9.5(D4/SDA/GPIO23) U9.5(D4/SDA/GPIO23) U9.5(D4/SDA/GPIO23) U6.33(GPIO23)
+D5{slash}SCL{slash}GPIO24 : U9.6(D5/SCL/GPIO24) U9.6(D5/SCL/GPIO24) U9.6(D5/SCL/GPIO24) U9.6(D5/SCL/GPIO24) U6.34(GPIO24)
+D6{slash}TX{slash}GPIO11 : U9.7(D6/TX/GPIO11) U9.7(D6/TX/GPIO11) U9.7(D6/TX/GPIO11) U9.7(D6/TX/GPIO11) R15.1()
+D7{slash}RX{slash}GPIO12 : U9.8(D7/RX/GPIO12) U9.8(D7/RX/GPIO12) U9.8(D7/RX/GPIO12) U9.8(D7/RX/GPIO12) U6.21(U0RXD)
+D8{slash}SCK{slash}GPIO8{slash}SDIO_DATA0 : U9.9(D8/SCK/GPIO8/SDIO_DATA0) U9.9(D8/SCK/GPIO8/SDIO_DATA0) U9.9(D8/SCK/GPIO8/SDIO_DATA0) U9.9(D8/SCK/GPIO8/SDIO_DATA0) U6.17(GPIO8)
+D9{slash}MISO{slash}GPIO9{slash}SDIO_CLK : U9.10(D9/MISO/GPIO9/SDIO_CLK) U9.10(D9/MISO/GPIO9/SDIO_CLK) U9.10(D9/MISO/GPIO9/SDIO_CLK) U9.10(D9/MISO/GPIO9/SDIO_CLK) U6.18(GPIO9)
+EN : U6.7(CHIP_PU) R11.1() C9.1(1) K1.2(2) TP8.1(T)
+ESP_USB_DN : R5.2() U6.22(GPIO13)
+ESP_USB_DP : R6.2() U6.23(GPIO14)
+GPIO26_ADC_CRL : U3.B2(EN) R22.2() U6.36(GPIO26)
+GPIO27 : U6.37(GPIO27) D3.2(-)
+MTCK_GPIO4_ADC1_CH3 : U6.13(MTCK) TP5.1(T)
+MTDI_GPIO3_ADC1_CH2 : U6.12(MTDI) TP6.1(T)
+MTDO_GPIO5_ADC1_CH4 : U6.14(MTDO) TP4.1(T)
+MTMS_GPIO2_ADC1_CH1 : U6.11(MTMS) TP7.1(T)
+Net-(ANT1-D) : C33.1(1) ANT1.1(D) R18.2()
+Net-(D3-+) : R13.1() D3.1(+)
+Net-(D4-+) : D4.1(+) R14.1()
+Net-(U1-EN) : C37.1(1) U1.C2(EN) R19.2()
+Net-(U1-MODE) : U1.C1(MODE) R3.2()
+Net-(U1-SW) : U1.B2(SW) L1.1()
+Net-(U4-EN) : R16.2() U4.B2(EN) R23.1()
+Net-(U6-U0TXD) : R15.2() U6.20(U0TXD)
+Net-(U6-VDDA1) : C17.1(1) U6.40(VDDA1) U6.41(VDDA2) L2.1()
+Net-(U6-XTAL_P) : L4.1() U6.5(XTAL_P)
+Net-(U7-2.4G) : C22.1(1) U7.3(2.4G) L3.2()
+Net-(U7-5G) : R17.2() C21.2(2) U7.1(5G)
+Net-(U7-COM) : U7.6(COM) R18.1() C32.1(1)
+Net-(U8-PR1) : R7.1() U8.4(PR1) R8.2()
+Net-(U8-ST) : U8.8(ST) R21.1()
+Net-(USB1-A5{slash}CC1) : R1.2() USB1.A5(A5/CC1)
+Net-(USB1-B5{slash}CC2) : R4.1() USB1.B5(B5/CC2)
+SPICLK : U5.6(CLK) U6.31(SPICLK)
+SPICS0 : U5.1(~{CS}) R20.1() U6.26(SPICS0)
+SPID : U5.5(DI(IO0)) U6.32(SPID)
+SPIHD : U5.7(~{HOLD}) U6.30(SPIHD)
+SPIQ : U5.2(DO(IO1)) U6.27(SPIQ)
+SPIWP : U5.3(~{WP}) U6.28(SPIWP)
+TYPEC_5V : C35.1(1) D1.2(2) U4.A2(VIN) R23.2() USB1.A4_B9(A4/B9/VBUS) USB1.B4_A9(B4/A9/VBUS)
+VBAT : U3.A2(VIN) C6.1(1) C36.1(1) U8.6(VIN2) C41.1(1) U2.A1(BAT) R14.2() BAT+1.1(T)
+VBUS : U9.14(5V) U9.14(5V) U9.14(5V) U9.14(5V) R7.2() U4.A1(VOUT) U8.3(VIN1) U8.5(MODE) U2.A2(VIN) C3.1(1) C2.1(1) C40.1(1) R21.2()
+VDD_SPI : U5.8(VCC) C16.1(1) R20.2() U6.29(VDD_SPI)
+VSYS : C1.1(1) U1.B1(VIN) R19.1() C39.1(1) U8.2(VOUT_1) U8.7(VOUT_2)
+unconnected-(U6-SPICS1-Pad25) : U6.25(SPICS1)
+unconnected-(USB1-A8{slash}SBU1-PadA8) : USB1.A8(A8/SBU1)
+unconnected-(USB1-B8{slash}SBU2-PadB8) : USB1.B8(B8/SBU2)
+GND n= 85
+PADS (board-centre coords, KiCad y down)
+U9 1 thru_hole circle 7.5565 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D0{slash}A0{slash}GPIO1 D0/A0/GPIO1 []
+U9 1 smd roundrect 7.5565 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D0{slash}A0{slash}GPIO1 D0/A0/GPIO1 []
+U9 1 smd roundrect 7.5565 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D0{slash}A0{slash}GPIO1 D0/A0/GPIO1 []
+U9 1 thru_hole circle 7.5565 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D0{slash}A0{slash}GPIO1 D0/A0/GPIO1 []
+U9 2 thru_hole circle 5.0165 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D1{slash}GPIO0 D1/GPIO0 []
+U9 2 smd roundrect 5.0165 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D1{slash}GPIO0 D1/GPIO0 []
+U9 2 smd roundrect 5.0165 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D1{slash}GPIO0 D1/GPIO0 []
+U9 2 thru_hole circle 5.0165 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu'] D1{slash}GPIO0 D1/GPIO0 []
+U9 3 thru_hole circle 2.4765 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D2{slash}GPIO25 D2/GPIO25 []
+U9 3 smd roundrect 2.4765 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D2{slash}GPIO25 D2/GPIO25 []
+U9 3 smd roundrect 2.4765 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D2{slash}GPIO25 D2/GPIO25 []
+U9 3 thru_hole circle 2.4765 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D2{slash}GPIO25 D2/GPIO25 []
+U9 4 thru_hole circle -0.0635 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D3{slash}GPIO7{slash}SDIO_DATA1 D3/GPIO7/SDIO_DATA1 []
+U9 4 smd roundrect -0.0635 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D3{slash}GPIO7{slash}SDIO_DATA1 D3/GPIO7/SDIO_DATA1 []
+U9 4 smd roundrect -0.0635 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D3{slash}GPIO7{slash}SDIO_DATA1 D3/GPIO7/SDIO_DATA1 []
+U9 4 thru_hole circle -0.0635 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D3{slash}GPIO7{slash}SDIO_DATA1 D3/GPIO7/SDIO_DATA1 []
+U9 5 thru_hole circle -2.6035 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D4{slash}SDA{slash}GPIO23 D4/SDA/GPIO23 []
+U9 5 smd roundrect -2.6035 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D4{slash}SDA{slash}GPIO23 D4/SDA/GPIO23 []
+U9 5 smd roundrect -2.6035 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D4{slash}SDA{slash}GPIO23 D4/SDA/GPIO23 []
+U9 5 thru_hole circle -2.6035 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D4{slash}SDA{slash}GPIO23 D4/SDA/GPIO23 []
+U9 6 thru_hole circle -5.1435 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D5{slash}SCL{slash}GPIO24 D5/SCL/GPIO24 []
+U9 6 smd roundrect -5.1435 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D5{slash}SCL{slash}GPIO24 D5/SCL/GPIO24 []
+U9 6 smd roundrect -5.1435 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D5{slash}SCL{slash}GPIO24 D5/SCL/GPIO24 []
+U9 6 thru_hole circle -5.1435 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu'] D5{slash}SCL{slash}GPIO24 D5/SCL/GPIO24 []
+U9 7 thru_hole circle -7.6835 -8.89 180.0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D6{slash}TX{slash}GPIO11 D6/TX/GPIO11 []
+U9 7 smd roundrect -7.6835 -8.028 0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D6{slash}TX{slash}GPIO11 D6/TX/GPIO11 []
+U9 7 smd roundrect -7.6835 -8.028 0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D6{slash}TX{slash}GPIO11 D6/TX/GPIO11 []
+U9 7 thru_hole circle -7.6835 -7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D6{slash}TX{slash}GPIO11 D6/TX/GPIO11 []
+U9 8 thru_hole circle -7.6835 7.62 270.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D7{slash}RX{slash}GPIO12 D7/RX/GPIO12 []
+U9 8 smd roundrect -7.6835 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D7{slash}RX{slash}GPIO12 D7/RX/GPIO12 []
+U9 8 smd roundrect -7.6835 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D7{slash}RX{slash}GPIO12 D7/RX/GPIO12 []
+U9 8 thru_hole circle -7.6835 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D7{slash}RX{slash}GPIO12 D7/RX/GPIO12 []
+U9 9 thru_hole circle -5.1435 7.62 90.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu'] D8{slash}SCK{slash}GPIO8{slash}SDIO_DATA0 D8/SCK/GPIO8/SDIO_DATA0 []
+U9 9 smd roundrect -5.1435 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D8{slash}SCK{slash}GPIO8{slash}SDIO_DATA0 D8/SCK/GPIO8/SDIO_DATA0 []
+U9 9 smd roundrect -5.1435 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D8{slash}SCK{slash}GPIO8{slash}SDIO_DATA0 D8/SCK/GPIO8/SDIO_DATA0 []
+U9 9 thru_hole circle -5.1435 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D8{slash}SCK{slash}GPIO8{slash}SDIO_DATA0 D8/SCK/GPIO8/SDIO_DATA0 []
+U9 10 thru_hole circle -2.6035 7.62 90.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D9{slash}MISO{slash}GPIO9{slash}SDIO_CLK D9/MISO/GPIO9/SDIO_CLK []
+U9 10 smd roundrect -2.6035 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D9{slash}MISO{slash}GPIO9{slash}SDIO_CLK D9/MISO/GPIO9/SDIO_CLK []
+U9 10 smd roundrect -2.6035 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D9{slash}MISO{slash}GPIO9{slash}SDIO_CLK D9/MISO/GPIO9/SDIO_CLK []
+U9 10 thru_hole circle -2.6035 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D9{slash}MISO{slash}GPIO9{slash}SDIO_CLK D9/MISO/GPIO9/SDIO_CLK []
+U9 11 thru_hole circle -0.0635 7.62 90.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] D10{slash}MOSI{slash}GPIO10{slash}SDIO_CMD D10/MOSI/GPIO10/SDIO_CMD []
+U9 11 smd roundrect -0.0635 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] D10{slash}MOSI{slash}GPIO10{slash}SDIO_CMD D10/MOSI/GPIO10/SDIO_CMD []
+U9 11 smd roundrect -0.0635 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] D10{slash}MOSI{slash}GPIO10{slash}SDIO_CMD D10/MOSI/GPIO10/SDIO_CMD []
+U9 11 thru_hole circle -0.0635 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] D10{slash}MOSI{slash}GPIO10{slash}SDIO_CMD D10/MOSI/GPIO10/SDIO_CMD []
+U9 12 thru_hole circle 2.4765 7.62 90.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] +3V3_OUT 3V3 []
+U9 12 smd roundrect 2.4765 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3_OUT 3V3 []
+U9 12 smd roundrect 2.4765 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] +3V3_OUT 3V3 []
+U9 12 thru_hole circle 2.4765 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] +3V3_OUT 3V3 []
+U9 13 thru_hole circle 5.0165 7.62 90.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu'] GND GND []
+U9 13 smd roundrect 5.0165 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+U9 13 smd roundrect 5.0165 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] GND GND []
+U9 13 thru_hole circle 5.0165 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] GND GND []
+U9 14 thru_hole circle 7.5565 7.62 90.0 ['0.95', '0.95'] ['drill', '0.85'] ['*.Cu', '*.Mask'] VBUS 5V []
+U9 14 smd roundrect 7.5565 8.028 180.0 ['1.626', '1.725'] None ['F.Cu', 'F.Mask', 'F.Paste'] VBUS 5V []
+U9 14 smd roundrect 7.5565 8.028 180.0 ['1.626', '1.725'] None ['B.Cu', 'B.Mask', 'B.Paste'] VBUS 5V []
+U9 14 thru_hole circle 7.5565 8.89 0 ['1.27', '1.27'] ['drill', '0.7'] ['*.Cu', '*.Mask'] VBUS 5V []
+D4 1 smd roundrect 8.6209 -5.693 90.0 ['0.5', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(D4-+) + []
+D4 2 smd roundrect 9.5459 -5.693 90.0 ['0.5', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] Charge_LED - []
+X1 1 smd roundrect -1.6112 5.9702 0 ['0.55', '0.45'] None ['F.Cu', 'F.Mask', 'F.Paste'] /04 Main/XTAL_N X1 []
+X1 2 smd roundrect -0.5112 5.9702 0 ['0.55', '0.45'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND1 []
+X1 3 smd roundrect -0.5112 5.1702 0 ['0.55', '0.45'] None ['F.Cu', 'F.Mask', 'F.Paste'] /04 Main/XTAL_P X2 []
+X1 4 smd roundrect -1.6112 5.1702 0 ['0.55', '0.45'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND2 []
+ANT1 1 smd roundrect -7.5978 0.1818 0 ['0.889', '0.8382'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(ANT1-D) D []
+ANT1 2 smd roundrect -8.9948 1.4518 180.0 ['1.6764', '0.8382'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND1 []
+ANT1 3 smd roundrect -8.9948 -1.0882 180.0 ['1.6764', '0.8382'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND2 []
+U7 1 smd rect -5.1212 3.3488 270.0 ['0.25', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U7-5G) 5G []
+U7 2 smd rect -5.1212 2.8488 270.0 ['0.25', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+U7 3 smd rect -5.1212 2.3488 270.0 ['0.25', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U7-2.4G) 2.4G []
+U7 5 smd rect -6.0212 2.3488 270.0 ['0.25', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+U7 6 smd rect -6.0212 2.8488 270.0 ['0.25', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U7-COM) COM []
+U7 7 smd rect -6.0212 3.3488 270.0 ['0.25', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+K2  np_thru_hole circle -9.071 4.4218 270.0 ['0.7', '0.7'] ['drill', '0.7'] ['*.Cu', '*.Mask'] -  []
+K2 1 smd rect -9.071 2.6968 0 ['1.8', '0.65'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND 1 []
+K2 2 smd rect -9.071 6.1468 0 ['1.8', '0.65'] None ['F.Cu', 'F.Mask', 'F.Paste'] Boot{slash}GPIO28 2 []
+U6 1 smd roundrect -2.6212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDA6 []
+U6 2 smd roundrect -2.2212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+U6 3 smd roundrect -1.8212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDA7 []
+U6 4 smd roundrect -1.4212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] /04 Main/XTAL_N XTAL_N []
+U6 5 smd roundrect -1.0212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U6-XTAL_P) XTAL_P []
+U6 6 smd roundrect -0.6212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDA8 []
+U6 7 smd roundrect -0.2212 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] EN CHIP_PU []
+U6 8 smd roundrect 0.1788 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDPST1 []
+U6 9 smd roundrect 0.5788 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D1{slash}GPIO0 XTAL_32K_P []
+U6 10 smd roundrect 0.9788 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D0{slash}A0{slash}GPIO1 XTAL_32K_N []
+U6 11 smd roundrect 1.3788 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] MTMS_GPIO2_ADC1_CH1 MTMS []
+U6 12 smd roundrect 1.7788 4.0645 90.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] MTDI_GPIO3_ADC1_CH2 MTDI []
+U6 13 smd roundrect 2.5038 3.3395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] MTCK_GPIO4_ADC1_CH3 MTCK []
+U6 14 smd roundrect 2.5038 2.9395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] MTDO_GPIO5_ADC1_CH4 MTDO []
+U6 15 smd roundrect 2.5038 2.5395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D11{slash}A5{slash}GPIO6_ADC1_CH5 GPIO6 []
+U6 16 smd roundrect 2.5038 2.1395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D3{slash}GPIO7{slash}SDIO_DATA1 GPIO7 []
+U6 17 smd roundrect 2.5038 1.7395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D8{slash}SCK{slash}GPIO8{slash}SDIO_DATA0 GPIO8 []
+U6 18 smd roundrect 2.5038 1.3395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D9{slash}MISO{slash}GPIO9{slash}SDIO_CLK GPIO9 []
+U6 19 smd roundrect 2.5038 0.9395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D10{slash}MOSI{slash}GPIO10{slash}SDIO_CMD GPIO10 []
+U6 20 smd roundrect 2.5038 0.5395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U6-U0TXD) U0TXD []
+U6 21 smd roundrect 2.5038 0.1395 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D7{slash}RX{slash}GPIO12 U0RXD []
+U6 22 smd roundrect 2.5038 -0.2605 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] ESP_USB_DN GPIO13 []
+U6 23 smd roundrect 2.5038 -0.6605 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] ESP_USB_DP GPIO14 []
+U6 24 smd roundrect 2.5038 -1.0605 180.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDPST2 []
+U6 25 smd roundrect 1.7788 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] unconnected-(U6-SPICS1-Pad25) SPICS1 []
+U6 26 smd roundrect 1.3788 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] SPICS0 SPICS0 []
+U6 27 smd roundrect 0.9788 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] SPIQ SPIQ []
+U6 28 smd roundrect 0.5788 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] SPIWP SPIWP []
+U6 29 smd roundrect 0.1788 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] VDD_SPI VDD_SPI []
+U6 30 smd roundrect -0.2212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] SPIHD SPIHD []
+U6 31 smd roundrect -0.6212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] SPICLK SPICLK []
+U6 32 smd roundrect -1.0212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] SPID SPID []
+U6 33 smd roundrect -1.4212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D4{slash}SDA{slash}GPIO23 GPIO23 []
+U6 34 smd roundrect -1.8212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D5{slash}SCL{slash}GPIO24 GPIO24 []
+U6 35 smd roundrect -2.2212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] D2{slash}GPIO25 GPIO25 []
+U6 36 smd roundrect -2.6212 -1.7855 270.0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] GPIO26_ADC_CRL GPIO26 []
+U6 37 smd roundrect -3.3462 -1.0605 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] GPIO27 GPIO27 []
+U6 38 smd roundrect -3.3462 -0.6605 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] Boot{slash}GPIO28 GPIO28 []
+U6 39 smd roundrect -3.3462 -0.2605 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDPST3 []
+U6 40 smd roundrect -3.3462 0.1395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U6-VDDA1) VDDA1 []
+U6 41 smd roundrect -3.3462 0.5395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(U6-VDDA1) VDDA2 []
+U6 42 smd roundrect -3.3462 0.9395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] /04 Main/2.4G ANT_2G []
+U6 43 smd roundrect -3.3462 1.3395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+U6 44 smd roundrect -3.3462 1.7395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDA3 []
+U6 45 smd roundrect -3.3462 2.1395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDA4 []
+U6 46 smd roundrect -3.3462 2.5395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] +3V3 VDDA5 []
+U6 47 smd roundrect -3.3462 2.9395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+U6 48 smd roundrect -3.3462 3.3395 0 ['0.65', '0.23'] None ['F.Cu', 'F.Mask', 'F.Paste'] /04 Main/5G ANT_5G []
+U6 49 smd roundrect -0.4212 1.1395 0 ['3.7', '3.7'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND GND []
+K1  np_thru_hole circle -9.071 -4.0582 90.0 ['0.7', '0.7'] ['drill', '0.7'] ['*.Cu', '*.Mask'] -  []
+K1 1 smd rect -9.071 -2.3332 180.0 ['1.8', '0.65'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND 1 []
+K1 2 smd rect -9.071 -5.7832 180.0 ['1.8', '0.65'] None ['F.Cu', 'F.Mask', 'F.Paste'] EN 2 []
+USB1  np_thru_hole circle 6.4502 3.0718 180.0 ['0.65', '0.65'] ['drill', '0.65'] ['*.Cu', '*.Mask'] -  []
+USB1  np_thru_hole circle 6.4502 -2.7082 180.0 ['0.65', '0.65'] ['drill', '0.65'] ['*.Cu', '*.Mask'] -  []
+USB1 A1_B12 smd roundrect 5.1002 3.3818 180.0 ['1.7', '0.6'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND A1/B12/GND []
+USB1 A4_B9 smd roundrect 5.1002 2.5818 180.0 ['1.7', '0.6'] None ['F.Cu', 'F.Mask', 'F.Paste'] TYPEC_5V A4/B9/VBUS []
+USB1 A5 smd roundrect 5.1002 1.4318 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(USB1-A5{slash}CC1) A5/CC1 []
+USB1 A6 smd roundrect 5.1002 0.4318 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] /03 Power/USB_DP A6/DP1 []
+USB1 A7 smd roundrect 5.1002 -0.0682 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] /03 Power/USB_DN A7/DN1 []
+USB1 A8 smd roundrect 5.1002 -1.0682 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] unconnected-(USB1-A8{slash}SBU1-PadA8) A8/SBU1 []
+USB1 B1_A12 smd roundrect 5.1002 -3.0182 180.0 ['1.7', '0.6'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND B1/A12/GND []
+USB1 B4_A9 smd roundrect 5.1002 -2.2182 180.0 ['1.7', '0.6'] None ['F.Cu', 'F.Mask', 'F.Paste'] TYPEC_5V B4/A9/VBUS []
+USB1 B5 smd roundrect 5.1002 -1.5682 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(USB1-B5{slash}CC2) B5/CC2 []
+USB1 B6 smd roundrect 5.1002 -0.5682 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] /03 Power/USB_DP B6/DP2 []
+USB1 B7 smd roundrect 5.1002 0.9318 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] /03 Power/USB_DN B7/DN2 []
+USB1 B8 smd roundrect 5.1002 1.9318 180.0 ['1.7', '0.3'] None ['F.Cu', 'F.Mask', 'F.Paste'] unconnected-(USB1-B8{slash}SBU2-PadB8) B8/SBU2 []
+USB1 S1 thru_hole oval 9.9502 4.5018 180.0 ['2', '1'] ['drill', 'oval', '1.5', '0.6'] ['*.Cu', '*.Mask', 'F.Paste'] GND S1 []
+USB1 S2 thru_hole oval 9.9502 -4.1382 180.0 ['2', '1'] ['drill', 'oval', '1.5', '0.6'] ['*.Cu', '*.Mask', 'F.Paste'] GND S2 []
+USB1 S3 smd roundrect 5.9502 5.3018 270.0 ['1.6', '1.1'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND S3 []
+USB1 S4 smd roundrect 5.9502 -4.9382 270.0 ['1.6', '1.1'] None ['F.Cu', 'F.Mask', 'F.Paste'] GND S4 []
+D3 1 smd roundrect 8.6209 5.991 90.0 ['0.5', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] Net-(D3-+) + []
+D3 2 smd roundrect 9.5459 5.991 90.0 ['0.5', '0.5'] None ['F.Cu', 'F.Mask', 'F.Paste'] GPIO27 - []
+TP6 1 smd roundrect 8.582 -1.0956 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] MTDI_GPIO3_ADC1_CH2 T []
+TP4 1 smd roundrect 8.582 1.4444 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] MTDO_GPIO5_ADC1_CH4 T []
+TP5 1 smd roundrect 3.502 1.4444 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] MTCK_GPIO4_ADC1_CH3 T []
+TP8 1 smd roundrect 6.042 -1.0956 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] EN T []
+BAT+1 1 smd roundrect -5.0412 -0.8232 0 ['2.032', '1.016'] None ['B.Cu', 'B.Mask', 'B.Paste'] VBAT T []
+TP2 1 smd roundrect 0.962 -1.0956 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] Boot{slash}GPIO28 T []
+BAT-1 1 smd roundrect -5.0362 1.1768 0 ['2.032', '1.016'] None ['B.Cu', 'B.Mask', 'B.Paste'] GND T []
+TP1 1 smd roundrect 1.0188 1.3518 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] +3V3_OUT T []
+TP3 1 smd roundrect 6.042 1.4444 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] GND T []
+TP7 1 smd roundrect 3.502 -1.0956 180.0 ['1.143', '1.143'] None ['B.Cu', 'B.Mask'] MTMS_GPIO2_ADC1_CH1 T []
+TEXT
+'COPPER' 50.122 -2.868 F.SilkS
+'ROUTING' 66.759 -2.868 F.SilkS
+'3.91mil' 57.996 6.657 F.SilkS
+'ROUTING' 66.759 4.752 F.SilkS
+'ROUTING' 66.759 8.562 F.SilkS
+'Line width(mil)' 80.475 -4.773 F.SilkS
+'ROUTING' 66.759 0.942 F.SilkS
+'COPPER' 50.122 8.562 F.SilkS
+'W:5.30 REF:L3\\n' 136.166 -2.797 F.SilkS
+'L3' 43.969 4.722 F.SilkS
+'Line width(mil)' 131.275 -4.773 F.SilkS
+'PP' 50.122 6.657 F.SilkS
+'B' -9.858 6.474 F.SilkS
+'TOP' 43.645 -2.868 F.SilkS
+'CORE' 49.995 2.847 F.SilkS
+'W:6.16' 84.285 -2.868 F.SilkS
+'LAYERS LAMINATION & IMPEDANCE CONTROL' 55.71 -11.25 F.SilkS
+'1 OZ' 57.996 8.562 F.SilkS
+'1 OZ' 57.996 -2.868 F.SilkS
+'R\\n' -9.808 -7.242 F.SilkS
+'THICKNESS' 57.234 -6.551 F.SilkS
+'W:5.59/S:6' 109.05 -2.868 F.SilkS
+'L' 8.539 6.852 F.SilkS
+'L2' 43.939 0.942 F.SilkS
+'4 LAYER#- -1.2MM\\nLAYERS STACKUP' 25.865 -5.535 F.SilkS
+'0.5 OZ' 57.996 0.942 F.SilkS
+'PP' 50.122 -0.963 F.SilkS
+'CORE' 30.564 2.847 F.SilkS
+'SINGLE 100ohm+/-10%' 131.275 -6.551 F.SilkS
+'3.91mil' 57.996 -0.963 F.SilkS
+'L2 INNER' 29.04 0.942 F.SilkS
+'IMPEDANCE' 106.51 -8.583 F.SilkS
+'SINGLE 50ohm+/-10%' 80.475 -6.551 F.SilkS
+'DIFFERENCE 90ohm+/-10%' 105.24 -6.551 F.SilkS
+'34.8mil' 57.996 2.847 F.SilkS
+'0.5 OZ' 57.996 4.752 F.SilkS
+'MATERIAL' 49.741 -6.551 F.SilkS
+'LAYER' 43.645 -6.551 F.SilkS
+'COPPER' 50.122 0.942 F.SilkS
+'PP' 30.564 -0.963 F.SilkS
+'W:5.59/S:6' 109.05 8.562 F.SilkS
+'C' 8.489 -7.598 F.SilkS
+'COPPER' 50.122 4.752 F.SilkS
+'BOTTOM' 29.421 8.562 F.SilkS
+'L3 INNER' 29.04 4.752 F.SilkS
+'BOTTOM' 43.01 8.562 F.SilkS
+'PP' 30.564 6.657 F.SilkS
+'LAYER TYPE' 65.489 -6.551 F.SilkS
+'TOP' 30.691 -2.868 F.SilkS
+'Line width/Space(mil)' 105.24 -4.773 F.SilkS
+'BAT' -7.42 1.305 B.SilkS
+'D10' 1.087 6.122 B.SilkS
+'MTDO' 9.232 3.818 B.SilkS
+'3V3' 3.576 6.147 B.SilkS
+'BOOT' 1.739 -0.278 B.SilkS
+'D6' -6.918 -5.106 B.SilkS
+'XIAO ESP32-C5' -9.931 3.892 B.SilkS
+'GND' 6.839 3.129 B.SilkS
+'GND' 6.269 6.147 B.SilkS
+'MTDI' 9.232 -0.278 B.SilkS
+'D8' -4.384 6.169 B.SilkS
+'EN' 6.839 -0.278 B.SilkS
+'D7' -6.889 6.173 B.SilkS
+'MTCK' 4.289 3.782 B.SilkS
+'D2' 3.191 -5.081 B.SilkS
+'MTMS' 4.289 -0.278 B.SilkS
+'D0' 8.322 -5.081 B.SilkS
+'D9' -1.809 6.173 B.SilkS
+'D5' -4.304 -5.058 B.SilkS
+'D3' 0.676 -5.106 B.SilkS
+'D4' -1.77 -5.092 B.SilkS
+'D1' 5.756 -5.055 B.SilkS
+'VBUS' 9.63 6.147 B.SilkS
+'3V3\\n' 1.739 2.911 B.SilkS
+'U9' 9.239 8.352 F.Fab

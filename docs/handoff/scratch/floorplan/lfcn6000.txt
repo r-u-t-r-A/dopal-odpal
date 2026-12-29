@@ -1,0 +1,114 @@
+Ceramic
+Low Pass Filter                                                                                                                                                                                                           LFCN-6000+
+50Ω                                DC(1) to 6000 MHz
+                                                                                                                                                                                                                             Generic photo used for illustration purposes only
+Maximum Ratings                                                                  Features                                                                                                                                          CASE STYLE: FV1206
+Operating Temperature                                  -55°C to 100°C            • excellent power handling, 9W
+                                                                                 • small size                                                                                                                                          +RoHS Compliant
+Storage Temperature                                    -55°C to 100°C                                                                                                                                              The +Suffix identifies RoHS Compliance. See our web site
+                                                                                 • 7 sections
+RF Power Input*                                     9W max. at 25°C              • temperature stable                                                                                                              for RoHS Compliance methodologies and qualifications
+* Passband rating, derate linearly to 3W at 100°C ambient.                       • LTCC construction
+Permanent damage may occur if any of these limits are exceeded.
+                                                                                 • protected by U.S. Patent 6,943,646                                                                                                                                         and Reel
+                                                                                                                                                                                                                                              Available Tape cost
+                                                                                                                                                                                                                                                  at no extra
+Pin Connections                                                                  Applications                                                                                                                              Reel Size        Devices/Reel
+RF IN                                                                      1     • harmonic rejection                                                                                                                         7”            20, 50, 100, 200, 500,1000, 3000
+RF OUT                                                                     3     • VHF/UHF transmitters/receivers
+GROUND                                                                 2,4       • lab use
+                                                                                                                                                               Electrical Specifications(1,2) at 25°C
+Product Marking: HC                                                                                                                  Parameter                           F#        Frequency (MHz)                  Min.               Typ.              Max.               Unit
+                                                                                                                                           Insertion Loss           DC-F1              DC-6000                       —                 —                  1.2                dB
+                     Outline Drawing                                               Pass Band                                               Freq. Cut-Off             F2                  6800                        —                 3.0                —                  dB
+                                                        (ON TOP)                                                                           VSWR                     DC-F1              DC-6000                       —                 1.3                —                  :1
+                                                                                                                                                                     F3                  8500                        20                —                  —                  dB
+                                                                                                                                           Rejection Loss           F4-F5             8700-10500                     —                 30                 —                  dB
+                                                                                   Stop Band
+                                                                                                                                                                     F6                 18000                        —                 20                 —                  dB
+                                                                                                                                           VSWR                     F3-F6             8500-18000                     —                 20                  —                     :1
+                 (ON TOP)
+                                                                                 (1) In Applications where DC isolation to ground is required, coupling capacitors are recommended to avoid DC leakage. Alternatively, if DC
+                                                                                 pass IN-OUT is required, Mini-Circuits’ “D” suffix version of this model will support DC IN-OUT, and provide>100 MOhm isolation to ground.
+                                                                                 (2) Measured on Mini-Circuits Characterization Test Board TB-270.
+
+                                                                                                                                    Typical Frequency Response                                                              Electrical Schematic
+                                                                                                                                                                                                                   R F IN                                        R F OUT
+                                                                                                                            40
+
+
+
+
+                                                                                                         ATTENUATION (dB)
+                             PCB Land Pattern
+                                                                                                                            20
+
+
+
+                                                                                                                                3
+                                                                                                                                1
+                                                                                                                                    DC    F1 F2 F3 F4     F5        F6
+                                                                                                                                                FREQUENCY
+                                                                                                                                                               Typical Performance Data at 25°C
+                                                                                                                                         Frequency                                 Insertion Loss                                                    VSWR
+                                   Suggested Layout,                                                                                       (MHz)                                        (dB)                                                          (:1)
+                              Tolerance to be within ±.002
+
+
+          Outline Dimensions ( inch
+                                mm )
+                                                                                                                                            50.00
+                                                                                                                                           100.00
+                                                                                                                                                                                           0.10
+                                                                                                                                                                                           0.02
+                                                                                                                                                                                                                                                       1.01
+                                                                                                                                                                                                                                                       1.01
+             A        B        C      D        E       F        G                                                                         1000.00                                          0.10                                                        1.03
+          .126     .063     .037   .020     .032    .009     .169
+          3.20     1.60     0.94   0.51     0.81    0.23     4.29
+                                                                                                                                          3000.00                                          0.19                                                        1.07
+                                                                                                                                          5000.00                                          0.57                                                        1.37
+             H        J        K      L       M        N        P     wt
+          .087     .024     .122   .024     .087    .012     .071 grams                                                                   6000.00                                          0.75                                                        1.24
+          2.21     0.61     3.10   0.61     2.21    0.30     1.80   .020                                                                  6800.00                                          2.80                                                        3.31
+                                                                                                                                          8000.00                                         21.90                                                       15.96
+                                                                                                                                          8720.00                                         44.10                                                       17.22
+          Demo Board MCL P/N: TB-270                                                                                                     10000.00                                         58.33                                                       19.76
+         Suggested PCB Layout (PL-137)                                                                                                   12000.00                                         30.77                                                       15.26
+                                                                                                                                         13700.00                                         27.55                                                        1.37
+                                                                                                                                         15000.00                                         27.44                                                        8.72
+                                                                                                                                         18000.00                                         21.31                                                       10.02
+                                                                                                                                         20000.00                                         26.23                                                        7.44
+                                                                                                                                                 LFCN-6000                                                                           LFCN-6000
+                                                                                                                                              INSERTION LOSS                                                                           VSWR
+                                                                                                         70                                                                                              100
+
+                                                                                                         60
+
+
+
+
+                                                                                   INSERTION LOSS (dB)
+                                                                                                         50
+                                                                                                         40
+                                                                                                         30                                                                                       VSWR    10
+
+                                                                                                         20
+                                                                                                         10
+                                                                                                          0                                                                                                1
+                                                                                                                            0              5000        10000        15000         20000                        0            5000             10000            15000              20000
+                                                                                                                                                  FREQUENCY (MHz)                                                                  FREQUENCY (MHz)
+         Notes
+         A. Performance and quality attributes and conditions not expressly stated in this specification document are intended to be excluded and do not form a part of this specification document.
+         B. Electrical specifications and performance data contained in this specification document are based on Mini-Circuit’s applicable established test performance criteria and measurement instructions.
+         C. The parts covered by this specification document are subject to Mini-Circuits standard limited warranty and terms and conditions (collectively, “Standard Terms”); Purchasers of this part are entitled                                                     REV. N
+            to the rights and benefits contained therein. For a full statement of the Standard Terms and the exclusive rights and remedies thereunder, please visit Mini-Circuits’ website at www.minicircuits.com/MCLStore/terms.jsp                                   M173979
+                                                                                                                                                                                                                                                                        LFCN-6000+
+
+                                                                                                                                           Mini-Circuits
+                                                                                                                                                                              ®
+                                                                                                                                                                                                                                                                        EDR-6491/1
+                                                                                                                                                                                                                                                                        AD/RS/CP/AM
+                                                www.minicircuits.com P.O. Box 350166, Brooklyn, NY 11235-0003 (718) 934-4500 sales@minicircuits.com                                                                                                                     190426
+                                                                                                                                                                                                                                                                        Page 1 of 1
+

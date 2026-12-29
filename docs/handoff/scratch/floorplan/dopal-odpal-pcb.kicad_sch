@@ -1,0 +1,283 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid cebaaf76-2de7-4437-99d7-acaf6c8ba103)
+	(paper "A4")
+	(title_block
+		(title "ESP32-C5 5.8 GHz test VTX node")
+		(date "2026-12-29")
+		(rev "0.1")
+		(comment 1 "Indoor RF test use only. Never transmit without antenna or dummy load.")
+		(comment 2 "ESP32-C5 core derived from Seeed Studio XIAO ESP32-C5 V1.1, CC BY-SA 4.0")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 71.12)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4baab4b1-9608-44fc-9959-b8b0e46888a1")
+		(property "Sheetname" "power"
+			(at 30.48 70.485 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 30.48 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dopal-odpal-pcb"
+				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 71.12)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a7873ec1-4f85-4ba6-912d-79b2a5a95b83")
+		(property "Sheetname" "mcu"
+			(at 116.84 70.485 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 116.84 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dopal-odpal-pcb"
+				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 71.12)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f497ff12-e898-4912-9bed-9a411f5effd9")
+		(property "Sheetname" "pa_rf"
+			(at 203.2 70.485 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pa_rf.kicad_sch"
+			(at 203.2 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dopal-odpal-pcb"
+				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103"
+					(page "4")
+				)
+			)
+		)
+	)
+	(polyline
+		(pts
+			(xy 93.98 91.44) (xy 114.3 91.44)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "42e06105-ad99-4a2a-a3b3-9dffbf63148a")
+	)
+	(polyline
+		(pts
+			(xy 111.76 90.17) (xy 114.3 91.44) (xy 111.76 92.71)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fe96103e-69f3-41d3-a55f-d32ada19b541")
+	)
+	(polyline
+		(pts
+			(xy 180.34 91.44) (xy 200.66 91.44)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "532d3d73-6610-4647-ae01-512baaaa30d0")
+	)
+	(polyline
+		(pts
+			(xy 198.12 90.17) (xy 200.66 91.44) (xy 198.12 92.71)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7739fb3b-c3f9-41b5-be74-e765a780b5d0")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(text "ESP32-C5 5.8 GHz test VTX node: block overview"
+		(exclude_from_sim no)
+		(at 30.48 30.48 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "80fb4676-fa03-4935-b561-d4979c51ec5b")
+	)
+	(text "Transmit only. Indoor RF tests only. Never transmit without a load.\nSheets connect through power symbols and global labels."
+		(exclude_from_sim no)
+		(at 30.48 43.18 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "c503283a-05da-4395-aeb1-3868eea442d5")
+	)
+	(text "A. DC input, eFuse, 5 V buck-boost\nB. USB-C, 5 V OR, 3.3 V\n\nDC 7 to 12.6 V: VIN_PROT, +5V_PA\nUSB or DC: +5V_SYS, +3V3\nBattery sense: VBAT_ADC"
+		(exclude_from_sim no)
+		(at 34.29 78.74 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left top)
+		)
+		(uuid "a86e38f8-5708-4336-86d0-6a752c7645aa")
+	)
+	(text "C. ESP32-C5 core and flash\nD. XIAO header\nE. UART node link\n\nRF out: RF_C5\nPA heartbeat: PA_HB (GPIO26)"
+		(exclude_from_sim no)
+		(at 120.65 78.74 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left top)
+		)
+		(uuid "1336b72f-a88e-4445-a8e3-cbd3876162bf")
+	)
+	(text "F. PA enable and protection\nG. 6 dB pad, SE5004L PA, filter, U.FL\nH. Test points\n\nBack to MCU: DET_ADC, NTC_ADC\nPA enable shared with power: PA_EN"
+		(exclude_from_sim no)
+		(at 207.01 78.74 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left top)
+		)
+		(uuid "19f451cb-ac85-4eb4-9709-9c1c7ff5a76c")
+	)
+	(text "supply"
+		(exclude_from_sim no)
+		(at 99.06 88.9 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f56756d-8ebb-4049-9d41-b3c2d6038608")
+	)
+	(text "RF, enable"
+		(exclude_from_sim no)
+		(at 184.15 88.9 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "1aa5f83b-3723-413b-bc20-7652610aaad6")
+	)
+)

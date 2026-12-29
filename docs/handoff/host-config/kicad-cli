@@ -1,0 +1,3 @@
+#!/bin/sh
+# Lets Copperpour (outside the sandbox) use the Flatpak KiCad's kicad-cli.
+exec /usr/bin/flatpak run --filesystem=/tmp --filesystem=/var/tmp --command=kicad-cli org.kicad.KiCad "$@"

@@ -1,0 +1,4 @@
+# KiCad is a Flatpak here; see ~/.local/share/kicad-flatpak-shim
+kicad_cli = "/home/ruter/.local/share/kicad-flatpak-shim/bin/kicad-cli"
+kicad_binary = "/home/ruter/.local/share/kicad-flatpak-shim/bin/kicad"
+ipc_address = "ipc:///home/ruter/.var/app/org.kicad.KiCad/cache/tmp/kicad/api.sock"

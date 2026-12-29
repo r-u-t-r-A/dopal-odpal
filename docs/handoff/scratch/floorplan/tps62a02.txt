@@ -1,0 +1,1696 @@
+                                                                                        TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+                                                                                                                                            SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+TPS62A0x, TPS62A0xA, and TPS62A02Nx 1A, 2A, High-Efficiency, Synchronous Buck
+                Converters in a SOT-563 and a SOT-23 Package
+1 Features                                                                                                                3 Description
+•        2.5V to 5.5V input voltage range                                                                                 The TPS62A0x family of devices are synchronous
+•        0.6V to VIN adjustable output voltage range                                                                      step-down buck DC/DC converters optimized for high
+•        180mΩ/120mΩ low RDSON switches (1A DRL)                                                                          efficiency and compact design size. The devices
+•        100mΩ/67mΩ low RDSON switches (1A DDC, 2A)                                                                       integrate switches capable of delivering an output
+•        < 23µA quiescent current                                                                                         current up to 2A. At medium to heavy loads, the
+•        1% feedback accuracy (0°C to 125°C)                                                                              devices operate in pulse width modulation (PWM)
+•        100% mode operation                                                                                              mode with 2.4MHz switching frequency. At light load,
+•        2.4MHz switching frequency                                                                                       the devices automatically enter power save mode
+•        Power save mode or PWM option available                                                                          (PSM) to maintain high efficiency over the entire load
+•        Power-good output pin (optional)                                                                                 current range. In shutdown, the current consumption
+•        Short-circuit protection (HICCUP)                                                                                is minimal as well. The TPS62A0xA variants of this
+•        Internal soft start-up                                                                                           device family operate in forced PWM across the
+•        Active output discharge                                                                                          whole load current range.
+•        Thermal shutdown protection
+                                                                                                                          The TPS62A0x devices provide an adjustable output
+•        Pin-to-pin compatible with the TLV62585 (DRL)
+                                                                                                                          voltage through an external resistor divider. An
+•        Pin-to-pin compatible with the TLV62569 (DDC)
+                                                                                                                          internal soft-start circuit limits the inrush current
+2 Applications                                                                                                            during start-up. Other features like overcurrent
+                                                                                                                          protection, thermal shutdown protection, and power
+•        Set top box, TV applications                                                                                     good (optional) are built-in. The devices are available
+•        IP network camera, Multi-function printer                                                                        in a SOT563 and SOT23-6 package.
+•        Wireless router, solid state drive
+•        Battery-powered applications                                                                                                        Package Information
+•        General purpose point-of-load supply                                                                               PART NUMBER            PACKAGE(1)           PACKAGE SIZE(2)
+                                                TPS62A0x                                                                                       DRL (SOT-563, 6)       1.60mm × 1.60mm
+    VIN                                                                L1
+                                                                       1.0 µH
+                                                                                                           VOUT           TPS62A01x
+    2.5 V to 5.5 V
+                                          VIN              SW
+                                                                                                           0.6 V to VIN
+                                                                                                                                               DDC (SOT-23, 6)        2.90mm × 2.80mm
+                                                                                     R1
+                                                                                     200 k        C3*                                         DRL (SOT-563, 6)       1.60mm × 1.60mm
+                              C1
+                                          GND              FB
+                                                                                                           C2             TPS62A02x
+                              4.7 F                            VIN                                        22 F
+                                                                                                                                               DDC (SOT-23, 6)        2.90mm × 2.80mm
+                                                                      R4             R2
+                                          EN               PG
+                                                                      499 k         100 k                               TPS62A02Nx           DRL (SOT-563, 6)       1.60mm × 1.60mm
+                                                                               VPG
+                                                                                        C3: optional
+
+                                                                                                                          (1)   For more information, see Section 11.
+                                       Typical Application                                                                (2)   The package size (length × width) is a nominal value and
+                                                                                                                                includes pins, where applicable.
+                            100
+                            95
+                                                                                                                                              Device Information
+                                                                                                                                                 OPERATION          OUTPUT
+                            90                                                                                             PART NUMBER(1)                                          PIN 6
+                                                                                                                                                   MODE            CURRENT
+                            85
+                                                                                                                          TPS62A01             PSM, PWM
+
+           Efficiency [%]
+                            80
+                                                                                                                                                                      1A
+                            75                                                                                            TPS62A01A            FPWM
+                                                                                                                                                                                    PG
+                            70                                                                                            TPS62A02             PSM, PWM
+                            65
+                                                                                                                          TPS62A02A            FPWM
+                            60                                                          VOUT = 3.3 V                                                                  2A
+                            55                                                          VOUT = 1.8 V                      TPS62A02N            PSM, PWM
+                                                                                        VOUT = 1.2 V                                                                               OUT
+                            50                                                                                            TPS62A02NA           FPWM
+                              1m          10m                      100m                                1    2
+                                                           IOUT [A]
+                                                                                                                          (1)   See the Device Comparison Table.
+Efficiency vs Output Current at 5VIN (TPS62A02x)
+
+
+
+
+                       An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+                       intellectual property matters and other important disclaimers. PRODUCTION DATA.
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                                                     www.ti.com
+
+
+                                                                        Table of Contents
+1 Features............................................................................1     7.4 Device Functional Modes............................................9
+2 Applications..................................................................... 1     8 Application and Implementation.................................. 11
+3 Description.......................................................................1       8.1 Application Information..............................................11
+4 Device Comparison Table...............................................3                   8.2 Typical Application.................................................... 11
+5 Pin Configuration and Functions...................................3                       8.3 Power Supply Recommendations.............................17
+6 Specifications.................................................................. 4        8.4 Layout....................................................................... 17
+  6.1 Absolute Maximum Ratings........................................ 4                  9 Device and Documentation Support............................19
+  6.2 ESD Ratings............................................................... 4          9.1 Device Support......................................................... 19
+  6.3 Recommended Operating Conditions.........................4                            9.2 Receiving Notification of Documentation Updates....19
+  6.4 Thermal Information....................................................4              9.3 Support Resources................................................... 19
+  6.5 Electrical Characteristics.............................................5              9.4 Trademarks............................................................... 19
+  6.6 Typical Characteristics................................................ 7             9.5 Electrostatic Discharge Caution................................19
+7 Detailed Description........................................................8             9.6 Glossary....................................................................19
+  7.1 Overview..................................................................... 8     10 Revision History.......................................................... 20
+  7.2 Functional Block Diagram........................................... 8               11 Mechanical, Packaging, and Orderable
+  7.3 Feature Description.....................................................8             Information.................................................................... 20
+
+
+
+
+2       Submit Document Feedback                                                                                         Copyright © 2024 Texas Instruments Incorporated
+
+                           Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                             TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                           SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+4 Device Comparison Table
+       Device Number                        Output Current                 Package                Operation Mode                      Pin 6
+       TPS62A01DRLR                                                                                 PSM, PWM
+                                                 1A
+       TPS62A01ADRLR                                                                                   FPWM
+                                                                                                                                       PG
+       TPS62A02DRLR                                                                                 PSM, PWM
+                                                                         SOT-563, 6
+       TPS62A02ADRLR                                                                                   FPWM
+                                                 2A
+       TPS62A02NDRLR                                                                                PSM, PWM
+                                                                                                                                      OUT
+      TPS62A02NADRLR                                                                                   FPWM
+       TPS62A01PDDCR                                                                                PSM, PWM
+                                                 1A
+      TPS62A01APDDCR                                                                                   FPWM
+                                                                           SOT-23, 6                                                   PG
+       TPS62A02PDDCR                                                                                PSM, PWM
+                                                 2A
+      TPS62A02APDDCR                                                                                   FPWM
+
+
+5 Pin Configuration and Functions
+                         SOT563-6                                        SOT563-6                                  SOT23-6
+                        DRL package                                     DRL package                              DDC package
+                         (Top View)                                      (Top View)                               (Top View)
+                                                                        TPS62A02N
+
+
+
+                                                                                                       EN         1             6    FB
+                GND       1        6        PG                  GND       1        6    OUT
+
+                  SW      2        5        FB                    SW      2        5    FB           GND          2             5    PG
+
+                  VIN     3        4        EN                    VIN     3        4    EN
+
+                         Not to scale                                    Not to scale                  SW         3             4    VIN
+
+
+                                                                                                                 Not to scale
+
+            Figure 5-1. 6-Pin DRL SOT-563 Package (Top View), 6-Pin DDC SOT-23 Package (Top View)
+
+                                                               Table 5-1. Pin Functions
+               Pin Number
+                                                  Type(1)                                          Description
+   Name        SOT563-6         SOT23-6
+                                        1                    Device enable logic input. Logic high enables the device. Logic low disables the device
+      EN            4                                 I
+                                                             and turns the device into shutdown. Do not leave the pin floating.
+                                        6                    Feedback pin for the internal control loop. Connect this pin to an external feedback
+      FB            5                                 I
+                                                             divider.
+      GND           1                   2             G      Ground pin.
+                                                             Power-good open-drain output pin. The pullup resistor cannot be connected to any
+      PG                                5             O
+                    6                                        voltage higher than 5.5V. If unused, leave the pin open or connect to GND.
+   OUT(2)                               /             I      Output voltage sense pin.
+                                        3                    Switch pin connected to the internal FET switches and inductor terminal. Connect the
+      SW            2                                 O
+                                                             inductor of the output filter to this pin.
+                                        4                    Input voltage pin. Connect the input capacitor as close as possible between VIN and
+      VIN           3                                 I
+                                                             GND.
+
+(1)    I = Input, O = Output, G = Ground.
+(2)    Only for TPS62A0xN versions.
+
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                                       Submit Document Feedback         3
+                        Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                                              www.ti.com
+
+6 Specifications
+6.1 Absolute Maximum Ratings
+Over operating free-air temperature range (unless otherwise noted) (1)
+                                                                                                                   MIN                    MAX             UNIT
+                          VIN, EN, PG                                                                              –0.3                     6.5            V
+                          SW, DC                                                                                   –0.3                VIN + 0.3           V
+    Pin voltage(2)
+                          SW, transient < 10 ns                                                                    –3.0                      10            V
+                          FB                                                                                       –0.3                       3            V
+    TJ                    Operating junction temperature                                                           –40                      150            °C
+    Tstg                  Storage temperature                                                                      –55                      150            °C
+
+(1)          Operation outside the Absolute Maximum Ratings may cause permanent device damage. Absolute Maximum Ratings do not imply
+             functional operation of the device at these or any other conditions beyond those listed under Recommended Operating Conditions.
+             If used outside the Recommended Operating Conditions but within the Absolute Maximum Ratings, the device may not be fully
+             functional, and this may affect device reliability, functionality, performance, and shorten the device lifetime.
+(2)          All voltage values are with respect to the network ground terminal.
+
+
+6.2 ESD Ratings
+                                                                                                                                        VALUE              UNIT
+                                                      Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001 (1)                             ±2000
+    V(ESD)            Electrostatic discharge                                                                                                                  V
+                                                      Charged-device model (CDM), per ANSI/ESDA/JEDEC JS-002 (2)                          ±500
+
+(1)          JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+(2)          JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+
+
+6.3 Recommended Operating Conditions
+Over operating junction temperature range (unless otherwise noted)
+                                                                                                               MIN              NOM                MAX      UNIT
+    VIN              Input supply voltage range                                                                 2.5                                 5.5         V
+    VOUT             Output voltage range                                                                       0.6                                 VIN         V
+    IOUT             Output current range                      TPS62A01                                            0                                 1          A
+    IOUT             Output current range (1)                  TPS62A02                                            0                                 2          A
+    L                Effective inductance                                                                                        1.0                            µH
+    COUT             Output capacitance                        VOUT < 1.2 V                                                      44                             µF
+    COUT             Output capacitance                        1.2 V ≤ VOUT < 1.8 V                                              22                             µF
+    COUT             Output capacitance                        VOUT ≥ 1.8 V                                                      10                             µF
+    IPG              Power Good input current capability                                                           0                                 1         mA
+    TJ               Operating junction temperature                                                            –40                                 125          °C
+
+(1)          Operating continuously at 2-A with input voltages < 3.3V or at ambient temperatures > 85 °C might result in thermal shutdown, per
+             EVM measurements.
+
+
+6.4 Thermal Information
+                                                                                          TPS62A0x               TPS62A0x
+                                 THERMAL METRIC(1)                                           DRL                       DDC                         UNIT
+                                                                                            6 PINS                     6 PINS
+    RθJA              Junction-to-ambient thermal resistance                                 157.3                     132.1                       °C/W
+    RθJC(top)         Junction-to-case (top) thermal resistance                              92.2                       74.9                       °C/W
+    RθJB              Junction-to-board thermal resistance                                   45.6                       45.5                       °C/W
+    ψJT               Junction-to-top characterization parameter                              4.0                       25.5                       °C/W
+
+
+
+
+4            Submit Document Feedback                                                                          Copyright © 2024 Texas Instruments Incorporated
+
+                               Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                           TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                         SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+6.4 Thermal Information (continued)
+                                                                                       TPS62A0x              TPS62A0x
+                             THERMAL METRIC(1)                                              DRL                DDC              UNIT
+                                                                                         6 PINS               6 PINS
+ ψJB               Junction-to-board characterization parameter                             45.0               45.1             °C/W
+
+(1)        For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics report.
+
+
+6.5 Electrical Characteristics
+TJ = –40°C to +125°C, VIN = 2.5 V to 5.5 V. Typical values are at TJ = 25°C and VIN = 5 V (unless otherwise noted)
+                             PARAMETER                                          TEST CONDITIONS                  MIN     TYP     MAX     UNIT
+ SUPPLY
+                                                                  Non-switching; VEN = High; VFB = 610
+ IQ(VIN)                 VIN quiescent current                                                                             20               µA
+                                                                  mV; TPS62A01xDRL
+                                                                  Non-switching; VEN = High; VFB = 610 mV;
+ IQ(VIN)                 VIN quiescent current                                                                             23               µA
+                                                                  TPS62A01xDDC; TPS62A02
+ ISD(VIN)                VIN shutdown supply current              VEN = Low                                              0.01       2       µA
+ UVLO
+ VUVLO(R)                VIN UVLO rising threshold                VIN rising                                      2.3     2.4      2.5      V
+ VUVLO(F)                VIN UVLO falling threshold               VIN falling                                     2.2     2.3      2.4      V
+ ENABLE
+ VEN(R)                  EN voltage rising threshold              EN rising; enable switching                     1.2                       V
+ VEN(F)                  EN voltage falling threshold             EN falling, disable switching                                    0.4      V
+ VEN(LKG)                EN Input leakage current                 VEN = 5 V                                                       100       nA
+ REFERENCE VOLTAGE
+ VFB                     FB voltage                               TJ = 0°C to 125°C, PWM mode                     594     600     606     mV
+ VFB                     FB voltage                               PWM mode                                        591     600     609     mV
+ IFB(LKG)                FB input leakage current                 VFB = 0.6 V                                                     100       nA
+ SWITCHING FREQUENCY
+ fSW(FCCM)               Switching frequency, FPWM operation      VIN = 5 V; VOUT = 1.8 V                                2400             kHz
+ STARTUP
+                         Internal fixed soft-start time           From EN = High to VFB = 0.56 V                                    1       ms
+ POWER STAGE
+ RDSON(HS)               High-side MOSFET on-resistance           TPS62A01xDRL; VIN = 5 V                                 180             mΩ
+ RDSON(LS)               Low-side MOSFET on-resistance            TPS62A01xDRL; VIN = 5 V                                 120             mΩ
+ RDSON(HS)               High-side MOSFET on-resistance           VIN = 5 V; TPS62A01xDDC; TPS62A02                       100             mΩ
+ RDSON(LS)               Low-side MOSFET on-resistance            VIN = 5 V; TPS62A01xDDC; TPS62A02                        67             mΩ
+ OVERCURRENT PROTECTION
+ IHS(OC)                 High-side peak current limit             TPS62A01                                        1.3     1.8               A
+ ILS(OC)                 Low-side valley current limit            TPS62A01                                                1.8               A
+ IHS(OC)                 High-side peak current limit             TPS62A02                                        2.7     3.4               A
+ ILS(OC)                 Low-side valley current limit            TPS62A02xDRL                                            4.2               A
+ ILS(OC)                 Low-side valley current limit            TPS62A02xDDC                                           3.15               A
+ POWER GOOD
+ VPGTH                   Power Good threshold                     PG low, FB falling                                     93.5               %
+ VPGTH                   Power Good threshold                     PG high, FB rising                                       96               %
+                         PG delay falling                                                                                  35               µs
+                         PG delay rising                                                                                   10               µs
+                         PG pin Leakage current when open drain
+ IPG(LKG)                                                         VPG = 5 V                                                       100       nA
+                         output is high
+                         PG pin output low-level voltage          IPG = 1 mA                                                      400     mV
+ OUTPUT DISCHARGE
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                                  Submit Document Feedback        5
+                         Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                            www.ti.com
+
+6.5 Electrical Characteristics (continued)
+TJ = –40°C to +125°C, VIN = 2.5 V to 5.5 V. Typical values are at TJ = 25°C and VIN = 5 V (unless otherwise noted)
+                            PARAMETER                                    TEST CONDITIONS                        MIN       TYP       MAX      UNIT
+                         Output discharge current on SW pin   VIN = 3 V, VOUT = 2.0 V; TPS62A01xDRL                         60                mA
+                                                              VIN = 3 V, VOUT = 2.0 V; TPS62A01xDDC;
+                         Output discharge current on SW pin                                                                 76                mA
+                                                              TPS62A02
+    THERMAL SHUTDOWN
+    TJ(SD)               Thermal shutdown threshold           Temperature rising                                           170                °C
+    TJ(HYS)              Thermal shutdown hysteresis                                                                        20                °C
+
+
+
+
+6            Submit Document Feedback                                                                  Copyright © 2024 Texas Instruments Incorporated
+
+                         Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                                                           TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                                                                                SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+6.6 Typical Characteristics
+
+                            28                                                                                                                28
+
+                            26                                                                                                                26
+
+                            24                                                                                                                24
+
+
+
+
+   Quiescent Current [µA]                                                                                            Quiescent Current [µA]
+                            22                                                                                                                22
+
+                            20                                                                                                                20
+
+                            18                                                                                                                18
+
+                            16                                                                TJ = −40°C                                      16                                              TJ = −40C
+                                                                                              TJ = 30°C                                                                                       TJ = 30C
+                            14                                                                TJ = 85°C                                       14                                              TJ = 85C
+                                                                                              TJ = 125°C                                                                                      TJ = 125C
+                            12                                                                                                                12
+                              2.5   3       3.5          4          4.5                           5        5.5                                  2.5   3         3.5          4          4.5    5       5.5
+                                                  Input Voltage [V]                                                                                                   Input Voltage [V]
+               Figure 6-1. Quiescent Current vs Input Voltage                                                                    Figure 6-2. Quiescent Current vs Input Voltage
+                                (TPS62A01)                                                                                                        (TPS62A02)
+                                                                                   0.25
+                                                                                            VIN = 2.5 V
+                                                                                  0.225     VIN = 3.6 V
+                                                                                    0.2     VIN = 5.5 V
+
+
+
+
+                                                          Shutdown Current [µA]
+                                                                                  0.175
+                                                                                   0.15
+                                                                                  0.125
+                                                                                    0.1
+                                                                                  0.075
+                                                                                   0.05
+                                                                                  0.025
+                                                                                     0
+                                                                                     −40    −20       0      20     40     60     80                      100    125
+                                                                                                          Junction Temperature [°C]
+                                                     Figure 6-3. Shutdown Current vs Junction Temperature
+
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                                                                                             Submit Document Feedback         7
+                                        Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                              www.ti.com
+
+7 Detailed Description
+7.1 Overview
+The TPS62A0x is a high-efficiency synchronous step-down converter. The device operates with an adaptive
+off time with a peak current control scheme. The device operates typically at 2.4MHz frequency pulse width
+modulation (PWM) at moderate to heavy load currents. Based on the VIN/VOUT ratio, a simple circuit sets the
+required off time for the low-side MOSFET, making the switching frequency relatively constant regardless of the
+variation of the input voltage, output voltage, and load current.
+7.2 Functional Block Diagram
+                                                                                                                 VIN
+
+
+                                                                                                                    VI
+
+
+                                Device Control
+                                  and Logic
+                                                                                HS Limit
+                                 UVLO                                      Peak Current Detect
+    EN
+                                Soft Start
+                            HICCUP protection
+                            Thermal Shutdown
+
+
+
+                                                           Modulator and
+                                                           Power Control
+
+                                                                                                                                                  SW
+                                                         Power Save Mode                         Gate
+                                                            and PWM                              Driver
+                                                            Operation
+
+                         VFB
+    VFB                                 –                   100% Mode
+
+                                        +
+                         VREF
+
+                                                                                LS Limit
+                                                                           Zero Current Detect
+
+
+
+
+            *OUT pin only for devices                                                                                            Active
+                 with ‘N‘ suffix                                                                                             Discharge
+
+OUT*
+                                                                                                                               EN
+     or
+    PG
+                                                                                                  VI
+
+                                                                             TOFF timer
+
+                                             +   VPG
+                                                                                                  VO
+                                             –   VFB
+
+
+
+
+                                                                                                                GND
+
+7.3 Feature Description
+7.3.1 Power Save Mode
+The device automatically enters power save mode to improve efficiency at light load when the inductor current
+becomes discontinuous. In power save mode, the converter reduces the switching frequency and minimizes
+current consumption. In power save mode, the output voltage rises slightly above the nominal output voltage.
+This effect is minimized by increasing the output capacitor or adding a feedforward capacitor.
+
+
+
+8         Submit Document Feedback                                                                     Copyright © 2024 Texas Instruments Incorporated
+
+                         Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                  TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                     SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+7.3.2 100% Duty Cycle Low Dropout Operation
+The device offers low input-to-output voltage difference by entering 100% duty cycle mode. In this mode, the
+high-side MOSFET switch is constantly turned on and the low-side MOSFET is switched off. The minimum input
+voltage to maintain output regulation, depending on the load current and output voltage, is calculated as:
+
+      VIN(MIN) = VOUT + IOUT × (RDS(ON) + RL)                                                                     (1)
+
+where
+•    RDS(ON) = High-side FET on-resistance
+•    RL = Inductor ohmic resistance (DCR)
+7.3.3 Soft Start
+After enabling the device, internal soft-start circuitry ramps up the output voltage, which reaches the nominal
+output voltage during start-up time, avoiding excessive inrush current and creating a smooth voltage rise slope.
+Internal soft-start circuitry also prevents excessive voltage drops of primary cells and rechargeable batteries with
+high internal impedance.
+The TPS62A0x is able to start into a prebiased output capacitor. The converter starts with the applied bias
+voltage and ramps the output voltage to the nominal value.
+7.3.4 Switch Current Limit and Short-Circuit Protection (HICCUP)
+The switch current limit prevents the device from high inductor current and drawing excessive current from the
+battery or input rail. Due to internal propagation delay, the AC peak current can exceed the static current limit
+during that time. Excessive current can occur with a shorted or saturated inductor, an overload or shorted output
+circuit condition. If the inductor current reaches the threshold ILIM, the high-side MOSFET is turned off and the
+low-side MOSFET is turned on to ramp down the inductor current with an adaptive off time.
+When this switch current limit is triggered 32 times, the device stops switching to protect the output. The
+device then automatically starts a new start-up after a typical delay time of 100µs has passed. This is named
+HICCUP short-circuit protection. The device repeats this mode until the high load condition disappears. HICCUP
+protection is also enabled during the start-up.
+7.3.5 Undervoltage Lockout
+To avoid misoperation of the device at low input voltages, an undervoltage lockout (UVLO) is implemented,
+which shuts down the device at voltages lower than VUVLO.
+7.3.6 Thermal Shutdown
+The device goes into thermal shutdown and stops switching when the junction temperature exceeds TJSD. When
+the device temperature falls below the threshold by 20°C, the device returns to normal operation automatically.
+7.4 Device Functional Modes
+
+7.4.1 Enable and Disable
+The device is enabled by setting the EN input to a logic High. Accordingly, a logic Low disables the device. If
+the device is enabled, the internal power stage starts switching and regulates the output voltage to the set point
+voltage. The EN input must be terminated and not be left floating.
+7.4.2 Power Good
+The TPS62A0x (except devices with 'N' suffix) has a built-in power-good (PG) feature to indicate whether
+the output voltage has reached the target and the device is ready. The PG signal can be used for start-up
+sequencing of multiple rails. The PG pin is an open-drain output that requires a pullup resistor to any voltage up
+to the recommended input voltage level. PG is low when the device is turned off due to EN, UVLO (undervoltage
+lockout), or thermal shutdown. VIN must remain present for the PG pin to stay low. If not used, the power-good
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                            Submit Document Feedback      9
+                       Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                          www.ti.com
+
+
+can be tie to GND or left open. The PG indicator has a de-glitch to avoid the signal indicating glitches or transient
+responses from the loop.
+                                  Table 7-1. Power-Good indicator Functional Table
+                                               Logic Signals
+                                                                                                             PG Status
+            VI                     EN Pin                 Thermal Shutdown         VO
+                                                                               VO on target                High Impedance
+                                                                NO             VO < target                      LOW
+                                    HIGH
+        VI > UVLO                                                                 YES                           LOW
+                                                                YES                 x                           LOW
+                                    LOW                          x                  x                           LOW
+         VI < 1.8V                   x                           x                  x                         Undefined
+
+
+
+
+10    Submit Document Feedback                                                      Copyright © 2024 Texas Instruments Incorporated
+
+                     Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                     TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                            SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+8 Application and Implementation
+                                                                      Note
+       Information in the following applications sections is not part of the TI component specification,
+       and TI does not warrant its accuracy or completeness. TI’s customers are responsible for
+       determining suitability of components for their purposes, as well as validating and testing their design
+       implementation to confirm system functionality.
+
+8.1 Application Information
+The following section discusses the design of the external components to complete the power supply design for
+several input and output voltage options by using typical applications as a reference.
+8.2 Typical Application
+                                                               TPS62A01
+                  VIN                                                                   L1                                  VOUT
+                                                                                        1.0 µH                              1.8 V / 1 A
+                  2.5 V to 5.5 V
+                                                         VIN               SW
+                                                                                                         R1
+                                                                                                         200 k      C3*
+                                                         GND                FB
+                                   C1                                                                                       C2
+                                   4.7 F                                        VIN                                        22 F
+
+                                                                                       R4                 R2
+                                                                                       499 k             100 k
+                                                         EN                PG
+                                                                                                VPG
+
+
+
+
+                                            Figure 8-1. TPS62A01 Typical Application Circuit
+                                                               TPS62A02
+                  VIN                                                                   L1                                  VOUT
+                                                                                        1.0 µH                              1.8 V / 2 A
+                  2.5 V to 5.5 V
+                                                         VIN               SW
+                                                                                                         R1
+                                                                                                         200 k      C3*
+                                                         GND                FB
+                                   C1                                                                                       C2
+                                   4.7 F                                        VIN                                        22 F
+
+                                                                                       R4                 R2
+                                                                                       499 k             100 k
+                                                         EN                PG
+                                                                                                VPG
+
+
+
+
+                                            Figure 8-2. TPS62A02 Typical Application Circuit
+                                                               TPS62A02N
+                  VIN                                                                   L1                                  VOUT
+                                                                                        1.0 µH                              1.8 V / 2 A
+                  2.5 V to 5.5 V
+                                                         VIN               SW
+
+                                                                                                          R1         C3*
+                                                                                                          200 kΩ
+                                                         GND               OUT
+                                   C1                                                                                       C2
+                                   4.7 F                                                                                   22 F
+
+                                                         EN                 FB
+
+                                                                                                           R2
+                                                                                                           100 kΩ
+
+
+
+
+                                        Figure 8-3. TPS62A02N Typical Application Circuit
+
+*C3 is optional
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                                     Submit Document Feedback   11
+                        Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                              www.ti.com
+
+8.2.1 Design Requirements
+For this design example, use the parameters listed in Table 8-1 as the input parameters
+                                                    Table 8-1. Design Parameters
+                           Design Parameter                                                        Example Value
+                              Input voltage                                                            2.5V to 5.5V
+                              Output voltage                                                              1.8V
+                         Maximum output current                                                        1.0A, 2.0A
+
+
+Table 8-2 lists the components used for the example.
+                                                   Table 8-2. List of Components
+                                                                                                                                (1)
+                 Reference                                      Description                                      Manufacturer
+                                                   4.7µF, Ceramic Capacitor, 10V, X7R, size
+                      C1                                                                                              Murata
+                                                       0805, GRM21BR71A475KA73L
+                                                   22µF, Ceramic Capacitor, 10V, X7R, size
+                      C2                                                                                              Murata
+                                                       0805, GRM21BZ71A226KE15L
+                                                   1µH, Power Inductor, DFE252012F-1R0M
+                      L1                                                                                         Murata / Coilcraft
+                                                        (1A) / XGL3520-102MEC (2A)
+                     R1, R2                              Chip resistor, 1%, size 0603                                  Std.
+                      C3                                  Optional, 120pF if needed                                    Std.
+
+(1)   See the Third-Party Products Disclaimer.
+
+8.2.2 Detailed Design Procedure
+8.2.2.1 Setting the Output Voltage
+The output voltage is set by an external resistor divider according to Equation 2.
+
+                         VOUT            VOUT
+          R1 = R2 ×       VFB − 1 = R2 × 0.6 V − 1                                                                                          (2)
+
+R2 must not be higher than 100kΩ to provide acceptable noise sensitivity.
+8.2.2.2 Output Filter Design
+The inductor and output capacitor together provide a low-pass filter. To simplify this process, Table 8-3 outlines
+possible inductor and capacitor value combinations. Checked cells represent combinations that are proven for
+stability by simulation and lab test. Check further combinations for each individual application.
+       Table 8-3. Matrix of Output Capacitor and Inductor Combinations for TPS62A01 and TPS62A02
+                                                                                              COUT [µF](2)
+         VOUT [V]                      L [µH](1)
+                                                                     10                           22                            2 × 22
+      0.6 ≤ VOUT < 1.2                                                                             +                             ++(3)
+      1.2 ≤ VOUT < 1.8                     1                                                     ++(3)                                +
+        1.8 ≤ VOUT                                                   +(4)                        ++(3)                                +
+
+(1)   Inductor tolerance and current de-rating is anticipated. The effective inductance can vary by +20% and –30%.
+(2)   Capacitance tolerance and bias voltage de-rating is anticipated. The effective capacitance can vary by +20% and –50%.
+(3)   This LC combination is the standard value and recommended for most applications.
+(4)   The minimum COUT of 10µF does not support an additional feedforward capacitor.
+
+A 0.47uH inductor can also be used with the same recommended output capacitors for the TPS62A02x. In case
+a lower output ripple is desired, higher output capacitance can help reduce the ripple.
+8.2.2.3 Input and Output Capacitor Selection
+The architecture of the TPS62A0x allows use of tiny ceramic-type output capacitors with low equivalent series
+resistance (ESR). These capacitors provide low output voltage ripple and are thus recommended. To keep
+
+12    Submit Document Feedback                                                                     Copyright © 2024 Texas Instruments Incorporated
+
+                      Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                  TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                     SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+resistance up to high frequencies and to achieve narrow capacitance variation with temperature, TI recommends
+to use X7R or X5R dielectric.
+The input capacitor is the low impedance energy source for the converter that helps provide stable operation.
+TI recommends a low-ESR multilayer ceramic capacitor for best filtering. For most applications, a 4.7μF input
+capacitor is sufficient; a larger value reduces input voltage ripple.
+The TPS62A0x is designed to operate with an output capacitor of 10μF to 47μF, depending on the selected
+output voltage, as outlined in Table 8-3.
+A feedforward capacitor reduces the output ripple in PSM and improves the load transient response. A 120pF
+capacitor is good for the 1.8V output typical application.
+
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                            Submit Document Feedback     13
+                       Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                                                      www.ti.com
+
+8.2.3 Application Curves
+
+                      100                                                                               100
+                       95                                                                                95
+                       90                                                                                90
+                       85                                                                                85
+
+
+
+
+     Efficiency [%]                                                                    Efficiency [%]
+                       80                                                                                80
+                       75                                                                                75
+                       70                                                                                70
+                       65                                                                                65
+                       60                                            VIN = 2.5 V                         60                                                   VIN = 2.5 V
+                       55                                            VIN = 3.3 V                         55                                                   VIN = 3.3 V
+                                                                     VIN = 5.0 V                                                                              VIN = 5.0 V
+                       50                                                                                50
+                         1m              10m               100m         500m       1                       1m                   10m               100m            500m      1
+                                           Output Current [A]                                                                     Output Current [A]
+                        TPS62A01 (PSM/PWM)                   SOT-563 (DRL)                                TPS62A01 (PSM/PWM)                         SOT-563 (DRL)
+
+                              Figure 8-4. 0.6V Output Efficiency                                                  Figure 8-5. 1.2V Output Efficiency
+                      100                                                                               100
+                       95                                                                                95
+                                                                                                         90
+                       90
+                                                                                                         85
+                       85
+                                                                                                         80
+
+
+
+     Efficiency [%]                                                                    Efficiency [%]
+                       80                                                                                75
+                       75                                                                                70
+                       70                                                                                65
+                                                                                                         60
+                       65
+                                                                                                         55
+                       60                                            VIN = 2.5 V                                                                              VIN = 2.5 V
+                                                                                                         50
+                       55                                            VIN = 3.3 V                                                                              VIN = 3.3 V
+                                                                     VIN = 5.0 V                         45                                                   VIN = 5.0 V
+                       50                                                                                40
+                         1m              10m               100m         500m       1                          0    0.1   0.2   0.3    0.4 0.5 0.6 0.7       0.8    0.9      1
+                                           Output Current [A]                                                                        Output Current [A]
+                        TPS62A01 (PSM/PWM)                   SOT-563 (DRL)                                    TPS62A01A (FPWM)                       SOT-563 (DRL)
+
+                              Figure 8-6. 1.8V Output Efficiency                                                  Figure 8-7. 1.8V Output Efficiency
+                      100                                                                               100
+                       95                                                                               95
+                       90                                                                               90
+                       85                                                                               85
+
+
+
+
+     Efficiency [%]                                                                    Efficiency [%]
+                       80                                                                               80
+                       75                                                                               75
+                       70                                                                               70
+                       65                                                                               65
+                       60                                            VIN = 2.5 V                        60                                                    VIN = 2.5 V
+                       55                                            VIN = 3.3 V                        55                                                    VIN = 3.3 V
+                                                                     VIN = 5.0 V                                                                              VIN = 5.0 V
+                       50                                                                               50
+                         1m            10m               100m      500m   1        2                      1m                   10m               100m       500m    1       2
+                                             Output Current [A]                                                                      Output Current [A]
+                        TPS62A02 (PSM/PWM)                   SOT-563 (DRL)                                TPS62A02 (PSM/PWM)                         SOT-563 (DRL)
+
+                              Figure 8-8. 0.6V Output Efficiency                                                  Figure 8-9. 1.2V Output Efficiency
+
+
+
+
+14                    Submit Document Feedback                                                                                  Copyright © 2024 Texas Instruments Incorporated
+
+                                    Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                               TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                                             SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+                    100                                                                              100
+                    95                                                                               95
+                                                                                                     90
+                    90
+                                                                                                     85
+                    85
+                                                                                                     80
+
+
+
+   Efficiency [%]                                                                   Efficiency [%]
+                    80                                                                               75
+                    75                                                                               70
+                    70                                                                               65
+                                                                                                     60
+                    65
+                                                                                                     55
+                    60                                            VIN = 2.5 V                                                                              VIN = 2.5 V
+                                                                                                     50
+                    55                                            VIN = 3.3 V                                                                              VIN = 3.3 V
+                                                                  VIN = 5.0 V                        45                                                    VIN = 5.0 V
+                    50                                                                               40
+                      1m            10m               100m       500m 1         2                          0     0.2   0.4   0.6    0.8    1    1.2 1.4   1.6   1.8      2
+                                          Output Current [A]                                                                       Output Current [A]
+                      TPS62A02 (PSM/PWM)                  SOT-563 (DRL)                                    TPS62A02A (FPWM)                      SOT-563 (DRL)
+
+                          Figure 8-10. 1.8V Output Efficiency                                                  Figure 8-11. 1.8V Output Efficiency
+                    100                                                                              100
+                     95                                                                               95
+                     90                                                                               90
+                     85                                                                               85
+                     80                                                                               80
+
+
+
+   Efficiency [%]                                                                   Efficiency [%]
+                     75                                                                               75
+                     70                                                                               70
+                     65                                                                               65
+                     60                                                                               60
+                     55                                                                               55
+                     50                                           VIN = 2.5 V                         50                                                   VIN = 2.5 V
+                                                                  VIN = 3.3 V                                                                              VIN = 3.3 V
+                     45                                           VIN = 5.0 V                         45                                                   VIN = 5.0 V
+                     40                                                                               40
+                       1m            10m               100m          500m       1                       1m                    10m               100m            500m     1
+                                       Output Current [A]                                                                       Output Current [A]
+                      TPS62A01 (PSM/PWM)                  SOT-23 (DDC)                                 TPS62A01 (PSM/PWM)                        SOT-23 (DDC)
+
+                          Figure 8-12. 0.6V Output Efficiency                                                  Figure 8-13. 1.2V Output Efficiency
+                    100                                                                              100
+                     95                                                                               95
+                     90                                                                               90
+                     85                                                                               85
+                     80                                                                               80
+
+
+
+   Efficiency [%]                                                                   Efficiency [%]
+                     75                                                                               75
+                     70                                                                               70
+                     65                                                                               65
+                     60                                                                               60
+                     55                                                                               55
+                     50                                           VIN = 2.5 V                         50                                                   VIN = 2.5 V
+                                                                  VIN = 3.3 V                                                                              VIN = 3.3 V
+                     45                                           VIN = 5.0 V                         45                                                   VIN = 5.0 V
+                     40                                                                               40
+                       1m           10m               100m       500m    1      2                          0     0.1   0.2   0.3    0.4 0.5 0.6 0.7       0.8   0.9      1
+                                          Output Current [A]                                                                       Output Current [A]
+                      TPS62A01 (PSM/PWM)                  SOT-23 (DDC)                                     TPS62A01A (FPWM)                      SOT-23 (DDC)
+                          Figure 8-14. 1.8V Output Efficiency                                                  Figure 8-15. 1.8V Output Efficiency
+
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                                                        Submit Document Feedback              15
+                                Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                                                                    www.ti.com
+
+                      100                                                                                         100
+                        95                                                                                          95
+                        90                                                                                          90
+                        85                                                                                          85
+                        80                                                                                          80
+
+
+
+     Efficiency [%]                                                                              Efficiency [%]
+                        75                                                                                          75
+                        70                                                                                          70
+                        65                                                                                          65
+                        60                                                                                          60
+                        55                                                                                          55
+                        50                                                     VIN = 2.5 V                          50                                                       VIN = 2.5 V
+                                                                               VIN = 3.3 V                                                                                   VIN = 3.3 V
+                        45                                                     VIN = 5.0 V                          45                                                       VIN = 5.0 V
+                        40                                                                                          40
+                          1m                      10m               100m      500m     1     2                        1m                  10m                100m         500m    1        2
+                                                        Output Current [A]                                                                       Output Current [A]
+                            TPS62A02 (PSM/PWM)                          SOT-23 (DDC)                                    TPS62A02 (PSM/PWM)                        SOT-23 (DDC)
+
+                                 Figure 8-16. 0.6V Output Efficiency                                                          Figure 8-17. 1.2V Output Efficiency
+                      100                                                                                         100
+                        95                                                                                          95
+                        90                                                                                          90
+                        85                                                                                          85
+                        80                                                                                          80
+
+
+
+     Efficiency [%]                                                                              Efficiency [%]
+                        75                                                                                          75
+                        70                                                                                          70
+                        65                                                                                          65
+                        60                                                                                          60
+                        55                                                                                          55
+                        50                                                     VIN = 2.5 V                          50                                                       VIN = 2.5 V
+                                                                               VIN = 3.3 V                                                                                   VIN = 3.3 V
+                        45                                                     VIN = 5.0 V                          45                                                       VIN = 5.0 V
+                        40                                                                                          40
+                          1m                      10m               100m      500m     1     2                            0             0.5              1             1.5                 2
+                                                        Output Current [A]                                                                       Output Current [A]
+                            TPS62A02 (PSM/PWM)                          SOT-23 (DDC)                                        TPS62A02A (FPWM)                      SOT-23 (DDC)
+
+                                 Figure 8-18. 1.8V Output Efficiency                                                          Figure 8-19. 1.8V Output Efficiency
+
+
+
+
+                      CH1: 1.8V DC-offset                                                                         CH1: 1.8V DC-offset
+
+
+                                                        IOUT = 500 mA                                                                            IOUT = 100 mA
+
+                                            Figure 8-20. PWM Operation                                              Figure 8-21. Power Save Mode Operation
+
+
+
+
+16                    Submit Document Feedback                                                                                                Copyright © 2024 Texas Instruments Incorporated
+
+                                               Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                  TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                  SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+
+
+                                                                    CH1: 1.8V DC-offset
+
+
+                                   IOUT = 1 A                                                   Load step: 0.3 A to 1 A
+
+                Figure 8-22. Start-Up with Load                                           Figure 8-23. Load Transient
+
+8.3 Power Supply Recommendations
+The device is designed to operate from an input voltage supply range from 2.5V to 5.5V. Make sure that the
+input power supply has a sufficient current rating for the application.
+8.4 Layout
+8.4.1 Layout Guidelines
+The printed-circuit-board (PCB) layout is an important step to maintain the high performance of the TPS62A01x
+and TPS62A02x devices.
+• Place the input and output capacitors and the inductor as close as possible to the IC. This action keeps
+   the power traces short. Routing these power traces direct and wide results in low trace resistance and low
+   parasitic inductance.
+• Connect the low side of the input and output capacitors properly to the GND pin to avoid a ground potential
+   shift.
+• The sense traces connected to FB is a signal trace. Take special care to avoid noise being induced. Keep
+   these traces away from SW nodes.
+• Use a common ground. GND layers can be used for shielding.
+See Figure 8-24 and Figure 8-25 for the recommended PCB layout.
+8.4.2 Layout Example
+
+
+
+
+                              Figure 8-24. TPS62A0x (SOT563) PCB Layout Recommendation
+
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                          Submit Document Feedback    17
+                       Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                      www.ti.com
+
+
+                                                                      VOUT
+                                           GND                 L1
+
+                                               C1
+                                                         VIN   SW     C2
+                                           VIN           PG
+                                                         FB
+                                                               GND
+                                                               1 EN
+
+
+
+                                                    R2
+                                                    R1
+                                                    C3
+                                                                      GND
+                        Figure 8-25. TPS62A0x (SOT23-6) PCB Layout Recommendation
+
+
+
+
+18    Submit Document Feedback                                                   Copyright © 2024 Texas Instruments Incorporated
+
+                   Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                   TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+www.ti.com                                                                                 SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024
+
+
+9 Device and Documentation Support
+9.1 Device Support
+
+9.1.1 Third-Party Products Disclaimer
+TI'S PUBLICATION OF INFORMATION REGARDING THIRD-PARTY PRODUCTS OR SERVICES DOES NOT
+CONSTITUTE AN ENDORSEMENT REGARDING THE SUITABILITY OF SUCH PRODUCTS OR SERVICES
+OR A WARRANTY, REPRESENTATION OR ENDORSEMENT OF SUCH PRODUCTS OR SERVICES, EITHER
+ALONE OR IN COMBINATION WITH ANY TI PRODUCT OR SERVICE.
+9.2 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. Click on
+Notifications to register and receive a weekly digest of any product information that has changed. For change
+details, review the revision history included in any revised document.
+9.3 Support Resources
+TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help — straight
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do
+not necessarily reflect TI's views; see TI's Terms of Use.
+9.4 Trademarks
+TI E2E™ is a trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+9.5 Electrostatic Discharge Caution
+                    This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled
+                    with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+                    ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may
+                    be more susceptible to damage because very small parametric changes could cause the device not to meet its published
+                    specifications.
+
+
+9.6 Glossary
+ TI Glossary             This glossary lists and explains terms, acronyms, and definitions.
+
+
+
+
+Copyright © 2024 Texas Instruments Incorporated                                                          Submit Document Feedback         19
+                       Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+TPS62A01, TPS62A01A, TPS62A02, TPS62A02A, TPS62A02N, TPS62A02NA
+SLUSEG9E – DECEMBER 2021 – REVISED JUNE 2024                                                                                                               www.ti.com
+
+
+
+10 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision D (April 2024) to Revision E (June 2024)                                                                                         Page
+• Changed device status of TPS62A02Nx versions and devices in DDC package from preview to production
+  throughout the data sheet...................................................................................................................................3
+
+
+
+Changes from Revision C (December 2023) to Revision D (April 2024)                                                                     Page
+• Added devices with 'N' suffix throughout the data sheet.................................................................................... 1
+• Changed absolute maximum voltage of VIN, EN and PG from 6V to 6.5V........................................................4
+• Updated block diagram to include devices with 'N' suffix (OUT instead of PG)................................................. 8
+
+
+
+Changes from Revision B (July 2022) to Revision C (December 2023)                                                                                                 Page
+• Added DDC package option throughout the data sheet..................................................................................... 3
+• Changed ESD Ratings CDM row from showing testing was per JESD22-C101 to show that testing was per
+  JS-002................................................................................................................................................................ 4
+• Changed block diagram PG circuit by swapping VPG and VFB ..........................................................................8
+
+
+11 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+
+
+
+
+20     Submit Document Feedback                                                                                       Copyright © 2024 Texas Instruments Incorporated
+
+                         Product Folder Links: TPS62A01 TPS62A01A TPS62A02 TPS62A02A TPS62A02N TPS62A02NA
+                                                                                                                                                 PACKAGE OPTION ADDENDUM
+
+       www.ti.com                                                                                                                                                               7-Oct-2025
+
+
+
+
+PACKAGING INFORMATION
+
+       Orderable part number          Status     Material type      Package | Pins    Package qty | Carrier   RoHS      Lead finish/       MSL rating/       Op temp (°C)   Part marking
+                                        (1)            (2)                                                     (3)      Ball material      Peak reflow                           (6)
+                                                                                                                             (4)                (5)
+
+          TPS62A01ADRLR               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125        1J8
+         TPS62A01ADRLR.A              Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1J8
+         TPS62A01APDDCR               Active      Production          SOT-23-          3000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125      A01AP
+                                                                    THIN (DDC) | 6
+        TPS62A01APDDCR.A              Active      Production          SOT-23-          3000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125      A01AP
+                                                                    THIN (DDC) | 6
+          TPS62A01DRLR                Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125        1J7
+         TPS62A01DRLR.A               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1J7
+         TPS62A01PDDCR                Active      Production          SOT-23-          3000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125       A01P
+                                                                    THIN (DDC) | 6
+        TPS62A01PDDCR.A               Active      Production          SOT-23-          3000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125       A01P
+                                                                    THIN (DDC) | 6
+          TPS62A02ADRLR               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125        1JM
+         TPS62A02ADRLR.A              Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1JM
+         TPS62A02APDDCR               Active      Production          SOT-23-          3000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125      A02AP
+                                                                    THIN (DDC) | 6
+        TPS62A02APDDCR.A              Active      Production          SOT-23-          3000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125      A02AP
+                                                                    THIN (DDC) | 6
+          TPS62A02DRLR                Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125        1JL
+         TPS62A02DRLR.A               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1JL
+         TPS62A02NADRLR               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125        1SC
+        TPS62A02NADRLR.A              Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1SC
+          TPS62A02NDRLR               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1SB
+        TPS62A02NDRLR.A               Active      Production      SOT-5X3 (DRL) | 6    4000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125        1SB
+         TPS62A02PDDCR                Active      Production          SOT-23-          3000 | LARGE T&R        Yes       Call TI | Sn   Level-1-260C-UNLIM    -40 to 125       A02P
+                                                                    THIN (DDC) | 6
+        TPS62A02PDDCR.A               Active      Production          SOT-23-          3000 | LARGE T&R        Yes           SN         Level-1-260C-UNLIM    -40 to 125       A02P
+                                                                    THIN (DDC) | 6
+
+(1)
+      Status: For more details on status, see our product life cycle.
+
+
+
+
+                                                                                                      Addendum-Page 1
+                                                                                                                                                                      PACKAGE OPTION ADDENDUM
+
+       www.ti.com                                                                                                                                                                                                     7-Oct-2025
+
+
+
+
+(2)
+   Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+
+(3)
+      RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+
+(4)
+   Lead finish/Ball material: Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+
+(5)
+  MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+
+(6)
+      Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+
+
+OTHER QUALIFIED VERSIONS OF TPS62A01, TPS62A01A, TPS62A02, TPS62A02A :
+
+• Automotive : TPS62A01-Q1, TPS62A01A-Q1, TPS62A02-Q1, TPS62A02A-Q1
+
+NOTE: Qualified Version Definitions:
+
+           • Automotive - Q100 devices qualified for high-reliability automotive applications targeting zero defects
+
+
+
+
+                                                                                                            Addendum-Page 2
+                                                                                PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                                                          11-Jul-2026
+
+
+
+TAPE AND REEL INFORMATION
+
+       REEL DIMENSIONS                                                                       TAPE DIMENSIONS
+                                                                                        K0         P1
+
+
+
+                                                                                                                         B0 W
+                                          Reel
+                                        Diameter
+                                                                                     Cavity             A0
+                                                                 A0   Dimension designed to accommodate the component width
+                                                                 B0   Dimension designed to accommodate the component length
+                                                                 K0   Dimension designed to accommodate the component thickness
+                                                                 W    Overall width of the carrier tape
+                                                                 P1   Pitch between successive cavity centers
+
+
+                                         Reel Width (W1)
+                               QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+
+                                                                                                        Sprocket Holes
+
+
+                                                   Q1       Q2          Q1    Q2
+
+                                                   Q3       Q4          Q3    Q4                    User Direction of Feed
+
+
+
+                                                             Pocket Quadrants
+
+
+*All dimensions are nominal
+             Device           Package Package Pins               SPQ       Reel   Reel   A0                    B0         K0     P1     W     Pin1
+                               Type Drawing                              Diameter Width (mm)                  (mm)       (mm)   (mm)   (mm) Quadrant
+                                                                           (mm) W1 (mm)
+    TPS62A01ADRLR             SOT-5X3     DRL           6        4000        180.0           8.4        2.0    1.8       0.75   4.0    8.0     Q3
+   TPS62A01APDDCR             SOT-23-     DDC           6        3000        180.0           8.4        3.2    3.2       1.4    4.0    8.0     Q3
+                               THIN
+     TPS62A01DRLR             SOT-5X3     DRL           6        4000        180.0           8.4        2.0    1.8       0.75   4.0    8.0     Q3
+    TPS62A01PDDCR             SOT-23-     DDC           6        3000        180.0           8.4        3.2    3.2       1.4    4.0    8.0     Q3
+                               THIN
+    TPS62A02ADRLR             SOT-5X3     DRL           6        4000        180.0           8.4        2.0    1.8       0.75   4.0    8.0     Q3
+   TPS62A02APDDCR             SOT-23-     DDC           6        3000        180.0           8.4        3.2    3.2       1.4    4.0    8.0     Q3
+                               THIN
+     TPS62A02DRLR             SOT-5X3     DRL           6        4000        180.0           8.4        1.8    1.8       0.75   4.0    8.0     Q3
+     TPS62A02DRLR             SOT-5X3     DRL           6        4000        180.0           8.4        2.0    1.8       0.75   4.0    8.0     Q3
+   TPS62A02NADRLR             SOT-5X3     DRL           6        4000        180.0           8.4        2.0    1.8       0.75   4.0    8.0     Q3
+    TPS62A02NDRLR             SOT-5X3     DRL           6        4000        180.0           8.4        2.0    1.8       0.75   4.0    8.0     Q3
+    TPS62A02PDDCR             SOT-23-     DDC           6        3000        180.0           8.4        3.2    3.2       1.4    4.0    8.0     Q3
+                               THIN
+
+
+
+
+                                                                       Pack Materials-Page 1
+                                                                PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                              11-Jul-2026
+
+
+
+ TAPE AND REEL BOX DIMENSIONS
+
+
+
+
+                                                               Width (mm)
+                                                                              H
+
+
+
+
+                      W                                   L
+
+
+
+
+*All dimensions are nominal
+             Device           Package Type   Package Drawing   Pins         SPQ    Length (mm)   Width (mm)   Height (mm)
+     TPS62A01ADRLR              SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+    TPS62A01APDDCR            SOT-23-THIN         DDC           6           3000      210.0        185.0         35.0
+     TPS62A01DRLR               SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+    TPS62A01PDDCR             SOT-23-THIN         DDC           6           3000      210.0        185.0         35.0
+     TPS62A02ADRLR              SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+    TPS62A02APDDCR            SOT-23-THIN         DDC           6           3000      210.0        185.0         35.0
+     TPS62A02DRLR               SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+     TPS62A02DRLR               SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+    TPS62A02NADRLR              SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+    TPS62A02NDRLR               SOT-5X3           DRL           6           4000      210.0        185.0         35.0
+    TPS62A02PDDCR             SOT-23-THIN         DDC           6           3000      210.0        185.0         35.0
+
+
+
+
+                                                        Pack Materials-Page 2
+                                                                                                             PACKAGE OUTLINE
+ DDC0006A                                                           SCALE 4.000
+                                                                                                             SOT-23 - 1.1 max height
+                                                                                                                 SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                              3.05                                                                  1.1
+                                              2.55                                                                  0.7
+                                              1.75                                                                                0.1 C
+                                                                B                        A
+                                              1.45
+                 PIN 1
+           INDEX AREA
+
+                             1
+                                                                                   6
+
+
+                   4X 0.95
+
+                                                                                        3.05
+             1.9
+                                                                                        2.75
+
+
+
+
+                                                                                   4
+                             3                                                                    4X 0 -15
+
+
+                                                                                           0.5                               0.1
+                                                                                        6X                                       TYP
+                                                                                           0.3                               0.0
+                                                                                          0.2    C A B
+
+
+
+
+                                                                          4X 4 -15
+
+
+
+
+                                                                                             C
+      0 -8 TYP
+
+
+
+                                                 SEATING PLANE                          0.25
+           0.20
+                TYP                                                                     GAGE PLANE
+           0.12
+                                       0.6
+                                           TYP
+                                       0.3
+
+
+
+
+                                                                                                                          4214841/E 08/2024
+
+NOTES:
+
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+   per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. Reference JEDEC MO-193.
+
+
+
+
+                                                                                  www.ti.com
+                                                                               EXAMPLE BOARD LAYOUT
+ DDC0006A                                                                                     SOT-23 - 1.1 max height
+                                                                                                     SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                                                SYMM
+                                                  6X (1.1)
+                                             1
+
+                                  6X (0.6)                                                6
+
+
+
+                                                                                              SYMM
+
+
+                              4X (0.95)
+
+                                                                                          4
+                                             3
+
+                            (R0.05) TYP
+                                                                 (2.7)
+
+
+                                                     LAND PATTERN EXAMPLE
+                                                         EXPLOSED METAL SHOWN
+                                                               SCALE:15X
+
+
+
+
+                                                                         METAL UNDER                     SOLDER MASK
+              SOLDER MASK                        METAL                   SOLDER MASK                     OPENING
+              OPENING
+
+                                                                 EXPOSED METAL
+
+
+                                                      EXPOSED METAL
+
+                                    0.07 MAX                                                  0.07 MIN
+                                    ARROUND                                                   ARROUND
+
+                             NON SOLDER MASK                                             SOLDER MASK
+                                 DEFINED                                                   DEFINED
+
+
+                                                    SOLDERMASK DETAILS
+
+
+
+
+                                                                                                              4214841/E 08/2024
+
+NOTES: (continued)
+
+4. Publication IPC-7351 may have alternate designs.
+5. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+
+
+
+
+                                                                 www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+ DDC0006A                                                                                       SOT-23 - 1.1 max height
+                                                                                                      SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                                                SYMM
+                                                6X (1.1)
+                                            1
+
+                                 6X (0.6)                                                6
+
+
+
+                                                                                             SYMM
+
+
+                             4X(0.95)
+
+                                                                                         4
+                                            3
+
+                           (R0.05) TYP
+                                                                 (2.7)
+
+
+                                                   SOLDER PASTE EXAMPLE
+                                                   BASED ON 0.125 THICK STENCIL
+                                                           SCALE:15X
+
+
+
+
+                                                                                                                   4214841/E 08/2024
+
+NOTES: (continued)
+
+6. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations.
+7. Board assembly site may have different recommendations for stencil design.
+
+
+
+
+                                                                  www.ti.com
+                                                                                                                PACKAGE OUTLINE
+ DRL0006A                                                          SCALE 8.000
+                                                                                                                SOT - 0.6 mm max height
+                                                                                                                        PLASTIC SMALL OUTLINE
+
+
+
+
+                                                   1.7
+                                                   1.5
+                                                         PIN 1                            A
+                                                         ID AREA
+
+
+                                 1
+                                                                                    6
+
+                        4X 0.5
+
+                                                                                         1.7
+                 2X 1
+                                                                                         1.5
+                                                                                        NOTE 3
+
+
+                                                                                    4                       2X 0 -10
+                                 3
+
+
+
+                                                   1.3                                       0.3                       0.05
+                                 B                                                      6X                                  TYP
+                                                   1.1                                       0.1                       0.00
+
+
+                                                                                   2X 4 -15
+
+
+
+                    0.6 MAX
+                                                                                                   C
+
+                                                                                                       SEATING PLANE
+                        0.18
+                   6X                                                                                  0.05 C
+                        0.08
+                                                 SYMM
+
+
+
+
+                        SYMM
+
+
+
+
+                                                                                                   0.27
+                                                                                              6X
+                                                                                                   0.15
+                                                                                                     0.1    C A B
+                                                          0.4
+                                                     6X                                              0.05    C
+                                                          0.2
+                                                                                                                                  4223266/F 11/2024
+
+NOTES:
+
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+   per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+   exceed 0.15 mm per side.
+4. Reference JEDEC registration MO-293 Variation UAAD
+
+
+
+
+                                                                                 www.ti.com
+                                                                                  EXAMPLE BOARD LAYOUT
+ DRL0006A                                                                                     SOT - 0.6 mm max height
+                                                                                                           PLASTIC SMALL OUTLINE
+
+
+
+
+                                                6X (0.67)
+                                                                  SYMM
+                                            1
+
+                                 6X (0.3)                                                     6
+
+
+
+                                                                                                  SYMM
+
+
+                               4X (0.5)
+
+                                                                                              4
+                                            3
+
+                           (R0.05) TYP
+                                                                  (1.48)
+
+
+
+                                                    LAND PATTERN EXAMPLE
+                                                               SCALE:30X
+
+
+
+
+                   0.05 MAX                                                0.05 MIN
+                   AROUND                                                  AROUND
+
+
+
+
+                 SOLDER MASK                        METAL                  METAL UNDER                     SOLDER MASK
+                 OPENING                                                   SOLDER MASK                     OPENING
+                                NON SOLDER MASK                                          SOLDER MASK
+                                    DEFINED                                                DEFINED
+                                  (PREFERRED)
+
+                                                       SOLDERMASK DETAILS
+
+
+
+
+                                                                                                                 4223266/F 11/2024
+
+NOTES: (continued)
+
+5. Publication IPC-7351 may have alternate designs.
+6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+7. Land pattern design aligns to IPC-610, Bottom Termination Component (BTC) solder joint inspection criteria.
+
+
+
+
+                                                                  www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+ DRL0006A                                                                                    SOT - 0.6 mm max height
+                                                                                                           PLASTIC SMALL OUTLINE
+
+
+
+
+                                                  6X (0.67)
+                                                                   SYMM
+                                              1
+
+                                   6X (0.3)                                                    6
+
+
+
+                                                                                                    SYMM
+
+
+                                 4X (0.5)
+
+                                                                                                4
+                                              3
+
+                            (R0.05) TYP
+                                                                   (1.48)
+
+
+                                                      SOLDER PASTE EXAMPLE
+                                                     BASED ON 0.1 mm THICK STENCIL
+                                                              SCALE:30X
+
+
+
+
+                                                                                                                   4223266/F 11/2024
+
+NOTES: (continued)
+
+8. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+   design recommendations.
+9. Board assembly site may have different recommendations for stencil design.
+
+
+
+
+                                                                  www.ti.com
+                                         IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS”
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+
+                                                Copyright © 2026, Texas Instruments Incorporated
+                                                                Last updated 10/2025
+
