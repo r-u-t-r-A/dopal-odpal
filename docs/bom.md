@@ -1,6 +1,4 @@
-> **Update 2026-12-29 (overrides the text below).** Boards are hand-soldered, 4 layers, unfilled vias, so JLCPCB stock, assembly fees and via filling no longer matter. All 0201 parts became 0402: C41-C49, C51-C58, L40, L41. The 0201 capacitor part numbers below no longer apply and must be re-chosen in 0402.
-> - L40: Murata LQG15HS2N0S02D, 2.0 nH, 900 mA, LCSC C18216
-> - L41: Murata LQW15AN24NJ00D, 24 nH, 280 mA, 0.52 ohm (LCSC number not looked up)
+> **Update 2026-12-29 (overrides the text below).** Boards are hand-soldered, 4 layers, unfilled vias, so JLCPCB assembly fees, part classes and via filling no longer matter. All former 0201 parts (C41-C49, C51-C58, L40, L41) are now 0402 with new part numbers in the full list. The cost total below was not recalculated.
 
 # Parts list for JLCPCB assembly
 
@@ -17,7 +15,6 @@ Checked 2026-12-29. Stock, class and prices come from JLCPCB's public parts sear
 | U3 TPS62A02ADRLR | 16 in stock, but a minimum order of 75 is shown | Mouser (about 3,700 in a search result), or fallback C5350187 |
 | D4, D5 PMEG2020EJ | 2 in stock, 10 needed | Fallback C7380001 |
 | F1 SF-1206F400-2 | 0 in stock | DigiKey (about 8,400 in a search result), or fallback C187596 |
-| L41 LQP03HQ24NH02D | 0 in stock | Fallback C206441 |
 
 Low stock, reserve early: FL1 (10 left, 5 needed) and U1 (20 left, 5 needed).
 
@@ -28,7 +25,6 @@ Low stock, reserve early: FL1 (10 left, 5 needed) and U1 (20 left, 5 needed).
 | U3 | TI TPS62A02DRLR | C5350187 | 22250 | Same package and pinout. Drops into power-save mode at light load instead of forced PWM, so 3.3 V ripple rises at light load |
 | D4, D5 | MSKSEMI MS2A40LWS | C7380001 | 159690 | 40 V 2 A, 0.50 V max at 2 A (original 0.525 V). SOD-323 with bent leads, 2.55-2.75 mm long; by its drawing the feet land on the SOD-323F pads |
 | F1 | Littelfuse 0466004.NRHF | C187596 | 622 | Also 4 A, 32 V, 50 A interrupt, 1206, fast. Melting I2t 1.76 against 0.95 A2s, so it opens somewhat later. Rated to 90 C |
-| L41 | Murata LQP03TN24NH02D | C206441 | 77235 | Same maker, size, value and 3%. 2.3 against 1.6 ohm, 140 against 170 mA. It sits in series with the crystal, so check start-up |
 | U5 | Puya PY25Q32HB-UXH-IR | C42456671 | 2391 | NOT equivalent: 4 MB instead of 8 MB, and presumably 85 C instead of 105 C. Same package name; datasheet not opened |
 
 ### Flash
@@ -100,14 +96,14 @@ Only useful if a stackup that allows economic assembly is chosen: R15 to 22k (C2
 | C25 | 1 | 1n | C_0402_1005Metric | FH (Guangdong Fenghua Advanced Tech) | 0402B102K500NT | [C1523](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fh-guangdong-fenghua-advanced-tech-0402b102k500nt_C1523.html) | basic | 3901487 | OK | X7R 50V |
 | C31, C35 | 2 | 220p | C_0402_1005Metric | Murata Electronics | GRM1555C1H221JA01D | [C71693](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm1555c1h221ja01d_C71693.html) | extended | 1216585 | OK | C0G 50V. The basic 220 pF part (C1530) is X7R, so it does not qualify |
 | C40, C50, C61 | 3 | 10u 10V | C_0402_1005Metric | Samsung Electro-Mechanics | CL05A106MP5NUNC | [C315248](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl05a106mp5nunc_C315248.html) | extended | 351880 | OK | X5R 10V. 3.75 uF left at 3.3 V |
-| C41 | 1 | 0.8p C0G | C_0201_0603Metric | Murata Electronics | GJM0335C1ER80BB01D | [C161294](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm0335c1er80bb01d_C161294.html) | extended | 1794 | OK | C0G high-Q, +/-0.1 pF |
-| C42 | 1 | 0.3p C0G | C_0201_0603Metric | Murata Electronics | GJM0335C1ER30BB01D | [C237456](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm0335c1er30bb01d_C237456.html) | extended | 2966 | OK | C0G high-Q, +/-0.1 pF |
-| C43, C44, C53, C54, C58 | 5 | 1u 6.3V | C_0201_0603Metric | Samsung Electro-Mechanics | CL03A105MP3NSNC | [C170153](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl03a105mp3nsnc_C170153.html) | extended | 412793 | OK | X5R 10V. 0.38 uF left at 3.3 V, normal for this size |
-| C45, C46, C49, C51, C55 | 5 | 100n 10V | C_0201_0603Metric | Samsung Electro-Mechanics | CL03A104KP3NNNC | [C49062](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl03a104kp3nnnc_C49062.html) | extended | 304987 | OK | X5R 10V |
-| C47 | 1 | 2.6p C0G | C_0201_0603Metric | Murata Electronics | GJM0335C1E2R6BB01D | [C2981739](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm0335c1e2r6bb01d_C2981739.html) | extended | 490 | OK | C0G high-Q, +/-0.1 pF. Stock is modest |
-| C48 | 1 | 3.0p C0G | C_0201_0603Metric | Murata Electronics | GJM0335C1E3R0BB01D | [C161286](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm0335c1e3r0bb01d_C161286.html) | extended | 1409 | OK | C0G high-Q, +/-0.1 pF |
-| C52 | 1 | 10n 16V | C_0201_0603Metric | Murata Electronics | GRM033R71E103KE14D | [C85930](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm033r71e103ke14d_C85930.html) | extended | 629130 | OK | X7R 25V |
-| C56, C57 | 2 | 10p C0G | C_0201_0603Metric | Murata Electronics | GJM0335C1E100JB01D | [C85870](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm0335c1e100jb01d_C85870.html) | extended | 26757 | OK | C0G 5% |
+| C41 | 1 | 0.8p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1HR80BB01D | [C76915](https://www.lcsc.com/product-detail/C76915.html) | extended | - | OK, stock not re-checked | C0G high-Q, +/-0.1 pF, 50V |
+| C42 | 1 | 0.3p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1HR30BB01D | [C85885](https://www.lcsc.com/product-detail/C85885.html) | extended | 27317 | OK | C0G high-Q. Same part as C75 |
+| C43, C44, C53, C54, C58 | 5 | 1u 6.3V | C_0402_1005Metric | Samsung Electro-Mechanics | CL05A105KA5NQNC | [C52923](https://www.lcsc.com/product-detail/C52923.html) | basic | 14993193 | OK | X5R 25V. Same part as C20 |
+| C45, C46, C49, C51, C55 | 5 | 100n 10V | C_0402_1005Metric | Samsung Electro-Mechanics | CL05B104KB54PNC | [C307331](https://www.lcsc.com/product-detail/C307331.html) | basic | 24256479 | OK | X7R 50V. Same part as C4 |
+| C47 | 1 | 2.6p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1H2R6CB01D | [C907950](https://www.lcsc.com/product-detail/C907950.html) | extended | - | OK, stock not re-checked | C0G high-Q, +/-0.25 pF. The +/-0.1 pF version (BB01D) was not found at LCSC |
+| C48 | 1 | 3.0p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1H3R0BB01D | [C88891](https://www.lcsc.com/product-detail/C88891.html) | extended | - | OK, stock not re-checked | C0G high-Q, +/-0.1 pF |
+| C52 | 1 | 10n 16V | C_0402_1005Metric | Samsung Electro-Mechanics | CL05B103KB5NNNC | [C15195](https://www.lcsc.com/product-detail/C15195.html) | basic | - | OK, stock not re-checked | X7R 50V |
+| C56, C57 | 2 | 10p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1H100JB01D | [C85874](https://www.lcsc.com/product-detail/C85874.html) | extended | 17841 | OK | C0G 5%. Same part as C60 |
 | C59 | 1 | 15p | C_0402_1005Metric | FH (Guangdong Fenghua Advanced Tech) | 0402CG150J500NT | [C1548](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fh-guangdong-fenghua-advanced-tech-0402cg150j500nt_C1548.html) | basic | 1495889 | not fitted | Not fitted. C0G |
 | C60, C72, C73, C74 | 4 | 10p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1H100JB01D | [C85874](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm1555c1h100jb01d_C85874.html) | extended | 17841 | OK | C0G high-Q series (GJM), 5%. Check self-resonance at 5.8 GHz, see Not verified |
 | C70, C71 | 2 | tune | C_0402_1005Metric | - | - | - | - | - | not fitted | Not fitted, value chosen by tuning |
@@ -128,8 +124,8 @@ Only useful if a stackup that allows economic assembly is chosen: R15 to 22k (C2
 | L1 | 1 | XFL4020-152MEC | L_XFL4020 | Coilcraft | XFL4020-152MEC | [C3033018](https://www.lcsc.com/product-detail/power-inductors_coilcraft-xfl4020-152mec_C3033018.html) | extended | 27274 | OK |  |
 | L2 | 1 | XFL3012-102MEC | L_XFL3012 | Coilcraft | XFL3012-102MEC | [C3911750](https://www.lcsc.com/product-detail/power-inductors_coilcraft-xfl3012-102mec_C3911750.html) | extended | 939 | OK |  |
 | L5 | 1 | 4.7n | L_0402_1005Metric | Murata Electronics | LQG15HN4N7S02D | [C97989](https://www.lcsc.com/product-detail/inductors-smd_murata-electronics-lqg15hn4n7s02d_C97989.html) | extended | 10265 | OK | The kit part |
-| L40 | 1 | 2.0n 600mA | L_0201_0603Metric | Murata Electronics | LQP03HQ2N0B02D | [C237446](https://www.lcsc.com/product-detail/inductors-smd_murata-electronics-lqp03hq2n0b02d_C237446.html) | extended | 18518 | OK |  |
-| L41 | 1 | 24n | L_0201_0603Metric | Murata Electronics | LQP03HQ24NH02D | [C1857893](https://www.lcsc.com/product-detail/inductors-smd_murata-electronics-lqp03hq24nh02d_C1857893.html) | extended | 0 | PROBLEM | 0 in stock |
+| L40 | 1 | 2.0n 900mA | L_0402_1005Metric | Murata Electronics | LQG15HS2N0S02D | [C18216](https://www.lcsc.com/product-detail/C18216.html) | extended | - | OK, stock not re-checked | 900 mA |
+| L41 | 1 | 24n | L_0402_1005Metric | Murata Electronics | LQW15AN24NJ00D | [C341784](https://www.lcsc.com/product-detail/C341784.html) | extended | - | OK, stock not re-checked | 280 mA, 0.52 ohm, 5%. RS says it is being discontinued; 2% version is LQW15AN24NG00D |
 | NTC1 | 1 | NCP15XH103F03RC | R_0402_1005Metric | Murata Electronics | NCP15XH103F03RC | [C77131](https://www.lcsc.com/product-detail/ntc-thermistors_murata-electronics-ncp15xh103f03rc_C77131.html) | extended | 1462646 | OK |  |
 | Q1 | 1 | DMP3028LFDE-7 | DMP3028LFDE_U-DFN2020-6E | Diodes Incorporated | DMP3028LFDE-7 | [C461077](https://www.lcsc.com/product-detail/mosfets_diodes-incorporated-dmp3028lfde-7_C461077.html) | extended | 1236 | OK |  |
 | R1, R29 | 2 | 100k | R_0402_1005Metric | UNI-ROYAL(Uniroyal Elec) | 0402WGF1003TCE | [C25741](https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf1003tce_C25741.html) | basic | 12748271 | OK | 1% |

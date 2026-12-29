@@ -7,7 +7,7 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 |---|---|
 | Schematic (4 sheets, 146 parts) | Done. ERC 0/0. Independently reviewed, fixes applied |
 | Symbol and footprint library (`dopal-odpal-pcb/lib`) | Done |
-| Board | **64.0 x 17.78 mm, fully routed, silkscreen done, in the real project.** 0 unconnected, matches the schematic, only the 4 known J2 errors. Not yet ordered; not committed |
+| Board | **64.0 x 17.78 mm, fully routed, silkscreen done, in the real project.** 0 unconnected, matches the schematic, only the 4 known J2 errors. Not yet ordered; committed on branch layout-64mm |
 | Rest of routing, silkscreen labels, DRC, layout review | Not started |
 | Exact part numbers for R, C, L5, D40, J3 | Not started |
 | Manufacturing files | Not started |
@@ -32,11 +32,15 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 - Freerouting is installed on the OLD computer through KiCad's Plugin and Content Manager. Install it the same way on the new one (needs Java). Under Flatpak pass its .jar path to Copperpour as jar_path: look under ~/.var/app/org.kicad.KiCad/data/kicad/10.0/3rdparty/plugins. Tested: works.
 - 1 W continuous probably needs a larger heatsink than 14 mm (estimate).
 
+> **WHERE WE ARE (2026-12-29, paused to move computers).** The real project holds v4: 64.0 x 17.78 mm, complete, every plated hole 0.30 mm or larger (user decision; JLCPCB charges extra for small holes when the via pad is under 0.45 mm). Checked in place: 0 unconnected, matches the schematic, ERC 0, only the 4 known J2 errors, 12 lib_footprint_mismatch notes from edited silkscreen (do NOT run "update footprints from library"). Details: handoff/layout2/v4/RESULT.md. Branch: layout-64mm.
+> **Next: export the JLCPCB files** (Copperpour export_gerber, 11 layers including F.Paste and B.Paste, subtract_soldermask on, then zip) and 1:1 PDF prints. No fab files are in git; any fab/ folder on the old computer is outdated. Order settings: 4 layers, 1.2 mm, ENIG, JLC04121H-3313, impedance control, vias tented, stencil for both sides.
+> Waiting for the user: is 4 MB flash enough for U5 (PY25Q32HB), or look for an 8 MB chip? Other hard-to-get parts: J2, U6, U3, D4/D5, F1 (bom.md). The user should do a 1:1 paper fit check, J2 first.
+
 ## Next steps
-1. **Release candidate: handoff/layout2/v3/final.kicad_pcb** (v2 layout + silkscreen + new L40/L41 data). 64 x 17.78 mm. Checks 2026-12-29: 0 unconnected, only the 4 J2 errors, 12 lib_footprint_mismatch notes from edited silkscreen (do NOT run "update footprints from library"). v2/RESULT.md explains the layout.
-2. DONE 2026-12-29 with the user's OK: v3 is now the real board (kicad_pcb and kicad_dru). The old 50 mm version is in git (b3f3367).
-3. Heatsink: main land 14.35 x 12.25 mm (board x 116.2-130.55, y 95.5-107.75) plus 4.35 x 7.25 mm. Not over 14 x 12 mm. Kapton dot or relief over the DET via at (122.4, 99.42). TP5 (VREF_PA) is 0.62 mm from the land.
-4. Re-choose the 17 converted capacitors in 0402 (bom.md), then JLCPCB Gerbers and a stencil.
+1. Fab files, see above.
+2. User: 1:1 paper fit check with real parts, J2 first (no maker drawing was found for it).
+3. Settle the hard-to-get parts (bom.md): U5, J2, U6, U3, D4/D5, F1.
+4. Heatsink: main bare land 14.35 x 12.25 mm, so not over 14 x 12 mm. Kapton dot or relief over the DET via at board (122.4, 99.42).
 5. Open question: GPIO7 has no pull resistor (selects the JTAG source at boot); check against Espressif's documents.
 6. Firmware changes (see notes), if the user wants them.
 

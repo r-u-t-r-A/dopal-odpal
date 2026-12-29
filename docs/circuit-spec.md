@@ -150,3 +150,4 @@ RF refs: C70 shunt DNP, R70 0R, C71 shunt DNP, C72 10p DC block, R71 150R, R72 3
 - 2026-12-29 board length 52.0 mm (user approved; was 50.0) to make room around the ESP32. Overrides the 50 mm entries.
 - 2026-12-29 no filled vias, 4 layers, hand-soldered by the user. Overrides 'order resin-filled, capped vias'.
 - 2026-12-29 user decision: all 0201 parts become 0402 for hand soldering; the board may grow to at most 72 mm. Overrides the 0201 sizes in circuit-spec-block-c.md and the 52 mm entry.
+- 2026-12-29 user decision: all plated holes 0.30 mm or larger, because smaller holes cost extra at JLCPCB. Overrides the 0.20 mm drill minimum.
