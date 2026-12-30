@@ -17,7 +17,7 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 |---|---|
 | Schematic (4 sheets, 146 parts) | Done. ERC 0/0. Independently reviewed, fixes applied |
 | Symbol and footprint library (`dopal-odpal-pcb/lib`) | Done |
-| Board | **64.0 x 17.78 mm, fully routed, silkscreen done, in the real project.** 0 unconnected, matches the schematic, only the 4 known J2 errors. Not yet ordered; committed on branch layout-64mm |
+| Board | **56.0 x 17.78 mm, fully routed, silkscreen done, in the real project.** 0 unconnected, matches the schematic, only the 4 known J2 errors. Not yet ordered; the final design, on branch main |
 | Rest of routing, silkscreen labels, DRC, layout review | Not started |
 | Exact part numbers for R, C, L5, D40, J3 | Not started |
 | Manufacturing files | Not started |
@@ -58,7 +58,7 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 1. Fab files, see above.
 2. User: 1:1 paper fit check with real parts, J2 first (no maker drawing was found for it).
 3. Settle the hard-to-get parts (bom.md): U5, J2, U6, U3, D4/D5, F1.
-4. Heatsink: main bare land 14.35 x 12.25 mm, so not over 14 x 12 mm. Kapton dot or relief over the DET via at board (122.4, 99.42).
+4. Heatsink: bare land 14.4 x 12.25 mm, all GND, no live via in it any more. Nearest other copper 0.60 mm, J5 body 1.5 mm.
 5. Open question: GPIO7 has no pull resistor (selects the JTAG source at boot); check against Espressif's documents.
 6. Firmware changes (see notes), if the user wants them.
 
