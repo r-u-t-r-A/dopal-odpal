@@ -4925,14 +4925,6 @@
 		(uuid "62963adb-0740-4afa-8112-079d390b5282")
 	)
 	(no_connect
-		(at 137.16 162.56)
-		(uuid "d191df3b-c3a5-4e78-b926-a237931fd798")
-	)
-	(no_connect
-		(at 137.16 167.64)
-		(uuid "067a54c0-a482-4c5d-a0c4-93be987fe858")
-	)
-	(no_connect
 		(at 203.2 144.78)
 		(uuid "0ff37691-6c4e-42e4-ac51-acc53c0d81e6")
 	)
@@ -5498,26 +5490,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 162.56) (xy 119.38 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6769fa9-5c03-4af1-a92c-2a9cd6bf0cc3")
-	)
-	(wire
-		(pts
-			(xy 121.92 167.64) (xy 119.38 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9dde4a9e-9e0f-447e-9c7c-6629a0e1bf03")
-	)
-	(wire
-		(pts
 			(xy 116.84 185.42) (xy 121.92 185.42)
 		)
 		(stroke
@@ -6028,16 +6000,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 172.72) (xy 129.54 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0d16678-7f51-4c49-9904-9a4bc57ff50b")
-	)
-	(wire
-		(pts
 			(xy 195.58 149.86) (xy 195.58 151.13)
 		)
 		(stroke
@@ -6124,7 +6086,7 @@
 		)
 		(uuid "f87e8559-6d10-470e-993c-d98826f723c5")
 	)
-	(text "USB ESD protection and series resistors"
+	(text "USB series resistors"
 		(exclude_from_sim no)
 		(at 109.22 156.21 0)
 		(effects
@@ -6344,26 +6306,6 @@
 			(justify left bottom)
 		)
 		(uuid "7f21cada-bddc-494a-8e9f-1f56de1c0636")
-	)
-	(label "USB_DP_C"
-		(at 119.38 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d8579496-9b36-49fe-8c81-3844466e3b09")
-	)
-	(label "USB_DM_C"
-		(at 119.38 167.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b28ee283-379f-4301-ad79-07e208317a61")
 	)
 	(label "USB_DP_C"
 		(at 116.84 185.42 180)
@@ -9671,87 +9613,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TPD2E2U06DRL")
-		(at 129.54 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4acb14de-e731-40d6-8e18-d5afc22292ec")
-		(property "Reference" "D3"
-			(at 125.73 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD2E2U06DRL"
-			(at 130.048 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-553"
-			(at 129.54 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf"
-			(at 129.54 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual-Channel High-Speed ESD Protection, SOT-553"
-			(at 129.54 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD2E2U06DRLR"
-			(at 129.54 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 129.54 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "dopal-odpal-pcb"
-				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/4baab4b1-9608-44fc-9959-b8b0e46888a1"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 125.73 185.42 90)
 		(unit 1)
@@ -12453,69 +12314,6 @@
 			(project "dopal-odpal-pcb"
 				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/4baab4b1-9608-44fc-9959-b8b0e46888a1"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 129.54 173.99 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "25f2b375-6b7b-41de-91ed-3d3715f6f2dc")
-		(property "Reference" "#PWR033"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 173.99 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 173.99 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 173.99 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "dopal-odpal-pcb"
-				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/4baab4b1-9608-44fc-9959-b8b0e46888a1"
-					(reference "#PWR033")
 					(unit 1)
 				)
 			)

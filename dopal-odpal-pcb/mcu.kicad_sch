@@ -4160,14 +4160,6 @@
 		(at 177.8 165.1)
 		(uuid "cffed809-d74d-4fe0-b7fe-38069cec89dc")
 	)
-	(no_connect
-		(at 101.6 223.52)
-		(uuid "933d2b38-aea3-49b5-9efb-80f126c403d1")
-	)
-	(no_connect
-		(at 101.6 228.6)
-		(uuid "a1fd7ac8-ca8e-4ffd-b438-14fd944cad05")
-	)
 	(wire
 		(pts
 			(xy 30.48 43.18) (xy 30.48 45.72)
@@ -5140,26 +5132,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 223.52) (xy 83.82 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1da48a1d-d770-4fc4-b1e1-6266500b8f65")
-	)
-	(wire
-		(pts
-			(xy 86.36 228.6) (xy 83.82 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "225bd377-4c9c-404d-93be-17c6310b6bbe")
-	)
-	(wire
-		(pts
 			(xy 127 223.52) (xy 152.4 223.52)
 		)
 		(stroke
@@ -5477,16 +5449,6 @@
 			(type default)
 		)
 		(uuid "8e00ebcf-ae63-40cd-a5f6-4000aa440ecd")
-	)
-	(wire
-		(pts
-			(xy 93.98 233.68) (xy 93.98 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dd8e769-d91c-469c-8053-9c35c5beb4eb")
 	)
 	(wire
 		(pts
@@ -6252,26 +6214,6 @@
 			(justify left bottom)
 		)
 		(uuid "bcbc425b-b37a-4123-9976-f565dede383e")
-	)
-	(label "LINK_CMD"
-		(at 83.82 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "df992012-e0fc-4f5a-8260-d581a12da023")
-	)
-	(label "LINK_RSP"
-		(at 83.82 228.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "851e1df5-0d9d-42d9-93d9-2b6ddae64e40")
 	)
 	(label "LINK_CMD"
 		(at 127 223.52 0)
@@ -8454,7 +8396,7 @@
 				)
 			)
 		)
-		(property "Value" "PY25Q64HA-UXH-KR"
+		(property "Value" "PY25Q32HB-UXH-IR"
 			(at 118.11 196.85 0)
 			(effects
 				(font
@@ -8471,7 +8413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260729/15366C88563C3BB4D6F82BB09E8E9043.pdf"
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240524/BE1394117D6A5AF9AB0C3D7EC4C8DA5D.pdf"
 			(at 111.76 187.96 0)
 			(hide yes)
 			(effects
@@ -8480,7 +8422,7 @@
 				)
 			)
 		)
-		(property "Description" "64 Mbit (8 MB) SPI/dual/quad serial NOR flash, USON-8 3x2x0.55 mm"
+		(property "Description" "32 Mbit (4 MB) SPI/dual/quad serial NOR flash, USON-8 3x2x0.55 mm"
 			(at 111.76 187.96 0)
 			(hide yes)
 			(effects
@@ -8489,7 +8431,7 @@
 				)
 			)
 		)
-		(property "MPN" "PY25Q64HA-UXH-KR"
+		(property "MPN" "PY25Q32HB-UXH-IR"
 			(at 111.76 187.96 0)
 			(hide yes)
 			(effects
@@ -9125,87 +9067,6 @@
 			(project "dopal-odpal-pcb"
 				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/a7873ec1-4f85-4ba6-912d-79b2a5a95b83"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:TPD2E2U06DRL")
-		(at 93.98 226.06 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6299ed8e-e20f-4edc-acc0-d3f33cd58934")
-		(property "Reference" "D7"
-			(at 90.17 219.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD2E2U06DRL"
-			(at 94.488 232.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-553"
-			(at 93.98 226.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf"
-			(at 93.98 226.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual-Channel High-Speed ESD Protection, SOT-553"
-			(at 93.98 226.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD2E2U06DRLR"
-			(at 93.98 226.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 93.98 226.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "dopal-odpal-pcb"
-				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/a7873ec1-4f85-4ba6-912d-79b2a5a95b83"
-					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -11974,69 +11835,6 @@
 			(project "dopal-odpal-pcb"
 				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/a7873ec1-4f85-4ba6-912d-79b2a5a95b83"
 					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 93.98 234.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec879997-819c-4576-a09c-6890ad7ed048")
-		(property "Reference" "#PWR062"
-			(at 93.98 241.3 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 238.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 234.95 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 234.95 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 234.95 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "dopal-odpal-pcb"
-				(path "/cebaaf76-2de7-4437-99d7-acaf6c8ba103/a7873ec1-4f85-4ba6-912d-79b2a5a95b83"
-					(reference "#PWR062")
 					(unit 1)
 				)
 			)

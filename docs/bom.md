@@ -25,9 +25,10 @@ Low stock, reserve early: FL1 (10 left, 5 needed) and U1 (20 left, 5 needed).
 | U3 | TI TPS62A02DRLR | C5350187 | 22250 | Same package and pinout. Drops into power-save mode at light load instead of forced PWM, so 3.3 V ripple rises at light load |
 | D4, D5 | MSKSEMI MS2A40LWS | C7380001 | 159690 | 40 V 2 A, 0.50 V max at 2 A (original 0.525 V). SOD-323 with bent leads, 2.55-2.75 mm long; by its drawing the feet land on the SOD-323F pads |
 | F1 | Littelfuse 0466004.NRHF | C187596 | 622 | Also 4 A, 32 V, 50 A interrupt, 1206, fast. Melting I2t 1.76 against 0.95 A2s, so it opens somewhat later. Rated to 90 C |
-| U5 | Puya PY25Q32HB-UXH-IR | C42456671 | 2391 | NOT equivalent: 4 MB instead of 8 MB, and presumably 85 C instead of 105 C. Same package name; datasheet not opened |
+| U5 | Puya PY25Q32HB-UXH-IR | C42456671 | 2391 | **CHOSEN (user, 2026-12-30): 4 MB is enough.** Datasheet of Aug. 10, 2023 checked: same pinout, same package drawing QRPD-0009 as the footprint, 2.3-3.6 V, 133 MHz. Rated to 85 C instead of 105 C |
 
 ### Flash
+Decided 2026-12-30: PY25Q32HB-UXH-IR, 4 MB. The firmware must be built for 4 MB flash. The rest of this section only matters if 8 MB is ever needed.
 Better 8 MB candidates to source outside JLCPCB: GigaDevice GD25Q64H in USON8 3x2 mm (listed in their selection guide; order code, stock and pads not checked). Listed at JLCPCB with 0 stock: Puya P25Q64SH-UXH-IR (C49197341) and XTX XT25F64FDTIGT (C22462349). Use the 4 MB part only if the firmware and its partition table fit.
 
 ### ESP32-C5
@@ -110,7 +111,6 @@ Only useful if a stackup that allows economic assembly is chosen: R15 to 22k (C2
 | C75 | 1 | 0.3p C0G | C_0402_1005Metric | Murata Electronics | GJM1555C1HR30BB01D | [C85885](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gjm1555c1hr30bb01d_C85885.html) | extended | 27317 | OK | The kit part, C0G high-Q |
 | D1 | 1 | SMAJ17A | D_SMA | Littelfuse | SMAJ17A | [C223986](https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_littelfuse-smaj17a_C223986.html) | extended | 5569 | OK |  |
 | D2 | 1 | SMF6.0AT1G | D_SMF | Littelfuse | SMF6.0A | [C207260](https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_littelfuse-smf6-0a_C207260.html) | extended | 6975 | OK | Littelfuse SMF6.0A. The schematic says SMF6.0AT1G; same ratings and SOD-123FL package |
-| D3, D7 | 2 | TPD2E2U06DRL | SOT-553 | Texas Instruments | TPD2E2U06DRLR | [C1972959](https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_texas-instruments-tpd2e2u06drlr_C1972959.html) | extended | 10405 | OK |  |
 | D4, D5 | 2 | PMEG2020EJ | D_SOD-323F | Nexperia | PMEG2020EJ | [C552838](https://www.lcsc.com/product-detail/schottky-diodes_nexperia-pmeg2020ej_C552838.html) | extended | 2 | PROBLEM | 2 in stock, 10 needed. C841776 (PMEG2020EJ,115) has 0 |
 | D6 | 1 | BAS70-04-7-F | SOT-23 | Diodes Incorporated | BAS70-04-7-F | [C134375](https://www.lcsc.com/product-detail/schottky-diodes_diodes-incorporated-bas70-04-7-f_C134375.html) | extended | 5812 | OK |  |
 | D8 | 1 | BZT52C15S | D_SOD-323 | Jiangsu Changjing Electronics Technology Co., Ltd. | BZT52C15S | [C17283](https://www.lcsc.com/product-detail/zener-diodes_jiangsu-changjing-electronics-technology-co-ltd-bzt52c15s_C17283.html) | extended | 130014 | OK |  |

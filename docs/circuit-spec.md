@@ -151,3 +151,11 @@ RF refs: C70 shunt DNP, R70 0R, C71 shunt DNP, C72 10p DC block, R71 150R, R72 3
 - 2026-12-29 no filled vias, 4 layers, hand-soldered by the user. Overrides 'order resin-filled, capped vias'.
 - 2026-12-29 user decision: all 0201 parts become 0402 for hand soldering; the board may grow to at most 72 mm. Overrides the 0201 sizes in circuit-spec-block-c.md and the 52 mm entry.
 - 2026-12-29 user decision: all plated holes 0.30 mm or larger, because smaller holes cost extra at JLCPCB. Overrides the 0.20 mm drill minimum.
+- 2026-12-30 user request: refine the layout (clean traces entering pads at the centre, tidy rows) and make the board shorter than 64 mm.
+- 2026-12-30 user decision: no thermal reliefs on ground copper; every GND pad connects solid, J1.2 and the through-hole GND pins included. Overrides the thermal relief items of the layout review. Solder J1.2 and those pins with preheat.
+- 2026-12-30 user decision: remove D3 (USB data line ESD chip) and D7 (link connector ESD chip) to save space. D2 stays. Removed from the schematic the same day.
+- 2026-12-30 user request: far fewer stitching vias; every via needs a job, in regular patterns. Plan: handoff/layout3/via-plan.md (being written).
+- 2026-12-30 user decision: placement of layout3 stage 1 accepted, board length 56 mm. Clean routing (stage 2) started; result in handoff/layout3/stage2/.
+- 2026-12-30 layout3 stage 2 delivered (56 mm, fully routed). Rechecked by the main session: DRC 0 unconnected, only the 4 known J2 errors; quality.py and via_check.py numbers confirmed; close-ups viewed. Waiting for the user's opinion, then silkscreen and independent electrical review.
+- 2026-12-30 user decisions: happy with the 56 mm design; 4 MB flash is enough, U5 PY25Q32HB-UXH-IR stays. Crystal and RF supply capacitors at U4 reworked in handoff/layout3/stage2b/; silkscreen goes onto it in stage4/. Not yet answered: OK to install in the real project, commit and push.
+- 2026-12-30: 56 mm board installed in dopal-odpal-pcb with the user's OK; U5 is PY25Q32HB-UXH-IR (4 MB). Fab files in fab/56mm/. The front has no header pin names (no room for 7 of 14), the back has the full pinout.

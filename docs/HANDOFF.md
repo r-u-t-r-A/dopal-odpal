@@ -1,5 +1,15 @@
 # Handoff, 2026-12-29 (read this first)
 
+> **DONE 2026-12-30: 56 mm board installed. START HERE.**
+> - `dopal-odpal-pcb/` holds the 56.0 x 17.78 mm board (from `handoff/layout3/stage4/`, U5 changed to PY25Q32HB-UXH-IR, 4 MB). 144 parts, 208 vias, all holes 0.30 mm or larger. DRC: only the 4 known J2 errors; netlist identical to the schematic; ERC 0. The older notes below about 50 mm and 64 mm boards and about v4 are history.
+> - Order files: `fab/56mm/dopal-odpal-56mm-jlcpcb.zip`; 1:1 prints beside it. `fab/r0.1/` is OLD, do not order.
+> - JLCPCB settings: 4 layers, 1.2 mm, ENIG, stackup JLC04121H-3313 with impedance control, vias tented, outer copper 1 oz, stencil for both sides.
+> - Before ordering: 1:1 paper check with real parts, J2 first; confirm that J2, U6, U3, D4/D5 and F1 can be bought (bom.md).
+> - First board: check crystal frequency (trim C56/C57), RF spectrum, PA and U5 temperature. Nothing was simulated in a field solver or measured.
+> - Do not run "Update footprints from library": it would bring back the footprint silkscreen that was trimmed on the board.
+> - Heavy jobs: nice -n 19, one at a time.
+
+
 High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XIAO-compatible, 50.0 x 17.78 mm, 4 layers, JLCPCB. Firmware base: https://github.com/zerowidth/c5-bench-vtx (commit 87d8aa4). Used by the user only indoors, in an empty underground car park.
 
 ## State
@@ -34,7 +44,15 @@ High-power 5.8 GHz test video transmitter node: ESP32-C5 + SE5004L PA (~1 W), XI
 
 > **WHERE WE ARE (2026-12-29, paused to move computers).** The real project holds v4: 64.0 x 17.78 mm, complete, every plated hole 0.30 mm or larger (user decision; JLCPCB charges extra for small holes when the via pad is under 0.45 mm). Checked in place: 0 unconnected, matches the schematic, ERC 0, only the 4 known J2 errors, 12 lib_footprint_mismatch notes from edited silkscreen (do NOT run "update footprints from library"). Details: handoff/layout2/v4/RESULT.md. Branch: layout-64mm.
 > **Next: export the JLCPCB files** (Copperpour export_gerber, 11 layers including F.Paste and B.Paste, subtract_soldermask on, then zip) and 1:1 PDF prints. No fab files are in git; any fab/ folder on the old computer is outdated. Order settings: 4 layers, 1.2 mm, ENIG, JLC04121H-3313, impedance control, vias tented, stencil for both sides.
-> Waiting for the user: is 4 MB flash enough for U5 (PY25Q32HB), or look for an 8 MB chip? Other hard-to-get parts: J2, U6, U3, D4/D5, F1 (bom.md). The user should do a 1:1 paper fit check, J2 first.
+> Decided: U5 = PY25Q32HB-UXH-IR, 4 MB (drop-in, datasheet checked). Schematic and board still say PY25Q64HA-UXH-KR: change value and MPN when installing the 56 mm board. Hard-to-get parts: J2, U6, U3, D4/D5, F1 (bom.md). The user should do a 1:1 paper fit check, J2 first.
+
+> **2026-12-30, user feedback on v4: works, but not refined, and it could be shorter.** Measured: 339 of 419 trace ends on pads are off-centre (247 near the edge), 107 traces at odd angles, 104 stubs under 0.2 mm, uneven part rows, scattered GND vias. The XIAO part (board x 150-162) is only 26-39 % full on the front. New layout under way in handoff/layout3/ (quality.py and density.py measure this). Do not make fab files from v4.
+
+> **2026-12-30 user decision: no thermal reliefs on ground copper**, all GND pads solid.
+
+> **2026-12-30 user decision: D3 (USB data ESD) and D7 (link connector ESD) are removed; D2 stays.** Done in the schematic and parts lists. The real board (v4) still has both parts; layout3 will not.
+
+> **2026-12-30: layout3 replaces v4.** Placement accepted by the user (handoff/layout3/stage1/), length 56 mm. Clean routing in progress: handoff/layout3/stage2/ (PROGRESS.md, then RESULT.md). Rules: via-plan.md, via_check.py, quality.py. Afterwards: independent check, silkscreen, show the user, install in the real project with KiCad closed, fab files. Heavy jobs: nice -n 19, at most 2 at once, the user works on this PC.
 
 ## Next steps
 1. Fab files, see above.
